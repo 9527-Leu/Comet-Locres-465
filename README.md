@@ -1,4 +1,4 @@
-# Comet 4.6.5 本地化明文 / Localization Dump
+# Comet 4.6.5 本地化明文
 
 从 **彗星服（Comet）4.6.5** 客户端的 pak 中解出全部 25 个 `.locres` 本地化表，转换为可直接阅读的 UTF-8 明文。
 
