@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-KARDS 4.6.5 locres -> 明文转换器  (9527-L)
+Comet 4.6.5 locres -> 明文转换器  (9527-L)
 
 彗星服 4.6.5 的 pak 是重打包的，里面的 locres 用了一套魔改格式，
 标准 UE 工具（UnrealLocres / FModel / UAssetGUI）完全读不出来，会报 magic 错误或解析崩。
@@ -199,7 +199,7 @@ def sanitize(name):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="KARDS 魔改 locres -> 明文")
+    ap = argparse.ArgumentParser(description="Comet 魔改 locres -> 明文")
     ap.add_argument("-i", "--input", nargs="*", default=None, help="文件或目录")
     ap.add_argument("-o", "--output", default="locres_text", help="输出目录")
     ap.add_argument("--tsv-only", action="store_true", help="只输出合并 TSV")

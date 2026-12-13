@@ -1,6 +1,6 @@
-# KARDS 4.6.5 本地化明文 / Localization Dump
+# Comet 4.6.5 本地化明文 / Localization Dump
 
-从 KARDS **4.6.5**（彗星服客户端）的 pak 中解出全部 25 个 `.locres` 本地化表，转换为可直接阅读的 UTF-8 明文。
+从 **彗星服（Comet）4.6.5** 客户端的 pak 中解出全部 25 个 `.locres` 本地化表，转换为可直接阅读的 UTF-8 明文。
 
 **199,670 条** / 13 种语言 / 12 套 DIY 卡表 / **1,940** 个官方简体卡名。
 
@@ -11,12 +11,12 @@
 | 方式 | 说明 |
 |---|---|
 | **浏览单个文件** | 直接点进下面目录，或 `git clone` 本仓库（111.9 MB） |
-| **整包 zip** | [Releases → v1.0](https://github.com/9527-Leu/KARDS-Locres-465/releases/tag/v1.0) · `KARDS-4.6.5-locres-plaintext.zip`（38.5 MB） |
+| **整包 zip** | [Releases → v1.0](https://github.com/9527-Leu/Comet-Locres-465/releases/tag/v1.0) · `comet-4.6.5-locres-plaintext.zip`（38.5 MB） |
 
 整包校验（见 [SHA256SUMS.txt](SHA256SUMS.txt)）：
 
 ```
-1c051e97102684c5363e7abf114696feac1b21ef841827c848a64f966072e22e
+bd8a23e5d5b10f6f56d712116727221dd511562164e0a8d92f42bffb8e337a77
 ```
 
 ---
