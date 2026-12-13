@@ -6,6 +6,19 @@
 
 > 用途：卡组码转换工具补全卡名、查游戏内文案、跨语言对照、新版本 diff。
 
+## 下载
+
+| 方式 | 说明 |
+|---|---|
+| **浏览单个文件** | 直接点进下面目录，或 `git clone` 本仓库（111.9 MB） |
+| **整包 zip** | [Releases → v1.0](https://github.com/9527-Leu/KARDS-Locres-465/releases/tag/v1.0) · `KARDS-4.6.5-locres-plaintext.zip`（38.5 MB） |
+
+整包校验（见 [SHA256SUMS.txt](SHA256SUMS.txt)）：
+
+```
+9fd2c2ad56da5e10d81b15fb24a627050c2162a6b748ef2efcada36b8d6f2410
+```
+
 ---
 
 ## 目录
