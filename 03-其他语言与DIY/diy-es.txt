@@ -1,0 +1,531 @@
+card_unit_115th_title	115.º Regimiento de Infantería Motorizada
+card_unit_15_cm_autokanone_old_title	15 cm AUTOKANONE
+card_unit_16th_title	16.º REGIMIENTO DE INFANTERÍA
+card_unit_2nd_california_old_title	2.ª CALIFORNIA
+card_unit_80th_infantry_regiment_title	80.º REGIMIENTO DE INFANTERÍA
+card_unit_80th_title	80.º Regimiento de Infantería Motorizada
+card_event_air_combat_text	<bold>Elige una</> — Destruye todas las unidades con coste semiprimo, <bold>o</> destruye todas las unidades con coste no compuesto.
+card_event_king_rook_text	<bold>Elige</> — Inflige 2 a todos los objetivos enemigos, <bold>o</> 5 al CG enemigo.
+card_unit_french_expedition_old_text	<bold>Despliegue</>: Añade 1 carta «Resistencia» a la mano del enemigo.
+card_unit_type_98_reconnaissance_seaplane_e11a_text	<bold>Despliegue</>: Elige y descarta 1 carta, luego añade a tu mano 2 cartas «¡Tora! ¡Tora! ¡Tora!» de coste 0.
+card_unit_g4m2_text	<bold>Despliegue</>: Baraja todas las cartas de tu mano en tu mazo. Añade a tu mano un número igual de cartas «Kamikaze».
+card_event_dead_silence_text	<bold>Robar</>: Destruye tu CG.
+card_unit_80th_text	<bold>Pinza</>: <bold>Emboscada</>, <bold>Blitz</>.
+card_event_uss_johnston_text	<bold>Retira</> 1 unidad enemiga. <bold>Neutraliza</> sus unidades adyacentes.
+card_event_dunkirk_evacuation_text	<bold>Retira</> todas las unidades aliadas. Por cada unidad devuelta a la mano, destruye al azar 1 unidad enemiga.
+card_unit_15_cm_autokanone_old_history_photo_decription	Una posición alemana de cañón de campaña de 15 cm cerca de Cherburgo, Francia, 1944.
+card_unit_french_expedition_old_history_photo_decription	Un soldado goum marroquí afilando su bayoneta, Italia, 1944.
+card_event_critical_damage_old_history_photo_description	Un Spitfire ataca a un bombardero alemán Heinkel He 111 durante la batalla de Gran Bretaña, 1940.
+card_event_rush_production_old_history_photo_decription	Lanzamiento de un cohete V-2, 1943.
+card_event_united_we_stand_old_history_photo_decription	Un cartel de propaganda estadounidense de la Segunda Guerra Mundial.
+card_event_advanced_reich_research_old_title	INVESTIGACIÓN AVANZADA DEL REICH
+card_event_air_combat_title	COMBATE AÉREO
+card_unit_alpine_elite_title	ÉLITE ALPINA
+card_event_ancient_empire_old_title	IMPERIO ANTIGUO
+card_event_arming_resistance_old_title	ARMANDO LA RESISTENCIA
+card_event_night_witches_old_text	Añade 1 «Po-2-II» a tu mano. Baraja 1 «Bruja de la noche» en tu mazo.
+card_event_test_resistance2_old_text	Añade 1 carta «Resistencia» a la mano del enemigo. Roba 1 carta.
+card_event_arming_resistance_old_text	Añade 1 carta «Resistencia» a la mano del enemigo. Duplica el coste y la cantidad de todas las cartas «Resistencia» en la mano del enemigo.
+card_event_five_nations_elite_text	Añade 1 copia a tu mano. Roba 1 carta de la Élite de las Cinco Naciones (incluidas las reservas).
+card_event_liberation_old_text	Añade 3 cartas «Resistencia» a la mano del enemigo. Da a tu CG defensa igual al número de cartas en la mano del enemigo.
+card_event_expanded_reich_research_old_chooseOneCards1	Añade INVESTIGACIÓN AMPLIADA DEL REICH a tu mano.
+card_event_reich_research_old_chooseOneCards1	Añade INVESTIGACIÓN AMPLIADA DEL REICH a tu mano.
+card_event_expanded_reich_research_old_chooseOneCards0	Añade ACEITE SINTÉTICO a tu mano.
+card_event_advanced_reich_research_old_chooseOneCards0	Añade SUBMARINO TIPO XXI a tu mano.
+card_event_advanced_reich_research_old_chooseOneCards1	Añade PROYECTO URANIO a tu mano.
+card_event_reich_research_old_chooseOneCards0	Añade BOMBA VOLADORA V-1 a tu mano.
+card_event_enemy_infiltration_flavor	Tras la derrota de Francia en 1940, el gobierno de Pétain capituló y estableció el régimen de Vichy, de orientación pro-alemana, cambiando el lema nacional por «Travail, Famille, Patrie» (Trabajo, Familia, Patria). El movimiento «Francia Libre», liderado por Charles de Gaulle, se formó en Londres e instó al pueblo de la Francia metropolitana a librar una resistencia clandestina. El lema «¡Vive la résistance!», visible en los carteles, fue el grito de batalla más resonante de la época —significa «¡Viva la resistencia!»— y se usó ampliamente para elevar la moral y movilizar a la población en actos de sabotaje, obtención de inteligencia y operaciones guerrilleras. De Gaulle pronunció sus discursos en la radio de la BBC.
+card_event_scorched_tactic_flavor	Tras los desembarcos aliados en Normandía en 1944, las fuerzas alemanas se retiraban constantemente en el frente occidental. Hitler ordenó aplicar una política de tierra quemada en París, exigiendo la destrucción total de la ciudad, pero el comandante de la guarnición local desobedeció finalmente la orden y París fue salvada. En el frente oriental, sin embargo, las fuerzas alemanas emplearon ampliamente estas tácticas durante su retirada del territorio soviético, dejando vastas zonas en ruinas e innumerables civiles desplazados. Se convirtió en una de las acciones estratégicas más controvertidas de la historia de la guerra.
+card_event_embargo_old_text	Todas las unidades enemigas tienen +2 de coste de acción durante el siguiente turno del oponente.
+card_event_suppression_fire_old_text	Todas las unidades enemigas en la línea de apoyo tienen -3 de ataque hasta el inicio de tu próximo turno.
+card_event_dunkirk_evacuation_history_photo_decription	Tropas aliadas (británicas y francesas) en retirada, 1940.
+card_event_wolfpack_old_history_photo_description	Un buque mercante aliado es bombardeado por un submarino alemán, fecha desconocida.
+card_event_reich_research_old_history_photo_description	Un caza Me 262 en construcción en un túnel subterráneo de carretera, hacia 1944–45.
+card_event_rush_production_old_flavor	A medida que la situación de Alemania empeoraba en la Segunda Guerra Mundial, los nuevos diseños de armas solían ponerse en producción a toda prisa, lo que a menudo daba lugar a resultados pobres y decepcionantes en el campo de batalla. Hubo algunos ejemplos de nuevas armas exitosas que se lanzaron a producción con prisas, como el cohete V-2, el fusil de asalto StG 44 y los aviones a reacción, pero llegaron demasiado tarde para tener un impacto decisivo. Un ejemplo de «superarma» fallida, lanzada a producción con prisas, fue el Panzer VIII Maus, un monstruo de acero de 188 toneladas con una velocidad máxima de 3 km/h. Se consideraba una montaña inútil de acero que drenaba materiales y recursos que podían haberse usado para producir muchos tanques útiles.
+card_unit_free_french_legion_text	Al final de tu turno, inflige al CG enemigo daño igual al número de cartas «Resistencia» en la mano del enemigo.
+card_event_reich_research_old_flavor	Al inicio de la Segunda Guerra Mundial, Alemania tenía ventaja en la guerra industrializada y tecnológica. Al comienzo de la guerra también investigaba la energía nuclear para el esfuerzo bélico, pero en 1941 decidió abandonar su programa nuclear y centrarse en el desarrollo de otras tecnologías nuevas con un impacto más inmediato. Esto incluyó el fusil de asalto Sturmgewehr 44, el primer fusil de asalto producido en masa, la bomba volante V-1, el Me 262 y el Arado 234, aviones de reacción; pero con todos ellos fue un caso de «demasiado poco, demasiado tarde» que no afectó realmente al resultado de la guerra. Además, a medida que la guerra se prolongaba y Alemania quedaba cada vez más aislada de las materias primas, la investigación química se volvió vital. Los químicos desarrollaron técnicas para producir sustitutos sintéticos del caucho y la gasolina, y se requería experiencia química para montar y dirigir las fábricas de estos productos.
+card_event_u_16_old2_text	Al inicio del siguiente turno del enemigo, debe elegir y descartar una carta.
+card_order_usa_freedom_song_buff_text	Al inicio de tu turno, elige y copia 1 carta de tu mano. Añade la carta copiada a tu mano.
+card_event_mobilization_old_history_photo_decription	Fábrica de B-24 Liberator, Fort Worth, Texas, hacia 1943.
+card_event_imperial_strength_old_flavor	Antes y durante la Segunda Guerra Mundial, Japón había ocupado o controlado regiones con unos 464 millones de habitantes. Japón renunció al control de todos los territorios excepto el territorio japonés principal y las islas cercanas en la rendición incondicional tras la Segunda Guerra Mundial.
+card_event_stronger_text	Ambos jugadores intercambian sus manos. Termina tu turno. No se puede usar si tienes menos de 4 cartas en la mano.
+card_event_embargo_old_history_photo_decription	Barcos en llamas tras el ataque aéreo japonés a Pearl Harbor, 1941.
+card_event_critical_damage_old_flavor	Hasta el 31 de octubre de 1940, fecha en que generalmente se considera terminada la batalla de Gran Bretaña, los Aliados habían perdido 1547 aviones y sufrido 966 bajas. Las bajas del Eje, en su mayoría alemanas, incluyeron 1887 aviones y 4303 tripulantes. La mayoría de los aviones de la Luftwaffe derribados eran bombarderos.
+card_event_critical_damage_old_title	DAÑO CRÍTICO
+card_event_mare_nostrum_old_buff_text	el daño causado por esta unidad aumenta la defensa de tu CG en la misma cantidad.
+card_event_dead_silence_title	SILENCIO MORTAL
+card_event_dunkirk_evacuation_title	EVACUACIÓN DE DUNKERQUE
+card_event_uss_samuel_b_roberts_text	Inflige 2 de daño a 1 unidad enemiga. Si no es destruida, inflige 1 de daño a todas las unidades enemigas.
+card_event_king_rook_chooseOneCards0	Inflige 2 a todos los objetivos enemigos
+card_event_king_rook_chooseOneCard1	Inflige 2 al CG enemigo
+card_event_patriotic_war_old_text	Inflige daño a ambos CG igual a la mitad de su defensa. Redondea hacia arriba.
+card_event_enemy_infiltration_text	Destruye una unidad enemiga con coste 3 o menos. Baraja en el mazo enemigo una cantidad de cartas «Resistencia» igual a su ataque.
+card_event_type_xxi_boat_old_text	Destruye una unidad objetivo con coste 8 o menos. El enemigo descarta 3 cartas.
+card_event_wolfpack_old_text	Descarta 1 carta al azar de la mano del oponente. El oponente no puede robar cartas al inicio de su próximo turno.
+card_event_pact_of_steel_old_text	Roba 1 carta por cada unidad aliada que controles.
+card_event_one_roof_old_text	Roba 2 cartas. Obtén 2 kréditos por cada ranura de kréditos aliada perdida en esta batalla.
+card_event_mobilization_old_text	Roba 3 cartas.
+card_event_taffy_3_dev2_text	Roba una carta de Taffy 3.
+card_event_one_roof_old_flavor	Durante la Segunda Guerra Mundial, el concepto japonés de «Hakkō ichiu» se convirtió en un instrumento de propaganda para justificar la expansión imperial y la agresión. La expresión, que significa «el mundo entero bajo un mismo techo», se interpretó como un mandato divino para que Japón uniera y gobernara Asia Oriental y el Pacífico. Esta ideología alimentó las campañas militares agresivas de Japón, presentadas como una misión para liberar Asia del colonialismo occidental y establecer un nuevo orden bajo liderazgo japonés. El concepto también se usó para movilizar el apoyo interno al esfuerzo bélico, presentando la guerra como una causa justa para cumplir el destino de Japón. Sin embargo, la brutal realidad de la ocupación japonesa y las atrocidades cometidas en su nombre contradijeron la visión idealizada de «Hakkō ichiu», provocando un sufrimiento generalizado y contribuyendo finalmente a la derrota de Japón en la guerra.
+card_event_united_we_stand_old_flavor	Durante la Segunda Guerra Mundial, el lema «United we stand, divided we fall», o simplemente «United we stand», era un eslogan que invocaba no solo el patriotismo estadounidense, sino también la unidad entre las naciones aliadas. En EE. UU. este lema podía verse en carteles, pin-ups, postales, botones, alfileres, cajas de cerillas y otros objetos de la guerra que mostraban el patriotismo de la época.
+card_event_embargo_old_title	EMBARGO
+card_event_endless_war_title	GUERRA INTERMINABLE
+card_event_enemy_infiltration_title	INFILTRACIÓN ENEMIGA
+card_event_expanded_reich_research_old_title	INVESTIGACIÓN AMPLIADA DEL REICH
+card_unit_french_expedition_old_title	CUERPO EXPEDICIONARIO
+card_event_imperial_strength_old_history_photo_decription	El emperador Hirohito de Japón inspecciona tropas, 8 de enero de 1938.
+card_event_ancient_empire_old_history_photo_decription	Celebración del 2600.º aniversario del Imperio de Japón, Taiwán, 1940.
+card_unit_free_french_legion_title	LEGIÓN FRANCESA LIBRE
+card_event_workers_unite_old_history_photo_decription	Trabajadoras en una fábrica de Leningrado, 1942.
+card_event_five_nations_elite_title	Élite de las Cinco Naciones
+card_event_honor_and_loyalty_old_history_photo_decription	Tropas francesas desembarcando en Bjerkvik durante la campaña de Narvik, Noruega, 1940.
+card_unit_g4m2_title	G4M2
+card_event_patriotic_war_old_title	GRAN GUERRA PATRIÓTICA
+card_event_workers_unite_old_text	Obtén 1 ranura adicional de kréditos. Roba 2 cartas.
+card_event_liberation_old_history_decription	El general de Gaulle encabeza un desfile de liberación en los Campos Elíseos, París, Francia, 1944.
+card_event_suppression_fire_old_history_photo_decription	Una dotación de artillería alemana dispara contra una posición, 1943.
+card_event_uss_hoel_text	Da a 1 unidad aliada: «Tu CG tiene Cortina de humo».
+card_event_mare_nostrum_old_text	Da a una unidad aliada +1/+1, y: «el daño causado por esta unidad aumenta la defensa de tu CG en la misma cantidad».
+card_event_ancient_empire_old_text	Da a tu CG +6 de defensa. Da a todas las unidades aliadas +1/+1.
+card_event_imperial_strength_old_text	Da a tu CG +6 de defensa. Da a tus unidades +2 de defensa.
+card_order_usa_freedom_song_text	Da a tu CG: «Al inicio de tu turno, elige y copia 1 carta de tu mano. Añade la carta copiada a tu mano.»
+card_event_honor_and_loyalty_old_title	HONOR Y LEALTAD
+card_unit_80th_infantry_regiment_text	Tiene +2 de ataque mientras tenga <bold>Blitz</>. Cuando esta unidad destruye una unidad, obtiene <bold>Blitz</> y se repara.
+card_event_imperial_strength_old_title	FUERZA IMPERIAL
+card_event_great_expanse_old_history_photo_decription	Infantes de marina japoneses durante la batalla de Shanghái, 1937.
+card_event_one_roof_old_history_photo_description	Pilotos japoneses reunidos bajo la bandera de «Hakkō ichiu» durante la guerra del Pacífico.
+card_event_enemy_infiltration_history_photo_decription	18 de junio de 1940: discurso radiofónico de De Gaulle en la BBC.
+card_event_king_rook_title	TORRE DEL REY
+card_unit_sally_old_title	Ki-21 SALLY
+card_unit_sally_old_history_photo_decription	Bombarderos Ki-21-II en vuelo sobre una cadena montañosa, hacia la década de 1940.
+card_event_liberation_old_title	LIBERACIÓN
+card_event_mare_nostrum_old_title	MARE NOSTRUM
+card_event_mobilization_old_title	MOVILIZACIÓN
+card_event_arming_resistance_old_history_photo_decription	Miembros del maquis en la tesorería, Francia, 1944.
+card_event_mare_nostrum_old_flavor	Mare Nostrum, que en latín significa «Nuestro mar», era el nombre romano del mar Mediterráneo. El término fue muy utilizado por Mussolini y la maquinaria de propaganda fascista, y reflejaba el sueño de un imperio italiano, similar al Imperio romano, que dominaría el Mediterráneo. En 1940, tras la caída de Francia, Mussolini comenzó a atacar las posesiones británicas en el Mediterráneo. Le siguió la batalla del Mediterráneo, una de las mayores campañas navales de la Segunda Guerra Mundial, que terminó con la victoria aliada.
+card_event_patriotic_war_old_history_photo_decription	El mariscal Kónev recibe una cálida bienvenida mientras las tropas soviéticas entran en Praga, 9 de mayo de 1945.
+card_event_night_witches_old_title	BRUJAS DE LA NOCHE
+card_event_reichsbank_old_text	En el próximo turno, obtienes 5 kréditos adicionales.
+card_event_night_witches_old_flavor	Las Brujas de la Noche, o «die Nachthexen», era el apodo alemán de las pilotos del 588.º Regimiento de Bombarderos Nocturnos de la Fuerza Aérea soviética. El regimiento realizaba incursiones de hostigamiento y misiones de bombardeo de precisión, y voló más de 23 000 salidas, lanzando más de 3000 toneladas de bombas y 26 000 proyectiles incendiarios sobre objetivos del Eje. Volaban biplanos Polikarpov U-2, lentos pero maniobrables; como solo podían llevar dos bombas a la vez, cada piloto solía tener que realizar ocho o más misiones por noche. En 1943, el regimiento fue elevado a la categoría de Guardia y pasó a conocerse como el 46.º Regimiento de Aviación de Bombardeo Nocturno de la Guardia «Taman».
+card_event_air_combat_decsiption_text	Números no compuestos = {1, 2, 3, 5, 7, 11, 13, ...} (el 1 y todos los números primos). Números semiprimos = {4, 6, 9, 10, 14, 15, 21, 22, 25, ...} (producto de dos números primos).
+card_event_one_roof_old_title	UN SOLO TECHO
+card_event_liberation_old_flavor	El 25 de agosto de 1944, París fue liberada de la ocupación alemana por fuerzas aliadas, incluidas las Fuerzas Francesas Libres dirigidas por Charles de Gaulle. Ese día, De Gaulle encabezó una marcha de liberación por los Campos Elíseos, y por la tarde el general Dietrich von Choltitz, último comandante del París ocupado por los nazis, se rindió formalmente ante las Fuerzas Francesas Libres.
+card_event_dunkirk_evacuation_flavor	El 25 de mayo de 1940, tras el colapso de las fuerzas anglo-francesas bajo la rápida ofensiva de las fuerzas mecanizadas de la Alemania nazi, el ejército británico llevó a cabo la mayor evacuación militar de la historia en Dunkerque, una pequeña ciudad portuaria del noroeste de Francia, cerca de la frontera belga. Aunque esta evacuación a gran escala, con nombre en clave «Operación Dynamo», permitió a Gran Bretaña y Francia retirar un gran número de tropas en diversas embarcaciones, salvando una cantidad enorme de hombres y conservando fuerzas vitales para futuros contraataques, todo el equipo pesado de la Fuerza Expedicionaria Británica quedó abandonado en el continente europeo, lo que causó graves problemas a la defensa del territorio británico.
+card_event_pact_of_steel_old_title	PACTO DE ACERO
+card_event_reich_research_old_title	INVESTIGACIÓN DEL REICH
+card_event_reichsbank_old_title	REICHSBANK
+card_event_rush_production_old_title	PRODUCCIÓN URGENTE
+card_event_reichsbank_old_history_photo_decription	Restos de la riqueza del Reichsbank enterrados en una mina de sal, 1945.
+card_event_scorched_tactic_text	Retira 1 unidad. Tu oponente descarta 1 carta al azar.
+card_event_test_resistance2_old_history_photo_decription	Combatiente de la Resistencia en el Vercors, Francia. Fecha desconocida.
+card_event_arming_resistance_old_flavor	La Resistencia en Francia comenzó en cuanto los alemanes invadieron y ocuparon el país en 1940. Al principio la gente actuaba sola, pero poco a poco se formaron grupos organizados. Los grupos de la Resistencia recibieron armas y entrenamiento de los británicos, pero también se usaron armas de antes de la guerra, así como armas robadas o capturadas en arsenales alemanes o de Vichy. Tras el desembarco de Normandía, la Resistencia creció rápidamente y se organizó mejor; de junio a octubre, su fuerza pasó de 100 000 a 400 000 hombres y mujeres.
+card_event_scorched_tactic_title	TIERRA QUEMADA
+card_event_stronger_title	MÁS FUERTE
+card_event_suppression_fire_old_title	FUEGO DE SUPRESIÓN
+card_event_great_expanse_old_text	Iguala tus ranuras de kréditos a las ranuras de kréditos del enemigo. Tus unidades obtienen +1/+1 por cada ranura obtenida.
+card_event_honor_and_loyalty_old_text	Baraja 1 unidad en el mazo de su dueño. Ese jugador roba 2 cartas.
+card_event_taffy_3_dev3_text	Baraja Taffy 3 en tu mazo.
+card_event_pact_of_steel_old_history_photo_decription	Firma del Pacto de Acero en la Cancillería del Reich en Berlín, 1939.
+card_unit_2nd_california_old_history_photo_decription	Soldados del 184.º Regimiento de Infantería marchando durante la batalla de Leyte, 1944.
+card_order_usa_freedom_song_title	Canción de la libertad
+card_event_usa_freedom_song_title	Canción de la libertad
+card_event_suppression_fire_old_flavor	El fuego de supresión, comúnmente llamado fuego de cobertura, es una táctica militar en la que se dispara contra las posiciones enemigas para suprimir o impedir que las fuerzas enemigas cumplan su misión, ya sea defendiendo o atacando una posición.
+card_event_great_expanse_old_title	LA GRAN EXTENSIÓN
+card_event_type_xxi_boat_old_title	SUBMARINO TIPO XXI
+card_event_taffy_3_title	Taffy 3
+card_unit_15_cm_autokanone_old_flavor	El 15 cm Autokanone M. 15/16 era un cañón de campaña pesado diseñado y fabricado por Škoda para el Imperio austrohúngaro en la Primera Guerra Mundial. Tras la anexión de Austria y la ocupación de Checoslovaquia pasaron a servir en la Wehrmacht alemana, pero debido a su munición especial se usaron poco, principalmente en defensas costeras.
+card_unit_2nd_california_old_flavor	El 184.º Regimiento de Infantería, también conocido como Second California, es un regimiento del Ejército de los Estados Unidos que ha estado activo desde 1924 hasta la actualidad. Cuando Estados Unidos entró en la Segunda Guerra Mundial, el regimiento tomó posiciones defensivas ante una anticipada invasión japonesa en suelo estadounidense. No fue hasta 1944 que el regimiento combatió en la batalla de Leyte y en 1945 participó en la batalla de Okinawa. Tras la rendición de Japón, el 184.º fue enviado a Corea para desarmar a la guarnición y sirvió allí como fuerza de ocupación hasta 1946.
+card_event_night_witches_old_history_decription	El 588.º Regimiento de Bombarderos Nocturnos, 1942.
+card_event_desperate_gamble_history_photo_decription	La batalla de las Ardenas, 1945.
+card_event_desperate_gamble_flavor	La batalla de las Ardenas, también conocida como la ofensiva de las Ardenas. Las fuerzas aliadas la llamaron «batalla del Saliente» por la forma que adoptó el frente en la operación, mientras que el Grupo de Ejércitos B alemán le dio el nombre en clave de «Operación Wacht am Rhein». Fue una de las grandes batallas de la Segunda Guerra Mundial, y duró del 16 de diciembre de 1944 al 25 de enero de 1945. Se refiere a la ofensiva lanzada por la Alemania nazi en la región de las Ardenas, en la Valonia belga, en el frente occidental del teatro europeo, en las etapas finales de la guerra.
+card_event_ancient_empire_old_flavor	El Imperio de Japón fue considerado un imperio colonial y existió como tal desde 1868 hasta la promulgación de la Constitución de Japón moderno de 1947.
+card_unit_french_expedition_old_flavor	El Cuerpo Expedicionario Francés, también conocido como Cuerpo Expedicionario Francés en Italia, era una fuerza de 112 000 soldados de la Francia Libre, de los cuales el 60 % eran magrebíes (principalmente marroquíes) y el 40 % pieds-noirs (personas de origen francés y de otros orígenes europeos, nacidas en Argelia bajo dominio francés). El cuerpo luchó junto al V Ejército de EE. UU. en la campaña de Italia durante la Segunda Guerra Mundial, bajo el mando del general Alphonse Juin. El CEF participó en la primera batalla de Montecassino en enero de 1944. En mayo de 1944 combatió en la batalla por la línea Gustav, que logró penetrar en menos de dos días de combate, en uno de los avances más brillantes y audaces de la guerra en Italia. Tras la campaña de Italia, los soldados fueron retirados a África, donde se unieron al 1.º Ejército francés, que desembarcó en el sur de Francia tras la operación Dragoon.
+card_event_honor_and_loyalty_old_flavor	La Legión Extranjera Francesa, cuyo lema es «Honneur et Fidélité» («Honor y lealtad» en francés), participó en varias campañas durante la Segunda Guerra Mundial, entre ellas la campaña de Noruega, la campaña del norte de África y la campaña de Siria y Líbano. La 13.ª semibrigada de la Legión Extranjera combatió en la campaña noruega en mayo de 1940, donde sufrió graves pérdidas en la batalla de Narvik. El 4 de junio desembarcó en Bretaña, pero tuvo que retirarse durante la debacle y logró embarcar en un barco con destino a Escocia el 21 de junio, un día antes del armisticio francés. Después, la 13.ª semibrigada fue desplegada en el norte de África y en 1942 participó en la batalla de Bir Hakeim como parte del 8.º Ejército británico. Mientras Alemania incorporaba legionarios alemanes a la 90.ª División de Infantería Ligera de la Wehrmacht en el norte de África, muchos legionarios respondieron a la llamada del general Charles de Gaulle y se unieron a las Fuerzas Francesas Libres. Sin embargo, algunos legionarios seguían leales al gobierno de Vichy, y en la batalla de Damasco, durante la campaña de Siria y Líbano, un enfrentamiento en Kadem el 20 de junio enfrentó a legionarios contra legionarios, con un muerto y un herido. Aun así, más adelante en la guerra miles de legionarios de Vichy se unieron a las Fuerzas Francesas Libres y combatieron en numerosas operaciones y campañas, tanto en el norte de África como en Europa.
+card_event_patriotic_war_old_flavor	La Gran Guerra Patriótica es un término utilizado en Rusia y en otras antiguas repúblicas de la Unión Soviética (excepto los Estados bálticos y Ucrania) para describir el conflicto en el frente oriental entre la Unión Soviética y Alemania y sus aliados, desde el 22 de junio de 1941 hasta el 9 de mayo de 1945. La Gran Guerra Patriótica se conmemora cada 9 de mayo.
+card_event_great_expanse_old_flavor	La «Gran Extensión» del ejército japonés durante la Segunda Guerra Mundial fue una demostración de ambición y crueldad. En pocos meses, sus fuerzas barrieron el Pacífico y conquistaron un vasto territorio que se extendía desde Manchuria hasta las fronteras de la India. Esta rápida expansión de Japón estuvo impulsada por el deseo de recursos y la creencia en su derecho divino a gobernar Asia. Desde las islas Aleutianas en el norte hasta las islas Salomón en el sur, el imperio japonés se convirtió en una potencia dominante en el Pacífico. Sin embargo, esta sobreextensión de sus fuerzas y la feroz resistencia de las potencias aliadas resultaron insostenibles y condujeron a su eventual caída.
+card_unit_sally_old_flavor	El Mitsubishi Ki-21, o bombardero pesado Tipo 97, fue un bombardero pesado japonés utilizado en la Segunda Guerra Mundial. Se empleó por primera vez en combate durante la Segunda Guerra Sino-Japonesa y en las primeras fases de la guerra del Pacífico. Se fabricaron varias variantes durante la guerra, pero la producción se detuvo en 1944. El nombre clave aliado del Mitsubishi Ki-21 era «Sally».
+card_event_reichsbank_old_flavor	El Reichsbank fue el banco central de Alemania desde 1876 hasta 1945.
+card_event_u_16_old_flavor	El U-16 era un submarino del tipo IIB botado en 1936 y utilizado por la Kriegsmarine alemana durante la Segunda Guerra Mundial como parte de la 3.ª Flotilla de U-Boote. En 1939 el submarino participó en la colocación de minas en el canal de la Mancha y sus alrededores y logró hundir algunos buques mercantes. En octubre de 1939 el U-16 fue atacado por la Royal Navy en el paso de Dover y, mientras intentaba escapar de las cargas de profundidad de ambos barcos, encalló en un banco de arena en el mar del Norte y se perdió con toda la tripulación.
+card_event_mobilization_old_flavor	La movilización de EE. UU. para la Segunda Guerra Mundial fue inmensamente rápida y desempeñó un papel importante en el resultado y la victoria de las fuerzas aliadas. Durante la guerra, más de 16 millones de ciudadanos estadounidenses sirvieron en las fuerzas armadas y, tras la guerra, EE. UU. surgió como una superpotencia indiscutible.
+card_event_workers_unite_old_flavor	La esencia de este lema es que los miembros de las clases trabajadoras de todo el mundo deben cooperar para lograr la victoria en la Segunda Guerra Mundial y superar el conflicto de clases.
+card_event_test_resistance2_old_flavor	El brazo armado de la Resistencia francesa se llamaba Maquis. Eran grupos guerrilleros rurales que luchaban contra la ocupación nazi de Francia y contra el gobierno de Vichy. Al principio los grupos estaban dispersos, pero en 1943 un hombre llamado Jean Moulin logró unirlos en un único movimiento llamado Consejo Nacional de la Resistencia (CNR). Tras ser capturado por la Gestapo y torturado hasta la muerte, Henri Giraud y Charles de Gaulle tomaron el control del CNR. El CNR y otros grupos de la Resistencia trabajaron estrechamente con los Aliados realizando sabotajes, proporcionando inteligencia y llevando a cabo operaciones de resistencia armada, tanto antes como después de la invasión aliada de Normandía.
+card_event_pact_of_steel_old_flavor	El Pacto de Acero se conocía formalmente como el Pacto de Amistad y Alianza entre Alemania e Italia. Fue una alianza militar y política entre Italia y Alemania, firmada en 1939 en Berlín.
+card_event_yank_the_army_weekly_old_buff_text	Esta batalla: desarrollas en cada turno, y también desarrollas una REPRESALIA.
+card_event_u2336_text	Este turno, la defensa de tu CG no puede reducirse por debajo de 1.
+card_unit_115th_text	Esta unidad se convierte en <bold>veterana</> después de actuar. Tras 3 acciones en total, destruye esta unidad.
+card_event_mare_nostrum_old_history_photo_description	Bombardero torpedero SM.79 «Sparviero» sobre el mar Mediterráneo, 1942.
+card_event_yank_the_army_weekly_old_history_photo_decription	Dos soldados estadounidenses leyendo Yank en la isla de Manus, Papúa Nueva Guinea, 1944.
+card_unit_type_98_reconnaissance_seaplane_e11a_title	Hidroavión de reconocimiento Tipo 98 E11A
+card_event_u_16_old_history_photo_description	Submarino tipo IIB de la Kriegsmarine alemana, fecha desconocida.
+card_event_u_16_old_title	U-16
+card_event_u2336_title	U-2336
+card_event_united_we_stand_old_title	UNIDOS PERMANECEMOS
+card_event_ural_factories_old_title	FÁBRICAS DE LOS URALES
+card_event_uranium_club_old_title	PROYECTO URANIO
+card_event_uss_hoel_title	USS Hoel
+card_event_uss_johnston_title	USS Johnston
+card_event_uss_samuel_b_roberts_title	USS Samuel B. Roberts
+card_event_ural_factories_old_history_photo_decription	Fábrica de maquinaria pesada de los Urales, óblast de Sverdlovsk, Rusia, años 1940.
+card_event_test_resistance2_old_title	¡VIVA LA RESISTENCIA!
+card_event_wolfpack_old_title	MANADA DE LOBOS
+card_event_workers_unite_old_title	¡TRABAJADORES DEL MUNDO, UNÍOS!
+card_event_embargo_old_flavor	Cuando Japón invadió la Indochina francesa en 1940, Estados Unidos decidió embargar todas las exportaciones de petróleo a Japón. Más tarde, debido al aumento de las hostilidades japonesas en el Pacífico, la guerra contra China y la alianza japonesa con Alemania e Italia, Estados Unidos también congeló los activos japoneses en América. También embargaron los envíos de chatarra a Japón y cerraron el canal de Panamá al tráfico japonés. Estas medidas golpearon duramente la economía japonesa, ya que el 80 % de sus importaciones de petróleo y el 74 % de sus importaciones de chatarra procedían de Estados Unidos. Como respuesta, los japoneses decidieron atacar Pearl Harbor. Los líderes japoneses de la época confiaban en que un ataque a Pearl Harbor obligaría a Estados Unidos a negociar un compromiso y levantar las duras sanciones, en lugar de librar la larga y sangrienta guerra que llegó después.
+card_event_ural_factories_old_flavor	Cuando los alemanes invadieron la Unión Soviética en 1941, casi 16 millones de civiles soviéticos y 1500 grandes fábricas fueron trasladados a la parte oriental o central del país. Esto permitió a la Unión Soviética continuar su producción militar en los Urales y en el Asia Central soviética a pesar de la pérdida de las zonas industriales occidentales, lo que finalmente le ayudó a superar a los alemanes en la producción de armamento.
+card_event_u_16_old_text	Cuando el enemigo da una orden, descarta una carta al azar.
+card_unit_2nd_california_old_text	Cuando esta unidad recibe daño, previene ese daño, y esta unidad pierde 1 de defensa.
+card_unit_15_cm_autokanone_old_text	Cuando <bold>despliegas</> una unidad, inflige 2 de daño al CG enemigo.
+card_event_wolfpack_old_flavor	La manada de lobos, o «Rudeltaktik» como la llamaban los alemanes, era una táctica de los submarinos alemanes de la Kriegsmarine contra los convoyes durante la batalla del Atlántico. La idea era formar una manada de submarinos y retrasar el ataque hasta que todos los barcos estuvieran en posición para realizar un ataque masivo y organizado. Esta táctica tuvo un efecto devastador en el transporte marítimo aliado.
+card_event_yank_the_army_weekly_old_title	YANK
+card_event_yank_the_army_weekly_old_flavor	Yank, the Army Weekly fue una revista semanal publicada por las fuerzas armadas de Estados Unidos durante la Segunda Guerra Mundial. Yank se publicó por primera vez en 1942 y estaba disponible para todos los miembros en servicio de las fuerzas armadas estadounidenses, con una tirada que superó los 2,5 millones de ejemplares en 41 países, en 21 ediciones. El último número se publicó el 28 de diciembre de 1945. Cada edición se editaba en la ciudad de Nueva York y luego se enviaba a diferentes lugares del mundo para su impresión, donde los editores locales añadían historias locales. Un «elevador de moral» popular entre las tropas era la inclusión de una pin-up en cada número, a menudo con traje de baño u otra ropa seductora. Estas pin-ups presentaban a actrices y artistas de escena famosas.
+must_have_at_least_x_cards_in_hand_text_notifications	Debes tener al menos {0} cartas en la mano
+card_event_yank_the_army_weekly_old_text	Tu CG recibe: «Esta batalla: <bold>desarrollas</> en cada turno, y también desarrollas una REPRESALIA.»
+card_event_uss_hoel_buff_text_text	Tu CG tiene Cortina de humo.
+card_event_united_we_stand_old_text	La defensa de tu CG no puede reducirse por debajo de 1 por daño de combate hasta el inicio de tu próximo turno.
+card_event_hmas_sydney_title	HMAS Sydney
+card_event_hmas_sydney_text	Añade a tu mano 3 cartas neutrales con un coste total de 8.
+card_event_airborne_title	Aerotransportada
+card_event_airborne_text	Da a 1 unidad la capacidad de actuar de nuevo este turno. Si es infantería, dale <bold>Choque</>.
+card_event_auld_lang_syne_title	Auld Lang Syne
+card_event_auld_lang_syne_text	Hasta el inicio de tu próximo turno, ambos CG tienen <bold>Inmune</> y las unidades no pueden atacar.
+card_event_blockade_old_title	Bloqueo
+card_event_blockade_old_text	Inflige 1 de daño. Las unidades enemigas en la mano ganan +1 de coste.
+card_event_bouncing_bomb_title	Bomba rebotante
+card_event_bouncing_bomb_text	Inflige 2 de daño a 1 objetivo en la línea de apoyo enemiga. Las cartas enemigas en la mano ganan +1 de coste.
+card_event_close_air_support_old_title	Apoyo aéreo cercano
+card_event_close_air_support_old_text	Da a 1 unidad aliada ataque y defensa igual al número de unidades aliadas de la Fuerza Aérea Británica.
+card_event_command_paralysis_title	Parálisis de mando
+card_event_command_paralysis_text	Cuando el enemigo juegue una orden, pierde todos los kréditos restantes.
+card_event_first_responders_old_title	Primeros auxilios
+card_event_first_responders_old_text	Al final del turno del enemigo, añade 1 «5.ª Brigada de Infantería» a tu línea de apoyo. Dale +1/+1 por cada unidad enemiga.
+card_event_heartguard_through_fire_title	Guardia del corazón a través del fuego
+card_event_heartguard_through_fire_text	Repara por completo 1 unidad aliada. Da +1 de ataque a sus unidades adyacentes.
+card_event_hms_prince_of_wales_title	HMS Prince of Wales
+card_event_hms_prince_of_wales_text	Da a 1 unidad: «Cuando esta unidad destruye una unidad, añade una copia de la unidad destruida a la línea de apoyo.»
+card_event_homeland_front_title	Frente nacional
+card_event_homeland_front_text	Añade 1 «Guarnición» a tu línea de apoyo. Da a todas las unidades aliadas con <bold>Guardia</> +1/+2.
+card_event_intelligence_falsification_title	Falsificación de inteligencia
+card_event_kangaroo_transport_old_title	Transporte Canguro
+card_event_kangaroo_transport_old_text	Da a 1 infantería británica <bold>Blitz</> y +1 <bold>Blindaje pesado</>. También cuenta como un tanque.
+card_event_observer_corps_old_title	Cuerpo de observadores
+card_event_observer_corps_old_text	Elige 1 carta en la mano con coste 4 o más. Dale -2 de coste.
+card_event_rely_on_you_title	Contamos contigo
+card_event_scorched_earth_infiltration_title	Infiltración de tierra quemada
+card_event_scorched_earth_infiltration_text	Da a 1 unidad aliada: «Al final de tu turno, roba 1 carta.»
+card_event_staggering_blow_title	Golpe aturdidor
+card_event_staggering_blow_text	Destruye 1 unidad con un ataque mayor o igual que su defensa.
+card_unit_18th_royal_hussars_title	18.º Húsares Reales
+card_unit_18th_royal_hussars_text	Las cartas aliadas «Demolición» y «Plan» tienen: «Al usarse, inflige 1 de daño a un objetivo enemigo al azar.»
+card_unit_41_commando_title	41.º Comando
+card_unit_41_commando_text	<bold>Despliegue</>: Añade 1 carta «Plan» a la mano de ambos jugadores.
+card_unit_4th_london_brigade_title	4.ª Brigada de Londres
+card_unit_4th_london_brigade_text	<bold>Pinza</>: <bold>Reutilización</>.
+card_unit_51st_highland_division_title	51.ª División Highland
+card_unit_51st_highland_division_text	Las cartas enemigas en la mano y las unidades enemigas en el tablero tienen +2 a sus valores.
+card_unit_7th_armored_division_title	7.ª División Acorazada
+card_unit_7th_armored_division_text	Las unidades enemigas devueltas a la mano por <bold>Retirar</> se descartan.
+card_unit_dorsetshire_regiment_title	Regimiento de Dorsetshire
+card_unit_dorsetshire_regiment_text	Una vez por turno, tras jugar una carta neutral aliada, <bold>desarrolla</> 1 carta de «Demolición», «Producción» o «Plan».
+card_unit_oxford_old_title	Oxford
+card_unit_oxford_old_text	Cuando se despliega una unidad terrestre, iguala su ataque a su defensa.
+card_unit_sas_title	SAS
+card_unit_sas_text	Las cartas aliadas «Demolición» pueden elegir como objetivo el CG.
+card_unit_seaforth_highlanders_title	Highlanders de Seaforth
+card_unit_seaforth_highlanders_text	Cuando esta unidad gana ataque, repárala por completo y luego <bold>Enfrenta</> con 1 unidad enemiga al azar.
+card_unit_valentine_mk_iv_title	Valentine Mk.IV
+card_unit_valentine_mk_iv_text	<bold>Despliegue</>: <bold>Elige una</> — Da a 1 unidad -1/-1 <bold>o</> +1/+1.
+card_event_star_of_bethlehem_title	Estrella de Belén
+card_event_star_of_bethlehem_text	Da a 1 unidad: «Destruye las unidades que reciban daño de combate de esta unidad.»
+card_event_supply_title	Suministros
+card_event_supply_text	<bold>Desarrolla</> 1 carta de tu mazo. Al final de tu próximo turno, descártala.
+card_unit_1st_hunter_regiment_title	1.er Regimiento de Cazadores
+card_unit_1st_hunter_regiment_text	<bold>Despliegue</>: Roba 1 carta del mazo enemigo. Al final del turno, devuélvela a la parte superior del mazo de su dueño.
+card_unit_39th_infantry_regiment_diy_title	39.º Regimiento de Infantería
+card_unit_39th_infantry_regiment_diy_text	<bold>Despliegue</>: <bold>Enfrenta</> con 1 unidad enemiga.
+card_unit_finnish_guard_title	Guardia finlandesa
+card_unit_finnish_guard_text	Durante tu turno, tus unidades <bold>Reutilizada</> tienen <bold>Inmune</>.
+card_event_de_gaulle_title	De Gaulle
+card_event_de_gaulle_text	<bold>Convierte</> la carta superior del mazo enemigo en «Resistencia», luego roba 1 carta.
+card_event_sortie_old_title	Salida
+card_unit_1er_regiment_etranger_old_title	1.er Regimiento de Infantería Extranjera
+card_unit_1er_regiment_etranger_old_text	<bold>Despliegue</>: Gana +1/+1 una vez por cada carta en la mano del enemigo.
+card_unit_b_26_bretagne_old_title	Grupo B-26 Bretaña
+card_unit_b_26_bretagne_old_text	Cuando esta unidad ataca, retira de la parte superior del mazo enemigo tantas cartas como cartas «Resistencia» haya en la mano del enemigo.
+card_unit_bloch_mb_150_old_title	Bloch MB.152
+card_unit_bloch_mb_150_old_text	Cuando las unidades aliadas reciben daño, no pueden perder <bold>Movilizar</>.
+card_unit_char_b1_bis_old_title	Char B1 bis
+card_unit_char_b1_bis_old_text	Cuando esta unidad pierde <bold>Movilizar</>, roba 1 carta.
+card_event_anti_fascist_forces_title	Fuerzas antifascistas
+card_event_anti_fascist_forces_text	Haz que 1 unidad <bold>Enfrenta</> con todas las unidades enemigas.
+card_event_desperate_gamble_title	Apuesta desesperada
+card_event_desperate_gamble_text	Da a tu CG: «Al inicio de tu turno, tu CG pierde 2 de defensa. Añade la unidad superior de tu mazo a la línea de apoyo y dale <bold>Blitz</>.»
+card_event_position_assault_title	Asalto a la posición
+card_event_position_assault_text	<bold>Retira</> 1 unidad. Al inicio de tu próximo turno, repite este efecto una vez.
+card_event_rapid_engagement_old_title	Combate rápido
+card_event_rapid_engagement_old_text	Da a 1 unidad terrestre aliada: «No puede ser <bold>inmovilizada</>, y no puede ser elegida como objetivo de órdenes enemigas.»
+card_event_reuse_title	Reutilización
+card_event_reuse_text	<bold>Desarrolla</> 1 carta entre las que ya hayas jugado.
+card_event_second_front_old_title	Segundo frente
+card_event_second_front_old_text	Retira 1 unidad. Al final del próximo turno enemigo, devuélvela y crea una copia de ella.
+card_unit_5_panzergrenadier_old_title	5.º Regimiento Panzergrenadier
+card_unit_heinkel_he_219_old_title	He 219 Uhu
+card_unit_heinkel_he_219_old_text	Cuando tu CG recibe daño de fuentes distintas de «He 219 Uhu», inflige 1 de daño al CG enemigo.
+card_unit_henschel_he_129_old_title	Hs 129
+card_unit_henschel_he_129_old_text	Al enfrentarse a unidades terrestres o CG, esta unidad tiene ataque doble. <bold>Despliegue</>: <bold>Enfrenta</> con 1 unidad enemiga.
+card_unit_jet_protoype_a_old_title	Prototipo a reacción A
+card_unit_jet_protoype_a_old_text	<bold>Despliegue</>: Retira las 6 cartas superiores de tu mazo. Esta unidad gana +1 de ataque por cada carta de coste par retirada.
+card_unit_sd_kfz_9_title	Sd.Kfz. 9
+card_unit_sd_kfz_9_text	Cuando esta unidad actúa, si es posible, haz que las unidades aliadas activen la misma acción.
+card_event_all_rise_in_arms_title	Todos se alzan en armas
+card_event_all_rise_in_arms_text	Elige 1 unidad como objetivo. Activa los efectos de <bold>Despliegue</> dirigidos de todas las unidades aliadas sobre ella.
+card_event_eagle_of_the_ancient_empire_title	Águila del antiguo imperio
+card_event_eagle_of_the_ancient_empire_text	Roba 1 carta. Añade 1 copia en la parte superior de tu mazo.
+card_event_the_meaning_of_weapons_title	El significado de las armas
+card_event_the_meaning_of_weapons_text	Ambos jugadores roban 1 carta. Aumenta en 1 el número de cartas robadas por cada carta con el mismo nombre jugada antes.
+card_unit_obice_da_75_13_old_title	Obús de montaña 75/13
+card_event_air_dominance_over_the_sea_title	Dominio aéreo sobre el mar
+card_event_dare_to_die_title	Atreverse a morir
+card_event_dare_to_die_text	Destruye 1 unidad aliada, luego destruye 1 unidad enemiga al azar.
+card_event_desperate_lone_advance_title	Avance solitario desesperado
+card_event_desperate_lone_advance_text	Elige 1 unidad aliada como objetivo. Destruye todas las demás unidades aliadas y da al objetivo el ataque y la defensa de las unidades destruidas.
+card_event_desperate_resistance_title	Resistencia desesperada
+card_event_desperate_resistance_text	Destruye y <bold>Reutilización</> todas las unidades con mayor ataque.
+card_event_ichioku_gyokusai_title	Ichioku Gyokusai
+card_event_ichioku_gyokusai_text	Inflige 1 de daño a ambos CG. Baraja 1 copia en tu mazo.
+card_event_island_fighting_old_title	Combates en la isla
+card_event_island_fighting_old_text	Da a tu CG +5 de defensa. Si su defensa es 10 o menos, ajústala a 10 en su lugar. Roba 1 carta.
+card_event_maintenance_title	Mantenimiento
+card_event_massed_broadside_title	Andanada masiva
+card_event_massed_broadside_text	Al final del turno, inflige 5 de daño a todas las unidades. Repite dos veces, reduciendo el daño en 1 cada vez.
+card_event_mastery_of_advance_and_retreat_title	Maestría del avance y la retirada
+card_event_mastery_of_advance_and_retreat_text	<bold>Elige una</>: Pierde 1 ranura de kréditos y roba 2 cartas <bold>o</> obtén 2 ranuras de kréditos adicionales, luego elige y descarta 1 carta.
+card_event_raging_tide_behemoth_title	Behemot de la marea furiosa
+card_event_raging_tide_behemoth_text	Roba 1 carta. Roba 1 carta adicional por cada carta naval jugada antes, hasta el límite de tu mano.
+card_event_reconnaissance_old_title	Reconocimiento de largo alcance
+card_event_reconnaissance_old_text	Da a tu CG defensa igual a la suma de las unidades enemigas y las cartas enemigas en la mano.
+card_event_sacrificial_stone_title	Piedra sacrificial
+card_event_sacrificial_stone_text	Elige y descarta 1 carta, luego <bold>Inmoviliza</> a todas las unidades enemigas.
+card_event_scouting_party_old_title	Grupo de exploración
+card_event_scouting_party_old_text	Roba 5 cartas, luego descarta las que no sean unidades japonesas.
+card_event_shifting_doctrine_old_title	Doctrina cambiante
+card_event_shifting_doctrine_old_text	Baraja 1 carta al azar de tu mano en tu mazo, luego roba 2 cartas.
+card_event_wolfish_ambition_title	Ambición lobuna
+card_event_wolfish_ambition_text	<bold>Inmoviliza</> a todas las unidades enemigas. Destruye las que ya estén <bold>inmovilizada</>.
+card_event_yamato_old_title	IJN Yamato
+card_unit_107th_infantry_regiment_title	107.º Regimiento de Infantería
+card_unit_107th_infantry_regiment_text	Cuando otras unidades aliadas reciben daño, esta unidad recibe el daño en su lugar.
+card_unit_1st_independent_transport_regiment_title	1.er Regimiento Independiente de Transporte
+card_unit_1st_independent_transport_regiment_text	<bold>Despliegue</>: Roba de tu mazo 1 carta de coste 1. Si es una unidad, baraja 1 copia de esta unidad en tu mazo.
+card_unit_2nd_independent_mixed_brigade_title	2.ª Brigada Mixta Independiente
+card_unit_2nd_independent_mixed_brigade_text	Mientras esté en la mano, esta unidad tiene +1 de coste por cada carta en la mano.
+card_unit_32nd_infantry_regiment_als_title	32.º Regimiento de Infantería
+card_unit_32nd_infantry_regiment_als_text	Al inicio de tu primer turno, elige y descarta 1 carta, añade 1 carta «Producción» a tu mano y baraja 2 cartas «Producción» en tu mazo.
+card_unit_34th_infantry_regiment_old_title	34.º Regimiento de Infantería
+card_unit_34th_infantry_regiment_old_text	Al final de tu turno, retira la carta superior de tu mazo.
+card_unit_55th_infantry_regiment_title	55.º Regimiento de Infantería
+card_unit_55th_infantry_regiment_text	Cuando una unidad pierde <bold>Cortina de humo</>, da a 1 carta al azar de la mano -2 de coste.
+card_unit_80th_infantry_regiment_japan_title	80.º Regimiento de Infantería
+card_unit_b7a_ryusei_title	B7A Ryusei
+card_unit_e16a_zuiun_title	E16A Zuiun
+card_unit_e16a_zuiun_text	Una vez por turno, cuando se juega una carta aliada de <bold>Inteligencia</>, <bold>Pronóstico</>. <bold>Despliegue</>: Si la carta superior de tu mazo es naval, gana +1/+2 y roba 1 carta.
+card_unit_j5n_tenrai_title	J5N Tenrai
+card_unit_j5n_tenrai_text	Mientras esté en la mano, esta unidad gana -1 de coste al final de tu turno.
+card_event_broken_wings_title	Alas rotas
+card_event_broken_wings_text	Este turno, la defensa de las unidades aliadas no puede reducirse por debajo de 1. Al final del turno, roba 1 carta por cada unidad aliada dañada.
+card_event_hammer_home_old_title	La victoria llega a casa
+card_event_national_restoration_title	¡Restauración nacional!
+card_event_national_restoration_text	Destruye 1 unidad cuyo coste no sea mayor que el número de cartas enemigas reveladas.
+card_unit_pzl_p11c_title	PZL P.11c
+card_event_alter_course_title	¡Cambio de rumbo!
+card_event_alter_course_text	Reordena al azar todas las unidades.
+card_event_artillery_factory_title	Fábrica de artillería
+card_event_artillery_factory_text	Añade a tu mano 2 «Cañón de regimiento OB-25 1943 de 76 mm».
+card_event_august_storm_title	Tormenta de agosto
+card_event_august_storm_text	Inflige 6 de daño a 1 unidad enemiga. Si es destruida, añade a la línea de apoyo una copia de la unidad soviética superior de tu mazo.
+card_event_communism_spreads_across_the_world_title	El comunismo se extiende por el mundo
+card_event_communism_spreads_across_the_world_text	Por cada carta en la mano a la derecha de esta carta, roba 1 carta y obtén 1 kréditos.
+card_event_fearless_sacrifice_title	Sacrificio sin miedo
+card_event_fearless_sacrifice_text	Destruye 1 unidad. Inflige a tu CG daño igual a su coste, hasta 5.
+card_event_fierce_battle_title	Batalla feroz
+card_event_fierce_battle_text	Inflige 2 de daño a 1 unidad aliada y dale +2 de ataque. Al inicio de tu próximo turno, repárala por completo.
+card_event_fight_attack_title	Asalto
+card_event_fight_attack_text	Añade 1 «Il-2M» a tu línea de apoyo. Inflige a 1 unidad enemiga daño igual a su ataque.
+card_event_god_of_war_title	Dios de la guerra
+card_event_god_of_war_text	<bold>Desarrolla</> 1 artillería aliada, dándole -1 de coste y -1 de coste de acción. Da a tu CG: «Cuando una unidad de artillería aliada se despliega, dale +1/+1.»
+card_event_hero_sevastopool_title	Sebastopol heroica
+card_event_hero_sevastopool_text	Añade 1 «Sebastopol» a tu línea de apoyo.
+card_event_iron_industry_title	Industria del acero fundido
+card_event_iron_industry_text	Añade a tu mano 1 tanque, artillería o caza de coste 6 y coste de acción 1. Se determina mediante 3 elecciones.
+card_event_kuban_bookshelf_title	Estantería del Kubán
+card_event_kuban_bookshelf_text	Da a todas las fuerzas aéreas aliadas +1/+2, luego haz que <bold>enfrente</> al azar con todas las unidades enemigas. Repáralas por completo si es posible.
+card_event_mfdf_title	El futuro más brillante
+card_event_mfdf_text	<bold>Discretiza</> los costes de las cartas en la mano.
+card_event_monastyr_old_title	Operación Monastyr
+card_event_monastyr_old_text	Destruye cada unidad enemiga que tenga una unidad de la misma nación con 1 de coste menos, luego añade al azar una de esas unidades al mismo frente.
+card_event_offense_defense_reversal_title	Inversión de ataque y defensa
+card_event_offense_defense_reversal_text	Si hay 3 o más unidades dañadas en el campo de batalla, <bold>Roba</>: Inflige 5 de daño a 1 unidad. Si es destruida, inflige además 4 de daño al CG enemigo.
+card_event_soul_returns_hometown_title	El alma regresa a casa
+card_event_soul_returns_hometown_text	Baraja copias de todas las unidades destruidas en esta batalla en los mazos de sus dueños y ajusta su coste a 4.
+card_event_industry_choose1_artillery_title	Artillería
+card_event_industry_choose1_artillery_text	Estadísticas base 5/6. Tipo: artillería.
+card_event_industry_choose1_fighter_title	Aeronave
+card_event_industry_choose1_fighter_text	Estadísticas base 7/7. Tipo: caza.
+card_event_industry_choose1_tank_title	Tanque
+card_event_industry_choose1_tank_text	Estadísticas base 8/8. Tipo: tanque.
+card_event_industry_choose2_heavy_title	Pesado
+card_event_industry_choose2_heavy_text	A cambio de +2 de coste y +1 de coste de acción, la unidad final gana +2/+3.
+card_event_industry_choose2_light_title	Ligero
+card_event_industry_choose2_light_text	A cambio de que la unidad final gane -1/-1, gana -2 de coste y -1 de coste de acción.
+card_event_industry_choose2_middle_title	Medio
+card_event_industry_choose2_middle_text	Estadísticas sin cambios.
+card_event_industry_choose3_ambush_heavytank_title	Especialización en autoprotección
+card_event_industry_choose3_ambush_heavytank_text	Da a la unidad final <bold>Emboscada</> y +1 <bold>Blindaje pesado</>.
+card_event_industry_choose3_biltz_guard_title	Especialización en defensa de frente
+card_event_industry_choose3_biltz_guard_text	Da a la unidad final <bold>Blitz</> y <bold>Guardia</>.
+card_event_industry_choose3_smokescreen_fury_title	Especialización en ataque decisivo
+card_location_sevastopol_title	Sebastopol
+card_unit_76_mm_regimental_gun_m1943_title	Cañón de regimiento OB-25 1943 de 76 mm
+card_unit_76_mm_regimental_gun_m1943_text	<bold>Despliegue</>: Inflige 2 de daño a 1 unidad enemiga.
+card_unit_industry_artillery_title	Artillería especialmente modificada
+card_unit_industry_fighter_title	Aeronave especialmente modificada
+card_unit_industry_tank_title	Tanque especialmente modificado
+card_unit_mfdf_teach_title	Discretización
+card_unit_mfdf_teach_text	<bold>Discretización</> significa reemplazar todos los números por su rango entre todos los números (sin duplicados).
+card_unit_4th_guards_rifles_old_title	4.º Regimiento de Fusileros de la Guardia
+card_unit_4th_guards_rifles_old_text	Mientras esté en la mano, cada vez que el enemigo roba una carta, esta unidad gana -1 de coste.
+card_unit_676th_infantry_regiment_title	676.º Regimiento de Infantería
+card_unit_bm_8_title	BM-8
+card_unit_bm_8_text	Cuando otras unidades aliadas atacan y destruyen una unidad, pueden actuar de nuevo.
+card_unit_t34_100_title	T-34-100
+card_unit_t34_100_text	Tras atacar, vuelve a la mano. <bold>Despliegue</>: -2 de coste de forma permanente.
+card_event_Industrial_construction_title	Construcción industrial
+card_event_Industrial_construction_text	Si juegas primero, roba 2 cartas. Si juegas segundo, obtén en su lugar 2 ranuras de kréditos adicionales.
+card_event_ambition_title	Ambición
+card_event_ambition_text	Da a todas las unidades enemigas -1/-1. Repite una vez por cada unidad enemiga.
+card_event_beachhead_landing_title	Desembarco en cabeza de playa
+card_event_beachhead_landing_text	<bold>Misión</>: Tu bando mantiene la línea del frente con al menos 3 unidades durante al menos 3 turnos. Da a todas las unidades de tu mazo: «<bold>Despliegue</>: Mueve a la línea del frente y puede actuar de nuevo.»
+card_event_febn_title	Red de radiodifusión del Lejano Oriente
+card_event_febn_text	Ambos jugadores roban 1 carta. Da a 1 unidad 0 de ataque hasta el inicio de tu próximo turno.
+card_event_supply_chain_old_title	Cadena de suministro
+card_event_supply_chain_old_text	Roba 1 carta. Cuando se descarte, añade a tu mano 2 copias con -1 de coste.
+card_event_united_nations_title	Naciones Unidas
+card_event_usa_freedom_song_text	<bold>Retira</> todas las unidades enemigas de la línea del frente, luego destruye todas las unidades de la línea de apoyo enemiga.
+card_unit_100th_infantry_battalion_title	100.º Batallón de Infantería
+card_unit_14th_armored_infantry_regiment_title	14.º Regimiento de Infantería Acorazada
+card_unit_14th_armored_infantry_regiment_text	Una vez por turno, cuando obtengas una ranura de kréditos adicional, destruye 1 unidad enemiga al azar.
+card_unit_47th_infantry_regiment_old_title	47.º Regimiento de Infantería
+card_unit_47th_infantry_regiment_old_text	Cuando obtengas 1 ranura de kréditos adicional, esta unidad gana +4/+4.
+card_unit_b_26_marauder_old_title	B-26 Marauder
+card_unit_b_26_marauder_old_text	Cuando esta unidad ataca el CG enemigo, da a las unidades enemigas +2 de coste de acción.
+card_unit_c47_skytrain_old_title	C-47 Skytrain
+card_unit_c47_skytrain_old_text	No puede atacar. Tus kréditos restantes no se pierden al final de tu turno.
+card_event_taffy_3_text	<bold>Elige una</> — Pierde 4 kréditos y añade Taffy 3 a tu mano, <bold>o</> roba una carta de Taffy 3, <bold>o</> baraja Taffy 3 en tu mazo.
+card_unit_16th_text	<bold>Despliegue</>: Obtén 1 ranura de kréditos. Tras atacar esta unidad, aumenta su coste de acción en 2.
+card_unit_sally_old_text	<bold>Despliegue</>: Si el oponente no controla unidades de la Fuerza Aérea, obtén <bold>Furia</>.
+card_event_critical_damage_old_text	Todas las unidades enemigas obtienen: «Esta unidad queda <bold>inmovilizada</> cuando recibe daño».
+card_event_expanded_reich_research_old_text	<bold>Elige una</>: añade ACEITE SINTÉTICO a la mano O añade INVESTIGACIÓN AVANZADA DEL REICH a la mano.
+card_event_advanced_reich_research_old_text	<bold>Elige una</>: añade SUBMARINO TIPO XXI a la mano O añade PROYECTO URANIO a la mano.
+card_event_reich_research_old_text	<bold>Elige una</>: añade BOMBA VOLADORA V-1 a la mano O añade INVESTIGACIÓN AMPLIADA DEL REICH a la mano.
+card_event_endless_war_text	Roba 5 cartas. Baraja 2 copias de «En el silencio» en tu mazo. Al inicio de tu próximo turno, obtén 18 kréditos.
+card_event_ural_factories_old_text	Da a todas las unidades de tu mano +1/+1. Al inicio de tu próximo turno, no puedes obtener ranuras de kréditos.
+card_event_taffy_3_dev1_text	Pierde 4 kréditos y añade Taffy 3 a tu mano. (Sin efecto si tienes 3 o menos kréditos.)
+card_unit_alpine_elite_text	Una vez por turno, cuando una unidad <bold>alpina</> aliada es <bold>añadida</> o <bold>desplegada</>, da a todas las unidades aliadas +2/+2.
+card_event_uranium_club_old_text	<bold>Inmoviliza</> a todas las unidades enemigas. Durante 2 turnos, el enemigo no puede jugar órdenes ni desplegar unidades.
+card_event_rush_production_old_text	Este turno, cada vez que <bold>despliegues</> una unidad aliada, inflíjele 1 de daño y obtén 1 kréditos.
+card_unit_115th_vet_text	Cuando esta unidad se convierte en <bold>veterana</>, inflige 3 de daño al CG enemigo, luego <bold>convierte</> esta unidad en una copia base de sí misma y dale +3 de ataque.
+card_event_critical_damage_old_buff_text	Cuando esta unidad recibe daño, <bold>inmovilízala</>.
+card_event_sortie_old_text	Da a 1 unidad <bold>Movilizar</> <bold>Furia</> este turno. Al final del turno, repárala por completo.
+card_unit_5_panzergrenadier_old_text	<bold>Pinza</>: <bold>Furia</>.
+card_unit_obice_da_75_13_old_text	<bold>Despliegue</>: Da a las unidades aliadas <bold>alpina</> <bold>Furia</> hasta el final del turno.
+card_event_yamato_old_text	Da a todas las unidades japonesas aliadas: «<bold>Destrucción</>: Inflige 2 de daño al CG enemigo.»
+card_event_hammer_home_old_text	Añade una copia de 1 unidad aliada <bold>exiliada</> al mismo frente. Ambas obtienen +2/+2 y -1 de coste de acción.
+card_event_industry_choose3_smokescreen_fury_text	Da a la unidad final <bold>Cortina de humo</> y <bold>Furia</>.
+card_unit_676th_infantry_regiment_text	<bold>Destrucción</>: Roba la carta de mayor coste de tu mazo.
+card_unit_32nd_highland_regiment_title	32.º Regimiento Highland
+card_unit_32nd_highland_regiment_text	Después de que otra unidad aliada ataque y destruya una unidad enemiga, repárala por completo.
+card_unit_valentine_mk_iv_chooseOneCards0	Da a 1 unidad -1/-1.
+card_unit_valentine_mk_iv_chooseOneCards1	Da a 1 unidad +1/+1.
+card_event_intelligence_falsification_text	Cuando el enemigo juegue una orden, primero <bold>convierte</> su orden en 1 orden de coste similar. Si es una orden con objetivo, solo afecta a objetivos válidos.
+card_event_rely_on_you_text	Activa <bold>Despliegue</> en 1 carta de unidad en la mano. Si es un despliegue con objetivo, solo afecta a objetivos válidos.
+card_event_maintenance_chooseOneCards1	Roba 2 cartas y dales +1 de coste.
+card_event_mastery_of_advance_and_retreat_chooseOneCards0	Pierde 1 ranura de kréditos y roba 2 cartas.
+card_event_mastery_of_advance_and_retreat_chooseOneCards1	Elige y descarta 1 carta y obtén 2 ranuras de kréditos adicionales.
+card_unit_1st_independent_transport_regiment_selectHandCardNotifyText	No hay cartas de coste 1 en tu mazo.
+card_unit_100th_infantry_battalion_text	Al final de tu turno, esta unidad gana +1/+1 y destruye todas las unidades con menos ataque que ella.
+card_event_air_dominance_over_the_sea_text	<bold>Desarrolla</> 1 carta naval japonesa. Inflige daño igual a su coste, repartido al azar entre todas las unidades enemigas. Baraja tu mazo.
+card_event_maintenance_text	<bold>Elige una</>: Descarta 2 cartas al azar de tu mano <bold>o</> roba 2 cartas y dales +1 de coste.
+card_unit_80th_infantry_regiment_japan_text	Cuando una unidad aliada pierde <bold>Cortina de humo</>, obtiene +1+1.
+card_location_sevastopol_text	Al inicio de tu turno, recibe 2 de daño y añade a tu línea de apoyo 1 infantería soviética de <bold>Guardia</> al azar.
+card_event_united_nations_text	Da a tu CG: «Al inicio de tu turno, <bold>desarrolla</> 1 orden aliada.»
+card_event_maintenance_chooseOneCards0	Descarta 2 cartas al azar de tu mano.
+card_event_august_storm_selectHandCardNotifyText	No hay unidades soviéticas en tu mazo.
+tutorial_mission_title	Misión
+tutorial_mission_text	Completa la misión y juega la carta de misión para obtener su efecto. Al completar la misión, si la carta está en tu mazo, se roba de él.
+comet_replay_ui_title	Repetición de partida
+comet_replay_ui_matchid	ID de partida
+comet_replay_ui_tip	Consulta la guía del servidor Comet
+comet_replay_ui_battle	INICIAR
+comet_replay_ui_viewpoint	Punto de vista
+comet_replay_ui_playerid	INTRODUCE EL ID DEL JUGADOR
+comet_replay_ui_spectate	OBSERVAR
+comet_communication_cut	El rival ha cortado la comunicación
+comet_communication_restored	El rival ha restablecido la comunicación
+card_unit_wards_ohka11_title	OHKA MODELO 11
+card_unit_wards_ohka11_text	Después de que esta unidad ataque, destrúyela.
+card_event_wards_flying_meteor_title	METEORO ARDIENTE
+card_event_wards_flying_meteor_text	Añade 2 OHKA MODELO 11 a tu mano.
+card_unit_wards_g4m2e_title	G4M2E BETTY MODELO 24J
+card_unit_wards_g4m2e_text	Al comienzo de tu turno, añade 2 OHKA MODELO 11 a tu mano.
+card_event_wards_silverplate_title	SILVERPLATE
+card_event_wards_silverplate_text	Obtén 2 espacios de crédito. Añade una MISIÓN ESPECIAL N.º 13 a tu mano.
+card_event_wards_special_mission_13_title	MISIÓN ESPECIAL N.º 13
+card_event_wards_manhattan_project_title	LITTLE BOY
+card_event_wards_manhattan_project_text	Inflige 5 puntos de daño a todos los objetivos enemigos.
+card_event_wards_campaign_guadalcanal4_marine_patrols_title	FAT MAN
+card_event_wards_campaign_guadalcanal4_marine_patrols_text	Inflige 7 puntos de daño a todos los objetivos enemigos.
+card_event_wards_unity_is_strength_cam1_title	PROYECTO MANHATTAN
+card_event_wards_unity_is_strength_cam1_text	Tu cuartel general obtiene +3 de defensa. Añade una CABINA PRESURIZADA a tu mano.
+card_event_wards_campaign_tunis1_blade_force_arrives_title	CABINA PRESURIZADA
+card_event_wards_campaign_tunis1_blade_force_arrives_text	Destruye una unidad aleatoria y añade SILVERPLATE a tu mano.
+card_event_wards_yudizeqiang_title	MÁS FUERTE ANTE EL ENEMIGO
+card_event_wards_yudizeqiang_text	Elige una carta de tu mano y otra de la mano enemiga. <bold>Convierte</> tu carta en una copia de la carta enemiga.
+card_unit_wards_722th_convert_title	722.º REGIMIENTO DE INFANTERÍA
+card_unit_wards_722th_convert_text	Cuando un bando <bold>convierta</> una carta, añade una copia de la carta resultante a tu mano.
+card_event_wards_usa_promo2_title	MELÉ
+card_event_wards_usa_promo2_text	Todas las unidades pasan a ser 1/1 y pierden <bold>Cortina de humo</>, <bold>Emboscada</>, <bold>Destrucción</> y <bold>Guardia</>.
+card_unit_wards_naval_bombardment_cam1_title	GRUPO DE COMBATE FRIULI
+card_unit_wards_naval_bombardment_cam1_text	Al comienzo del turno, si el enemigo tiene al menos tantas unidades como tú, toma el control de esta unidad.
+card_unit_wards_1005th_rifles_cam1_title	BOB SEMPLE
+card_unit_wards_1005th_rifles_cam1_text	Al comienzo de tu turno, esta unidad ataca a tu cuartel general. <bold>Destrucción</>: inflige 1 de daño a tu cuartel general.
+card_event_wards_reserves_cam1_title	ASALTO DE ARTILLERÍA
+card_event_wards_reserves_cam1_text	Llena tu línea de apoyo con KATIUSHAS.
+card_event_wards_mimijianting_title	ESCUCHA SECRETA
+card_event_wards_mimijianting_text	<bold>Desarrolla</> una contramedida.
+card_event_wards_desert_push_cam1_title	¡VUELA MÁS ALTO!
+card_event_wards_desert_push_cam1_text	Tu cuartel general obtiene: «Ganas una ranura de krédito adicional cada turno». Al comienzo de tu cuarto turno, roba esta carta si está en tu mazo.
+card_event_wards_campaign_frostbite_title	DEFENDER MOSCÚ
+card_event_wards_campaign_frostbite_text	<bold>Convierte</> tu cuartel general en Moscú.
+card_event_wards_soviet_promo3_title	MARCHA FORZADA
+card_event_wards_soviet_promo3_text	Elige: Añade 1 o 3 unidades soviéticas aleatorias a tu línea de apoyo e inflige a tu cuartel general daño igual a su defensa total.
+card_event_wards_soviet_promo3_choice_1	Añade 1 unidades soviéticas aleatorias a tu línea de apoyo e inflige a tu cuartel general daño igual a su defensa total.
+card_event_wards_soviet_promo3_choice_3	Añade 3 unidades soviéticas aleatorias a tu línea de apoyo e inflige a tu cuartel general daño igual a su defensa total.
+card_event_wards_campaign_guadalcanal2_base_defense_title	ATAQUE CONJUNTO
+card_event_wards_campaign_guadalcanal2_base_defense_text	<bold>Desarrolla</> un bombardero especial británico o estadounidense. Esta carta se puede jugar hasta 3 veces. Su coste se reduce en 2 tras cada uso. Devuélvela a la parte superior de tu mazo tras el primer y el segundo uso.
+card_event_wards_campaign_tunis3_counterattack_title	BATALLA DE KURSK
+card_event_wards_campaign_tunis3_counterattack_text	Añade un T-34-76D a tu línea de apoyo. Lucha contra una unidad enemiga al azar. Repite hasta llenar la línea. No se aplica la reducción de daño.
+card_event_wards_special_mission_13_text	Añade un B-29 Silverplate y un B-29 Bockscar a tu línea de apoyo.
+card_unit_wards_b29_silverplate_title	B-29 Silverplate
+card_unit_wards_b29_silverplate_text	La primera vez que esta unidad ataque, juega Little Boy gratis e inflige 5 de daño a todos los enemigos.
+card_unit_wards_b29_bockscar_title	B-29 Bockscar
+card_unit_wards_b29_bockscar_text	La primera vez que esta unidad ataque, juega Fat Man gratis e inflige 7 de daño a todos los enemigos.
+card_event_wards_desert_push_cam1_buff_text	Obtienes 1 espacio de krédito adicional cada turno.
+card_event_beachhead_landing_buff_text	Tras controlar la línea del frente durante 3 turnos, las unidades que estén en tu mazo obtienen: Al desplegarse, se mueven a la línea del frente y pueden volver a actuar.
+card_event_united_nations_buff_text	Al inicio de tu turno, desarrolla 1 orden de los Aliados.
+card_event_hms_prince_of_wales_buff_text	Cuando esta unidad destruya una unidad, añade una copia de la unidad destruida a tu línea de apoyo.
+card_event_kangaroo_transport_old_buff_text	Esta unidad también cuenta como tanque.
+card_event_scorched_earth_infiltration_buff_text	Al final de tu turno, roba 1 carta.
+card_event_star_of_bethlehem_buff_text	Destruye a las unidades que reciban daño de combate de esta unidad.
+card_event_desperate_gamble_buff_text	Al inicio de tu turno, tu cuartel general pierde 2 de defensa. Añade la unidad superior de tu mazo a tu línea de apoyo y otórgale Blitz.
+card_event_rapid_engagement_old_buff_text	Esta unidad no puede ser inmovilizada ni ser objetivo de órdenes enemigas.
+card_event_yamato_old_buff_text	Destrucción: Inflige 2 de daño al cuartel general enemigo.
+card_event_broken_wings_buff_text	Durante este turno, el daño no puede reducir la defensa de esta unidad por debajo de 1.
+card_event_god_of_war_buff_text	Cuando despliegues una unidad de artillería aliada, otórgale +1+1.

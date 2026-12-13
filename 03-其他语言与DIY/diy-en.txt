@@ -1,0 +1,531 @@
+card_unit_115th_title	115. Motorisiertes Infanterieregiment
+card_unit_15_cm_autokanone_old_title	15 cm AUTOKANONE
+card_unit_16th_title	16. INFANTERIEREGIMENT
+card_unit_2nd_california_old_title	2. KALIFORNIEN
+card_unit_80th_infantry_regiment_title	80. INFANTERIEREGIMENT
+card_unit_80th_title	80. Motorisiertes Infanterieregiment
+card_event_air_combat_text	<bold>Wähle eins</> — Zerstöre alle Einheiten mit halbprimer Kosten, <bold>oder</> zerstöre alle Einheiten mit nicht zusammengesetzten Kosten.
+card_event_king_rook_text	<bold>Wähle</> — Füge allen feindlichen Zielen 2 Schaden zu, <bold>oder</> dem feindlichen HQ 5 Schaden.
+card_unit_french_expedition_old_text	<bold>Einsatz</>: Füge der Hand des Gegners 1 „Widerstand“-Karte hinzu.
+card_unit_type_98_reconnaissance_seaplane_e11a_text	<bold>Einsatz</>: Wähle und lege 1 Karte ab, füge dann deiner Hand 2 „Tora! Tora! Tora!“-Karten mit Kosten 0 hinzu.
+card_unit_g4m2_text	<bold>Einsatz</>: Mische alle Karten deiner Hand in dein Deck. Füge deiner Hand eine gleiche Anzahl „Kamikaze“-Karten hinzu.
+card_event_dead_silence_text	<bold>Ziehe</>: Zerstöre dein HQ.
+card_unit_80th_text	<bold>Zangenangriff</>: <bold>Hinterhalt</>, <bold>Blitz</>.
+card_event_uss_johnston_text	<bold>Rückzug</> 1 feindlicher Einheit. <bold>Unterdrücke</> ihre benachbarten Einheiten.
+card_event_dunkirk_evacuation_text	<bold>Rückzug</> aller verbündeten Einheiten. Für jede Einheit, die auf die Hand zurückkehrt, zerstöre zufällig 1 feindliche Einheit.
+card_unit_15_cm_autokanone_old_history_photo_decription	Eine deutsche 15-cm-Feldkanonenstellung nahe Cherbourg, Frankreich, 1944.
+card_unit_french_expedition_old_history_photo_decription	Ein marokkanischer Goumier schärft sein Bajonett, Italien, 1944.
+card_event_critical_damage_old_history_photo_description	Eine Spitfire greift während der Schlacht um England 1940 einen deutschen Heinkel He 111 Bomber an.
+card_event_rush_production_old_history_photo_decription	Start einer V-2-Rakete, 1943.
+card_event_united_we_stand_old_history_photo_decription	Ein amerikanisches Propagandaplakat aus der Zeit des Zweiten Weltkriegs.
+card_event_advanced_reich_research_old_title	FORTGESCHRITTENE REICHSFORSCHUNG
+card_event_air_combat_title	LUFTKAMPF
+card_unit_alpine_elite_title	ALPENELITE
+card_event_ancient_empire_old_title	ALTES REICH
+card_event_arming_resistance_old_title	DER WIDERSTAND WIRD BEWAFFNET
+card_event_night_witches_old_text	Füge deiner Hand 1 „Po-2-II“ hinzu. Mische 1 „Nachthexe“ in dein Deck.
+card_event_test_resistance2_old_text	Füge der Hand des Gegners 1 „Widerstand“-Karte hinzu. Ziehe 1 Karte.
+card_event_arming_resistance_old_text	Füge der Hand des Gegners 1 „Widerstand“-Karte hinzu. Verdopple die Kosten und Anzahl aller „Widerstand“-Karten in der Hand des Gegners.
+card_event_five_nations_elite_text	Füge deiner Hand 1 Kopie hinzu. Ziehe 1 Karte aus der Elite der Fünf Nationen (inklusive Reserven).
+card_event_liberation_old_text	Füge der Hand des Gegners 3 „Widerstand“-Karten hinzu. Gib deinem HQ Verteidigung in Höhe der Anzahl der Karten in der Hand des Gegners.
+card_event_expanded_reich_research_old_chooseOneCards1	Füge deiner Hand ERWEITERTE REICHSFORSCHUNG hinzu.
+card_event_reich_research_old_chooseOneCards1	Füge deiner Hand ERWEITERTE REICHSFORSCHUNG hinzu.
+card_event_expanded_reich_research_old_chooseOneCards0	Füge deiner Hand SYNTHETISCHES ÖL hinzu.
+card_event_advanced_reich_research_old_chooseOneCards0	Füge deiner Hand U-BOOT TYP XXI hinzu.
+card_event_advanced_reich_research_old_chooseOneCards1	Füge deiner Hand URANPROJEKT hinzu.
+card_event_reich_research_old_chooseOneCards0	Füge deiner Hand V-1 FLUGBOMBE hinzu.
+card_event_enemy_infiltration_flavor	Nach Frankreichs Niederlage 1940 kapitulierte die Regierung Pétain und errichtete das deutschfreundliche Vichy-Regime, das die Nationalparole in „Travail, Famille, Patrie“ (Arbeit, Familie, Vaterland) änderte. Die von Charles de Gaulle geführte Bewegung „Freies Frankreich“ wurde in London gegründet und rief die Bevölkerung des französischen Mutterlandes zum Untergrundwiderstand auf. Der auf Plakaten zu sehende Slogan „Vive la résistance!“ war der wirkungsvollste Schlachtruf dieser Zeit – er bedeutet „Es lebe der Widerstand!“ – und wurde häufig benutzt, um die Moral zu heben und die Bevölkerung für Sabotage, Aufklärung und Guerillaaktionen zu mobilisieren. De Gaulle hielt seine Reden über den Rundfunk der BBC.
+card_event_scorched_tactic_flavor	Nach der alliierten Landung in der Normandie 1944 zogen sich die deutschen Streitkräfte an der Westfront stetig zurück. Hitler befahl eine Politik der verbrannten Erde für Paris und forderte die vollständige Zerstörung der Stadt – doch der Befehl wurde vom örtlichen Stadtkommandanten missachtet, und Paris blieb verschont. An der Ostfront dagegen wandten die deutschen Streitkräfte solche Taktiken beim Rückzug aus sowjetischem Gebiet umfassend an, wodurch weite Landstriche in Trümmer lagen und zahllose Zivilisten vertrieben wurden. Dies gilt als eine der umstrittensten strategischen Maßnahmen in der Kriegsgeschichte.
+card_event_embargo_old_text	Alle feindlichen Einheiten haben während des nächsten Zuges des Gegners +2 Aktionskosten.
+card_event_suppression_fire_old_text	Alle feindlichen Einheiten in der Nachschublinie haben bis zum Beginn deines nächsten Zuges -3 Angriff.
+card_event_dunkirk_evacuation_history_photo_decription	Rückzug alliierter (britischer und französischer) Truppen, 1940.
+card_event_wolfpack_old_history_photo_description	Ein alliierter Handelsschiff wird von einem deutschen U-Boot beschossen, Datum unbekannt.
+card_event_reich_research_old_history_photo_description	Ein Me 262 Jagdflugzeug wird in einem unterirdischen Straßentunnel gebaut, ca. 1944–45.
+card_event_rush_production_old_flavor	Als sich die Lage Deutschlands im Zweiten Weltkrieg verschlechterte, wurden neue Waffenkonstruktionen häufig überstürzt in Produktion gegeben, was oft zu schlechten und enttäuschenden Ergebnissen auf dem Schlachtfeld führte. Es gab einige erfolgreiche neue Waffen, die überhastet in Produktion gingen, etwa die V-2-Rakete, das Sturmgewehr StG 44 und die Strahlflugzeuge, doch sie kamen zu spät, um entscheidend zu wirken. Ein Beispiel für eine gescheiterte „Superwaffe“, die überstürzt in Produktion ging, war der Panzer VIII Maus, ein 188 Tonnen schwerer Stahlkoloss mit einer Höchstgeschwindigkeit von 3 km/h. Er galt als nutzloser Berg aus Stahl, der Material und Ressourcen verschlang, die für die Produktion vieler funktionierender Panzer hätten verwendet werden können.
+card_unit_free_french_legion_text	Am Ende deines Zuges fügst du dem feindlichen HQ Schaden in Höhe der Anzahl der „Widerstand“-Karten in der Hand des Gegners zu.
+card_event_reich_research_old_flavor	Zu Beginn des Zweiten Weltkriegs besaß Deutschland einen Vorsprung in industrialisierter und technologischer Kriegführung. Zu Kriegsbeginn erforschte es außerdem die Kernenergie für die Kriegsanstrengungen, doch 1941 entschied man sich, das Atomprogramm aufzugeben und sich auf andere neue Technologien mit unmittelbarerer Wirkung zu konzentrieren. Dazu gehörten das Sturmgewehr 44, das erste in Massen produzierte Sturmgewehr, die V-1-Flugbombe, die Me 262 und die Arado 234 mit Strahltriebwerk – doch bei all diesen war es ein Fall von „zu wenig, zu spät“, der den Ausgang des Krieges nicht wirklich beeinflusste. Da der Krieg sich hinzog und Deutschland zunehmend von Rohstoffen abgeschnitten war, wurde außerdem die Chemieforschung unverzichtbar. Chemiker entwickelten Verfahren zur Herstellung synthetischer Ersatzstoffe für Kautschuk und Benzin, und chemisches Fachwissen war nötig, um die Fabriken dafür aufzubauen und zu betreiben.
+card_event_u_16_old2_text	Zu Beginn des nächsten Zuges des Gegners muss er eine Karte wählen und ablegen.
+card_order_usa_freedom_song_buff_text	Zu Beginn deines Zuges wählst du 1 Karte deiner Hand und kopierst sie. Füge die kopierte Karte deiner Hand hinzu.
+card_event_mobilization_old_history_photo_decription	B-24-Liberator-Werk, Fort Worth, Texas, ca. 1943.
+card_event_imperial_strength_old_flavor	Vor und während des Zweiten Weltkriegs hatte Japan Regionen mit rund 464 Millionen Einwohnern besetzt oder unter seine Kontrolle gebracht. Auf alle Gebiete außer dem japanischen Mutterland und den umliegenden Inseln verzichtete Japan bei der bedingungslosen Kapitulation nach dem Zweiten Weltkrieg.
+card_event_stronger_text	Beide Spieler tauschen ihre Hände. Beende deinen Zug. Kann nicht verwendet werden, wenn du weniger als 4 Karten auf der Hand hast.
+card_event_embargo_old_history_photo_decription	Brennende Schiffe nach dem japanischen Luftangriff auf Pearl Harbor, 1941.
+card_event_critical_damage_old_flavor	Bis zum 31. Oktober 1940, dem Datum, an dem die Schlacht um England allgemein als beendet gilt, hatten die Alliierten 1.547 Flugzeuge verloren und 966 Verluste erlitten. Die Verluste der Achsenmächte, größtenteils Deutsche, umfassten 1.887 Flugzeuge und 4.303 Besatzungsmitglieder. Die meisten abgeschossenen Flugzeuge der Luftwaffe waren Bomber.
+card_event_critical_damage_old_title	KRITISCHER SCHADEN
+card_event_mare_nostrum_old_buff_text	Schaden, den diese Einheit verursacht, erhöht die Verteidigung deines HQ um den gleichen Betrag.
+card_event_dead_silence_title	TOTENSTILLE
+card_event_dunkirk_evacuation_title	EVAKUIERUNG VON DÜNKIRCHEN
+card_event_uss_samuel_b_roberts_text	Füge 1 feindlicher Einheit 2 Schaden zu. Wird sie nicht zerstört, füge allen feindlichen Einheiten 1 Schaden zu.
+card_event_king_rook_chooseOneCards0	Füge allen feindlichen Zielen 2 Schaden zu
+card_event_king_rook_chooseOneCard1	Füge dem feindlichen HQ 2 Schaden zu
+card_event_patriotic_war_old_text	Füge beiden HQ Schaden in Höhe der Hälfte ihrer Verteidigung zu. Aufgerundet.
+card_event_enemy_infiltration_text	Zerstöre eine feindliche Einheit mit Kosten 3 oder weniger. Mische eine Anzahl „Widerstand“-Karten in Höhe ihres Angriffs in das feindliche Deck.
+card_event_type_xxi_boat_old_text	Zerstöre eine Zieleinheit mit Kosten 8 oder weniger. Der Gegner legt 3 Karten ab.
+card_event_wolfpack_old_text	Lege 1 zufällige Karte aus der Hand des Gegners ab. Der Gegner kann zu Beginn seines nächsten Zuges keine Karten ziehen.
+card_event_pact_of_steel_old_text	Ziehe 1 Karte für jede verbündete Einheit, die du kontrollierst.
+card_event_one_roof_old_text	Ziehe 2 Karten. Erhalte 2 Kredits für jeden freundlichen Kredit-Slot, der in dieser Schlacht verloren ging.
+card_event_mobilization_old_text	Ziehe 3 Karten.
+card_event_taffy_3_dev2_text	Ziehe eine Karte von Taffy 3.
+card_event_one_roof_old_flavor	Im Zweiten Weltkrieg wurde das japanische Konzept „Hakkō ichiu“ als Propagandainstrument missbraucht, um imperiale Expansion und Aggression zu rechtfertigen. Die Wendung, die „die ganze Welt unter einem Dach“ bedeutet, wurde als göttlicher Auftrag für Japan ausgelegt, Ostasien und den Pazifik zu einen und zu beherrschen. Diese Ideologie befeuerte Japans aggressive Feldzüge, die als Mission zur Befreiung Asiens vom westlichen Kolonialismus und zur Schaffung einer neuen Ordnung unter japanischer Führung dargestellt wurden. Das Konzept diente auch dazu, die heimische Unterstützung für die Kriegsanstrengungen zu mobilisieren, indem der Krieg als gerechte Sache zur Erfüllung des japanischen Schicksals dargestellt wurde. Doch die brutale Realität der japanischen Besatzung und der in ihrem Namen begangenen Gräueltaten widersprach der idealisierten Vision von „Hakkō ichiu“, führte zu weitverbreitetem Leid und trug letztlich zur Niederlage Japans im Krieg bei.
+card_event_united_we_stand_old_flavor	Während des Zweiten Weltkriegs war die Devise „United we stand, divided we fall“ – oder kurz „United we stand“ – ein Slogan, der nicht nur den amerikanischen Patriotismus, sondern auch die Einheit der alliierten Nationen beschwor. In den USA war diese Devise auf Plakaten, Pin-ups, Postkarten, Knöpfen, Anstecknadeln, Streichholzbriefchen und anderen Erinnerungsstücken des Krieges zu sehen, die den Kriegspatriotismus zeigten.
+card_event_embargo_old_title	EMBARGO
+card_event_endless_war_title	ENDLOSER KRIEG
+card_event_enemy_infiltration_title	FEINDLICHE INFILTRATION
+card_event_expanded_reich_research_old_title	ERWEITERTE REICHSFORSCHUNG
+card_unit_french_expedition_old_title	EXPEDITIONSKORPS
+card_event_imperial_strength_old_history_photo_decription	Kaiser Hirohito von Japan inspiziert Truppen, 8. Januar 1938.
+card_event_ancient_empire_old_history_photo_decription	Feier zum 2.600. Jahrestag des Kaiserreichs Japan, Taiwan, 1940.
+card_unit_free_french_legion_title	FREIE FRANZÖSISCHE LEGION
+card_event_workers_unite_old_history_photo_decription	Arbeiterinnen in einer Fabrik in Leningrad, 1942.
+card_event_five_nations_elite_title	Elite der Fünf Nationen
+card_event_honor_and_loyalty_old_history_photo_decription	Französische Truppen landen 1940 bei Bjerkvik während des Narvik-Feldzugs in Norwegen.
+card_unit_g4m2_title	G4M2
+card_event_patriotic_war_old_title	GROSSER VATERLÄNDISCHER KRIEG
+card_event_workers_unite_old_text	Erhalte 1 zusätzlichen Kredit-Platz. Ziehe 2 Karten.
+card_event_liberation_old_history_decription	General de Gaulle führt eine Befreiungsparade auf den Champs-Élysées an, Paris, Frankreich, 1944.
+card_event_suppression_fire_old_history_photo_decription	Deutsche Artilleristen feuern auf eine Stellung, 1943.
+card_event_uss_hoel_text	Gib 1 freundlicher Einheit: „Dein HQ hat Vernebelung.“
+card_event_mare_nostrum_old_text	Gib einer freundlichen Einheit +1/+1 und: „Schaden, den diese Einheit verursacht, erhöht die Verteidigung deines HQ um den gleichen Betrag.“
+card_event_ancient_empire_old_text	Gib deinem HQ +6 Verteidigung. Gib allen freundlichen Einheiten +1/+1.
+card_event_imperial_strength_old_text	Gib deinem HQ +6 Verteidigung. Gib deinen Einheiten +2 Verteidigung.
+card_order_usa_freedom_song_text	Gib deinem HQ: „Zu Beginn deines Zuges wählst du 1 Karte deiner Hand und kopierst sie. Füge die kopierte Karte deiner Hand hinzu.“
+card_event_honor_and_loyalty_old_title	EHRE UND TREUE
+card_unit_80th_infantry_regiment_text	Hat +2 Angriff, solange sie <bold>Blitz</> hat. Wenn diese Einheit eine Einheit zerstört, erhält sie <bold>Blitz</> und wird repariert.
+card_event_imperial_strength_old_title	KAISERLICHE MACHT
+card_event_great_expanse_old_history_photo_decription	Japanische Marineinfanteristen während der Schlacht um Shanghai, 1937.
+card_event_one_roof_old_history_photo_description	Japanische Piloten versammelt unter dem Banner von „Hakkō ichiu“ im Pazifikkrieg.
+card_event_enemy_infiltration_history_photo_decription	18. Juni 1940 — De Gaulles Rundfunkansprache der BBC.
+card_event_king_rook_title	KÖNIGSTURM
+card_unit_sally_old_title	Ki-21 SALLY
+card_unit_sally_old_history_photo_decription	Ki-21-II-Bomber im Flug über einem Gebirgszug, um 1940er Jahre.
+card_event_liberation_old_title	BEFREIUNG
+card_event_mare_nostrum_old_title	MARE NOSTRUM
+card_event_mobilization_old_title	MOBILISIERUNG
+card_event_arming_resistance_old_history_photo_decription	Maquis-Kämpfer im Schatzamt, Frankreich, 1944.
+card_event_mare_nostrum_old_flavor	Mare Nostrum bedeutet auf Lateinisch „Unser Meer“ und war der römische Name für das Mittelmeer. Der Begriff wurde von Mussolini und der faschistischen Propagandamaschinerie häufig verwendet und spiegelte den Traum eines italienischen Imperiums wider, ähnlich dem Römischen Reich, das das Mittelmeer beherrschen sollte. Nach dem Fall Frankreichs 1940 begann Mussolini, britische Besitzungen im Mittelmeer anzugreifen. Es folgte die Schlacht um das Mittelmeer, eine der größten Seekampagnen des Zweiten Weltkriegs, die mit einem alliierten Sieg endete.
+card_event_patriotic_war_old_history_photo_decription	Marschall Konew wird herzlich empfangen, als sowjetische Truppen am 9. Mai 1945 in Prag einziehen.
+card_event_night_witches_old_title	NACHTHEXEN
+card_event_reichsbank_old_text	Im nächsten Zug erhältst du 5 zusätzliche Kredits.
+card_event_night_witches_old_flavor	Die Nachthexen, „die Nachthexen“ auf Deutsch, war der deutsche Spitzname für die Pilotinnen des 588. Nachtbomberregiments der sowjetischen Luftwaffe. Das Regiment führte Störangriffe und Präzisionsbombenflüge durch und flog über 23.000 Einsätze, bei denen über 3.000 Tonnen Bomben und 26.000 Brandgranaten auf Ziele der Achsenmächte abgeworfen wurden. Sie flogen Polikarpow-U-2-Doppeldecker, die langsam, aber wendig waren; da sie jedoch nur zwei Bomben gleichzeitig tragen konnten, musste jede Pilotin oft acht oder mehr Einsätze pro Nacht fliegen. Das Regiment wurde 1943 in den Gardestatus erhoben und war fortan als 46. „Taman“-Garde-Nachtbomberfliegerregiment bekannt.
+card_event_air_combat_decsiption_text	Nicht zusammengesetzte Zahlen = {1, 2, 3, 5, 7, 11, 13, ...} (1 und alle Primzahlen). Halbprimzahlen = {4, 6, 9, 10, 14, 15, 21, 22, 25, ...} (Produkt zweier Primzahlen).
+card_event_one_roof_old_title	EIN DACH
+card_event_liberation_old_flavor	Am 25. August 1944 wurde Paris von den alliierten Streitkräften, darunter den von Charles de Gaulle geführten Freien Französischen Streitkräften, von der deutschen Besatzung befreit. An diesem Tag führte de Gaulle einen Befreiungsmarsch über die Champs-Élysées an, und am Nachmittag kapitulierte General Dietrich von Choltitz, der letzte Kommandant des von den Nazis besetzten Paris, förmlich vor den Freien Französischen Streitkräften.
+card_event_dunkirk_evacuation_flavor	Am 25. Mai 1940, nachdem die britisch-französischen Streitkräfte unter der schnellen Offensive der mechanisierten Verbände Nazideutschlands zusammengebrochen waren, führte die britische Armee in Dünkirchen die größte militärische Evakuierung der Geschichte durch – eine kleine Hafenstadt im Nordwesten Frankreichs nahe der belgischen Grenze. Obwohl diese groß angelegte Evakuierung mit dem Codenamen „Operation Dynamo“ es Großbritannien und Frankreich ermöglichte, eine enorme Zahl von Truppen mit verschiedenen Schiffen abzuziehen und so wertvolle Kräfte für künftige Gegenangriffe zu bewahren, blieb das gesamte schwere Gerät des britischen Expeditionskorps auf dem europäischen Festland zurück, was der Heimatverteidigung Großbritanniens große Probleme bereitete.
+card_event_pact_of_steel_old_title	STAHLPAKT
+card_event_reich_research_old_title	REICHSFORSCHUNG
+card_event_reichsbank_old_title	REICHSBANK
+card_event_rush_production_old_title	EILPRODUKTION
+card_event_reichsbank_old_history_photo_decription	Verbliebene Reichtümer der Reichsbank, in einem Salzbergwerk vergraben, 1945.
+card_event_scorched_tactic_text	Entferne 1 Einheit. Dein Gegner legt 1 zufällige Karte ab.
+card_event_test_resistance2_old_history_photo_decription	Widerstandskämpfer aus dem Vercors, Frankreich. Datum unbekannt.
+card_event_arming_resistance_old_flavor	Der Widerstand in Frankreich begann, sobald die Deutschen das Land 1940 überfielen und besetzten. Anfangs handelten die Menschen allein, doch allmählich bildeten sich organisierte Gruppen. Die Widerstandsgruppen wurden von den Briten mit Waffen und Ausbildung unterstützt, doch auch Vorkriegswaffen sowie Waffen, die aus deutschen oder Vichy-Arsenalen gestohlen oder erbeutet wurden, kamen zum Einsatz. Nach der Landung in der Normandie wuchs der Widerstand rasch und wurde besser organisiert; von Juni bis Oktober stieg seine Stärke von 100.000 auf 400.000 Männer und Frauen.
+card_event_scorched_tactic_title	VERBRANNTE ERDE
+card_event_stronger_title	STÄRKER
+card_event_suppression_fire_old_title	UNTERDRÜCKUNGSFEUER
+card_event_great_expanse_old_text	Setze deine Kredit-Slots gleich den feindlichen Kredit-Slotsn. Deine Einheiten erhalten +1/+1 für jeden erhaltenen Platz.
+card_event_honor_and_loyalty_old_text	Mische 1 Einheit in das Deck ihres Besitzers. Dieser Spieler zieht 2 Karten.
+card_event_taffy_3_dev3_text	Mische Taffy 3 in dein Deck.
+card_event_pact_of_steel_old_history_photo_decription	Unterzeichnung des Stahlpakts in der Reichskanzlei in Berlin, 1939.
+card_unit_2nd_california_old_history_photo_decription	Soldaten des 184. Infanterieregiments marschieren während der Schlacht um Leyte, 1944.
+card_order_usa_freedom_song_title	Lied der Freiheit
+card_event_usa_freedom_song_title	Lied der Freiheit
+card_event_suppression_fire_old_flavor	Unterdrückungsfeuer, allgemeiner Deckungsfeuer genannt, ist eine militärische Taktik, bei der feindliche Stellungen beschossen werden, um die gegnerischen Kräfte am Ausführen ihrer Mission zu hindern, sei es bei der Verteidigung oder beim Angriff auf eine Stellung.
+card_event_great_expanse_old_title	DIE GROSSE WEITE
+card_event_type_xxi_boat_old_title	U-BOOT TYP XXI
+card_event_taffy_3_title	Taffy 3
+card_unit_15_cm_autokanone_old_flavor	Die 15-cm-Autokanone M. 15/16 war eine schwere Feldkanone, die im Ersten Weltkrieg von Škoda für die Österreichisch-Ungarische Monarchie entworfen und gebaut wurde. Nach dem Anschluss Österreichs und der Besetzung der Tschechoslowakei wurde sie in den Dienst der deutschen Wehrmacht übernommen, doch wegen ihrer besonderen Munition kam sie kaum zum Einsatz und diente hauptsächlich der Küstenverteidigung.
+card_unit_2nd_california_old_flavor	Das 184. Infanterieregiment, auch Second California genannt, ist ein Regiment der US-Armee und besteht seit 1924. Als die USA in den Zweiten Weltkrieg eintraten, bezog das Regiment Verteidigungsstellungen gegen eine erwartete japanische Invasion auf amerikanischem Boden. Erst 1944 kam es in der Schlacht um Leyte zum Kampfeinsatz, und 1945 nahm es an der Schlacht um Okinawa teil. Nach der japanischen Kapitulation wurde das 184. nach Korea entsandt, um die Garnison zu entwaffnen, und diente dort bis 1946 als Besatzungstruppe.
+card_event_night_witches_old_history_decription	Das 588. Nachtbomberregiment, 1942.
+card_event_desperate_gamble_history_photo_decription	Die Ardennenoffensive, 1945.
+card_event_desperate_gamble_flavor	Die Ardennenoffensive, auch als Schlacht in den Ardennen bekannt. Die Alliierten nannten sie aufgrund des Frontverlaufs „Battle of the Bulge“, die deutsche Heeresgruppe B dagegen trug den Decknamen „Unternehmen Wacht am Rhein“. Sie war eine der großen Schlachten des Zweiten Weltkriegs und dauerte vom 16. Dezember 1944 bis zum 25. Januar 1945. Es handelt sich um die Offensive des nationalsozialistischen Deutschlands in den Ardennen im belgischen Wallonien an der Westfront des europäischen Kriegsschauplatzes in den letzten Kriegsphasen.
+card_event_ancient_empire_old_flavor	Das Kaiserreich Japan galt von 1868 bis zur Verabschiedung der Verfassung des modernen Japan von 1947 als Kolonialreich.
+card_unit_french_expedition_old_flavor	Das Französische Expeditionskorps, auch französisches Expeditionskorps in Italien genannt, war eine Streitmacht von 112.000 Soldaten des Freien Frankreich, davon 60 % Maghrebiner (überwiegend Marokkaner) und 40 % Pieds-Noirs (Menschen französischer und anderer europäischer Herkunft, geboren in Algerien unter französischer Herrschaft). Das Korps kämpfte im Italienfeldzug des Zweiten Weltkriegs an der Seite der 5. US-Armee unter dem Kommando von General Alphonse Juin. Das FEC kämpfte im Januar 1944 in der ersten Schlacht um Monte Cassino. Im Mai 1944 beteiligte es sich an der Schlacht um die Gustav-Linie, die es in weniger als zwei Tagen durchbrach und damit einen der brillantesten und kühnsten Vorstöße des Krieges in Italien vollzog. Nach dem Italienfeldzug wurden die Soldaten nach Afrika zurückgezogen, wo sie sich der 1. französischen Armee anschlossen, die nach der Operation Dragoon im Süden Frankreichs landete.
+card_event_honor_and_loyalty_old_flavor	Die Fremdenlegion, deren Motto „Honneur et Fidélité“ (Französisch für „Ehre und Treue“) lautet, war im Zweiten Weltkrieg an mehreren Feldzügen beteiligt, darunter dem Norwegenfeldzug, dem Nordafrikafeldzug und dem Syrien-Libanon-Feldzug. Die 13. Halbbrigade der Fremdenlegion kämpfte im Mai 1940 im norwegischen Feldzug, wo sie in der Schlacht um Narvik schwere Verluste erlitt. Am 4. Juni landete sie in der Bretagne, musste sich aber während des Zusammenbruchs zurückziehen und konnte am 21. Juni, einen Tag vor dem französischen Waffenstillstand, auf einem nach Schottland fahrenden Schiff entkommen. Danach wurde die 13. Halbbrigade in Nordafrika eingesetzt und nahm 1942 als Teil der britischen 8. Armee an der Schlacht um Bir Hakeim teil. Während Deutschland in Nordafrika deutsche Legionäre in die 90. leichte Infanteriedivision der Wehrmacht eingliederte, folgten viele Legionäre dem Aufruf von General Charles de Gaulle und schlossen sich den Freien Französischen Streitkräften an. Einige Legionäre blieben jedoch der Vichy-Regierung treu, und in der Schlacht um Damaskus während des Syrien-Libanon-Feldzugs kam es am 20. Juni bei Kadem zu einem Gefecht, bei dem Legionäre gegen Legionäre kämpften, wobei einer getötet und einer verwundet wurde. Später im Krieg schlossen sich dennoch Tausende Vichy-Legionäre den Freien Französischen Streitkräften an und kämpften in zahlreichen Operationen und Feldzügen, sowohl in Nordafrika als auch in Europa.
+card_event_patriotic_war_old_flavor	Der Große Vaterländische Krieg ist ein Begriff, der in Russland und anderen ehemaligen Sowjetrepubliken (außer den baltischen Staaten und der Ukraine) für den Konflikt an der Ostfront zwischen der Sowjetunion und Deutschland sowie seinen Verbündeten vom 22. Juni 1941 bis zum 9. Mai 1945 verwendet wird. Der Große Vaterländische Krieg wird jedes Jahr am 9. Mai gedacht.
+card_event_great_expanse_old_flavor	Die „Große Weite“ des japanischen Militärs im Zweiten Weltkrieg war ein Ausdruck von Ehrgeiz und Rücksichtslosigkeit. Innerhalb weniger Monate fegten ihre Streitkräfte über den Pazifik und eroberten ein riesiges Gebiet, das sich von der Mandschurei bis an die Grenzen Indiens erstreckte. Diese rasche Expansion Japans war vom Verlangen nach Rohstoffen und dem Glauben an ein göttliches Recht getrieben, Asien zu beherrschen. Von den Aleuten im Norden bis zu den Salomonen im Süden wuchs das japanische Reich zu einem beherrschenden Imperium im Pazifik heran. Doch diese Überdehnung seiner Kräfte und der erbitterte Widerstand der alliierten Mächte erwiesen sich als unhaltbar und führten zu seinem späteren Untergang.
+card_unit_sally_old_flavor	Die Mitsubishi Ki-21, auch Typ 97 Schwerer Bomber genannt, war ein japanischer schwerer Bomber, der im Zweiten Weltkrieg eingesetzt wurde. Er kam erstmals im Zweiten Chinesisch-Japanischen Krieg und in den ersten Phasen des Pazifikkriegs zum Einsatz. Während des Krieges wurden mehrere Varianten gebaut, doch die Produktion wurde 1944 eingestellt. Die alliierte Bezeichnung der Mitsubishi Ki-21 lautete „Sally“.
+card_event_reichsbank_old_flavor	Die Reichsbank war von 1876 bis 1945 die Zentralbank Deutschlands.
+card_event_u_16_old_flavor	Das U-16 war ein U-Boot vom Typ IIB, das 1936 vom Stapel lief und im Zweiten Weltkrieg von der deutschen Kriegsmarine als Teil der 3. U-Boot-Flottille eingesetzt wurde. 1939 beteiligte sich das U-Boot an der Verminung im und um den Ärmelkanal und versenkte einige Handelsschiffe. Im Oktober 1939 wurde das U-16 in der Straße von Dover von der Royal Navy angegriffen; bei dem Versuch, den Wasserbomben beider Schiffe zu entkommen, lief es auf einer Sandbank in der Nordsee auf Grund und ging mit der gesamten Besatzung verloren.
+card_event_mobilization_old_flavor	Die Mobilisierung der USA für den Zweiten Weltkrieg verlief außerordentlich schnell und spielte eine entscheidende Rolle für den Ausgang des Krieges und den Sieg der Alliierten. Während des Krieges dienten über 16 Millionen US-Bürger im Militär, und nach dem Krieg ging die USA als unbestrittene Supermacht hervor.
+card_event_workers_unite_old_flavor	Das Wesen dieses Slogans ist, dass die Mitglieder der Arbeiterklasse auf der ganzen Welt zusammenarbeiten sollten, um im Zweiten Weltkrieg den Sieg zu erringen und den Klassenkonflikt zu überwinden.
+card_event_test_resistance2_old_flavor	Der militante Arm der französischen Résistance hieß Maquis. Es handelte sich um ländliche Guerillagruppen, die gegen die nationalsozialistische Besatzung Frankreichs und die Vichy-Regierung kämpften. Anfangs waren die Gruppen verstreut, doch 1943 gelang es Jean Moulin, sie in einer einzigen Bewegung zu vereinen, dem Conseil National de la Résistance (CNR). Nachdem Jean Moulin von der Gestapo gefangen genommen und zu Tode gefoltert worden war, übernahmen Henri Giraud und Charles de Gaulle die Kontrolle über den CNR. Der CNR und andere Widerstandsgruppen arbeiteten eng mit den Alliierten zusammen, führten Sabotageakte durch, lieferten Informationen und führten bewaffnete Widerstandsoperationen durch, sowohl vor als auch nach der alliierten Invasion in der Normandie.
+card_event_pact_of_steel_old_flavor	Der Stahlpakt war offiziell als Pakt der Freundschaft und des Bündnisses zwischen Deutschland und Italien bekannt. Es war ein militärisches und politisches Bündnis zwischen Italien und Deutschland, das 1939 in Berlin unterzeichnet wurde.
+card_event_yank_the_army_weekly_old_buff_text	Diese Schlacht: Du entwickelst in jedem Zug, und entwickelst außerdem eine VERGELTUNG.
+card_event_u2336_text	In diesem Zug kann die Verteidigung deines HQ nicht unter 1 sinken.
+card_unit_115th_text	Diese Einheit wird nach einer Aktion zu einem <bold>Veteranen</>. Nach insgesamt 3 Aktionen wird diese Einheit zerstört.
+card_event_mare_nostrum_old_history_photo_description	Torpedobomber SM.79 „Sparviero“ über dem Mittelmeer, 1942.
+card_event_yank_the_army_weekly_old_history_photo_decription	Zwei amerikanische Soldaten lesen Yank auf der Insel Manus, Papua-Neuguinea, 1944.
+card_unit_type_98_reconnaissance_seaplane_e11a_title	Typ 98 Aufklärungsflugboot E11A
+card_event_u_16_old_history_photo_description	U-Boot vom Typ IIB der deutschen Kriegsmarine, Datum unbekannt.
+card_event_u_16_old_title	U-16
+card_event_u2336_title	U-2336
+card_event_united_we_stand_old_title	VEREINT STEHEN WIR
+card_event_ural_factories_old_title	URAL-FABRIKEN
+card_event_uranium_club_old_title	URANPROJEKT
+card_event_uss_hoel_title	USS Hoel
+card_event_uss_johnston_title	USS Johnston
+card_event_uss_samuel_b_roberts_title	USS Samuel B. Roberts
+card_event_ural_factories_old_history_photo_decription	Ural-Werk für schwere Maschinen, Gebiet Swerdlowsk, Russland, 1940er Jahre.
+card_event_test_resistance2_old_title	ES LEBE DER WIDERSTAND!
+card_event_wolfpack_old_title	WOLFSRUDEL
+card_event_workers_unite_old_title	ARBEITER DER WELT, VEREINIGT EUCH!
+card_event_embargo_old_flavor	Als Japan 1940 Französisch-Indochina besetzte, beschloss die Vereinigten Staaten ein Ölembargo gegen Japan. Später, aufgrund zunehmender japanischer Feindseligkeiten im Pazifik, des Krieges gegen China und des japanischen Bündnisses mit Deutschland und Italien, froren die Vereinigten Staaten auch japanische Vermögenswerte in Amerika ein. Außerdem verhängten sie ein Embargo für Schrottlieferungen nach Japan und schlossen den Panamakanal für japanische Schiffe. Diese Maßnahmen trafen die japanische Wirtschaft hart, da 80 % ihrer Ölimporte und 74 % ihrer Schrottimporte aus den Vereinigten Staaten stammten. Als Antwort beschlossen die Japaner, Pearl Harbor anzugreifen. Japans damalige Führung war zuversichtlich, dass ein Angriff auf Pearl Harbor die Vereinigten Staaten zu einem Kompromiss zwingen und die harten Sanktionen aufheben würde, anstatt sich auf den langen und blutigen Krieg einzulassen, der später folgte.
+card_event_ural_factories_old_flavor	Als die Deutschen 1941 die Sowjetunion überfielen, wurden fast 16 Millionen sowjetische Zivilisten und 1.500 große Fabriken in den östlichen und mittleren Teil des Landes verlegt. So konnte die Sowjetunion ihre militärische Produktion im Ural und in Sowjetisch-Mittelasien trotz des Verlusts der westlichen Industriegebiete fortsetzen, was ihr half, die Deutschen in der Rüstungsproduktion schließlich zu übertreffen.
+card_event_u_16_old_text	Wenn der Gegner einen Befehl gibt, legt er eine zufällige Karte ab.
+card_unit_2nd_california_old_text	Wenn diese Einheit Schaden nimmt, verhindere diesen Schaden, und diese Einheit verliert 1 Verteidigung.
+card_unit_15_cm_autokanone_old_text	Wenn du eine Einheit <bold>einsetzt</>, füge dem feindlichen HQ 2 Schaden zu.
+card_event_wolfpack_old_flavor	Das Wolfsrudel, oder „Rudeltaktik“, wie die Deutschen es nannten, war eine Taktik der deutschen U-Boote der Kriegsmarine gegen Konvois während der Atlantikschlacht. Die Idee war, ein Rudel von U-Booten zu bilden und den Angriff zu verzögern, bis alle Boote in Position waren, um einen massierten, organisierten Angriff durchzuführen. Diese Taktik hatte verheerende Auswirkungen auf die alliierte Schifffahrt.
+card_event_yank_the_army_weekly_old_title	YANK
+card_event_yank_the_army_weekly_old_flavor	Yank, the Army Weekly war eine Wochenzeitschrift des US-Militärs während des Zweiten Weltkriegs. Yank erschien erstmals 1942 und stand allen dienenden Angehörigen des US-Militärs zur Verfügung; die Auflage überstieg 2,5 Millionen Exemplare in 41 Ländern, in 21 Ausgaben. Die letzte Ausgabe erschien am 28. Dezember 1945. Jede Ausgabe wurde in New York City redigiert und dann zum Druck an verschiedene Orte der Welt geschickt, wo lokale Redakteure eigene Geschichten ergänzten. Ein beliebter „Moralaufheller“ unter den Truppen war das Pin-up-Girl, das in jeder Ausgabe zu sehen war, oft in Badebekleidung oder anderer verführerischer Kleidung. Diese Pin-ups zeigten berühmte Schauspielerinnen und Bühnenkünstlerinnen.
+must_have_at_least_x_cards_in_hand_text_notifications	Du musst mindestens {0} Karten auf der Hand haben
+card_event_yank_the_army_weekly_old_text	Dein HQ erhält: „Diese Schlacht: Du <bold>entwickelst</> in jedem Zug, und entwickelst außerdem eine VERGELTUNG.“
+card_event_uss_hoel_buff_text_text	Dein HQ hat Vernebelung.
+card_event_united_we_stand_old_text	Die Verteidigung deines HQ kann bis zum Beginn deines nächsten Zuges durch Kampfschaden nicht unter 1 gesenkt werden.
+card_event_hmas_sydney_title	HMAS Sydney
+card_event_hmas_sydney_text	Füge deiner Hand 3 neutrale Karten mit einem Gesamtwert von 8 hinzu.
+card_event_airborne_title	Luftlandung
+card_event_airborne_text	Gib 1 Einheit die Fähigkeit, in diesem Zug erneut zu agieren. Ist sie Infanterie, gib ihr <bold>Schock</>.
+card_event_auld_lang_syne_title	Auld Lang Syne
+card_event_auld_lang_syne_text	Bis zu Beginn deines nächsten Zuges haben beide HQs <bold>Immun</> und Einheiten können nicht angreifen.
+card_event_blockade_old_title	Blockade
+card_event_blockade_old_text	Füge 1 Schaden zu. Feindliche Einheiten auf der Hand erhalten +1 Kosten.
+card_event_bouncing_bomb_title	Prellbombe
+card_event_bouncing_bomb_text	Füge 1 Ziel in der feindlichen Nachschublinie 2 Schaden zu. Feindliche Karten auf der Hand erhalten +1 Kosten.
+card_event_close_air_support_old_title	Enge Luftunterstützung
+card_event_close_air_support_old_text	Gib 1 freundlichen Einheit Angriff und Verteidigung in Höhe der Anzahl freundlicher britischer Luftwaffen-Einheiten.
+card_event_command_paralysis_title	Kommandolähmung
+card_event_command_paralysis_text	Wenn der Gegner einen Befehl ausspielt, verliert er alle übrigen Kredits.
+card_event_first_responders_old_title	Erste Hilfe
+card_event_first_responders_old_text	Am Ende des Zuges des Gegners füge 1 „5. Infanteriebrigade“ deiner Nachschublinie hinzu. Gib ihr +1/+1 für jede feindliche Einheit.
+card_event_heartguard_through_fire_title	Herzgarde durch das Feuer
+card_event_heartguard_through_fire_text	Repariere 1 freundliche Einheit vollständig. Gib ihren benachbarten Einheiten +1 Angriff.
+card_event_hms_prince_of_wales_title	HMS Prince of Wales
+card_event_hms_prince_of_wales_text	Gib 1 Einheit: „Wenn diese Einheit eine Einheit zerstört, füge eine Kopie der zerstörten Einheit der Nachschublinie hinzu.“
+card_event_homeland_front_title	Heimatfront
+card_event_homeland_front_text	Füge deiner Nachschublinie 1 „Garnison“ hinzu. Gib allen freundlichen <bold>Wache</>-Einheiten +1/+2.
+card_event_intelligence_falsification_title	Verfälschung von Informationen
+card_event_kangaroo_transport_old_title	Känguru-Transport
+card_event_kangaroo_transport_old_text	Gib 1 britischer Infanterie <bold>Blitz</> und +1 <bold>Schwere Panzerung</>. Sie zählt außerdem als Panzer.
+card_event_observer_corps_old_title	Beobachterkorps
+card_event_observer_corps_old_text	Wähle 1 Karte auf deiner Hand mit Kosten von 4 oder mehr. Gib ihr -2 Kosten.
+card_event_rely_on_you_title	Auf dich ist Verlass
+card_event_scorched_earth_infiltration_title	Infiltration der verbrannten Erde
+card_event_scorched_earth_infiltration_text	Gib 1 freundlicher Einheit: „Am Ende deines Zuges ziehe 1 Karte.“
+card_event_staggering_blow_title	Erschütternder Schlag
+card_event_staggering_blow_text	Zerstöre 1 Einheit mit einem Angriff, der größer oder gleich ihrer Verteidigung ist.
+card_unit_18th_royal_hussars_title	18. Königliche Husaren
+card_unit_18th_royal_hussars_text	Freundliche „Sprengung“- und „Plan“-Karten haben: „Wenn gespielt, füge einem zufälligen feindlichen Ziel 1 Schaden zu.“
+card_unit_41_commando_title	41. Commando
+card_unit_41_commando_text	<bold>Einsatz</>: Füge der Hand beider Spieler 1 „Plan“-Karte hinzu.
+card_unit_4th_london_brigade_title	4. Londoner Brigade
+card_unit_4th_london_brigade_text	<bold>Zangenangriff</>: <bold>Bergen</>.
+card_unit_51st_highland_division_title	51. Highland-Division
+card_unit_51st_highland_division_text	Feindliche Karten auf der Hand und feindliche Einheiten auf dem Feld haben +2 bei ihren Werten.
+card_unit_7th_armored_division_title	7. Panzerdivision
+card_unit_7th_armored_division_text	Feindliche Einheiten, die durch einen <bold>Rückzug</> auf die Hand zurückkehren, werden abgelegt.
+card_unit_dorsetshire_regiment_title	Dorsetshire-Regiment
+card_unit_dorsetshire_regiment_text	Einmal pro Zug, nachdem eine freundliche neutrale Karte gespielt wurde, <bold>entwickelst</> du 1 Karte aus „Sprengung“, „Produktion“ oder „Plan“.
+card_unit_oxford_old_title	Oxford
+card_unit_oxford_old_text	Wenn eine Landeinheit eingesetzt wird, setze ihren Angriff gleich ihrer Verteidigung.
+card_unit_sas_title	SAS
+card_unit_sas_text	Freundliche „Sprengung“-Karten können das HQ als Ziel wählen.
+card_unit_seaforth_highlanders_title	Seaforth Highlanders
+card_unit_seaforth_highlanders_text	Wenn diese Einheit Angriff erhält, repariere sie vollständig und <bold>kämpfe</> dann mit 1 zufälligen feindlichen Einheit.
+card_unit_valentine_mk_iv_title	Valentine Mk.IV
+card_unit_valentine_mk_iv_text	<bold>Einsatz</>: <bold>Wähle eins</> — Gib 1 Einheit -1/-1 <bold>oder</> +1/+1.
+card_event_star_of_bethlehem_title	Stern von Bethlehem
+card_event_star_of_bethlehem_text	Gib 1 Einheit: „Zerstöre Einheiten, die durch diese Einheit Kampfschaden erleiden.“
+card_event_supply_title	Nachschub
+card_event_supply_text	<bold>Entwickle</> 1 Karte aus deinem Deck. Am Ende deines nächsten Zuges lege sie ab.
+card_unit_1st_hunter_regiment_title	1. Jägerregiment
+card_unit_1st_hunter_regiment_text	<bold>Einsatz</>: Ziehe 1 Karte aus dem Deck des Gegners. Am Ende des Zuges lege sie oben auf das Deck ihres Besitzers zurück.
+card_unit_39th_infantry_regiment_diy_title	39. Infanterieregiment
+card_unit_39th_infantry_regiment_diy_text	<bold>Einsatz</>: <bold>Kämpfe</> mit 1 feindlichen Einheit.
+card_unit_finnish_guard_title	Finnische Garde
+card_unit_finnish_guard_text	Während deines Zuges haben deine <bold>geborgenen</> Einheiten <bold>Immun</>.
+card_event_de_gaulle_title	De Gaulle
+card_event_de_gaulle_text	<bold>Wandle</> die oberste Karte des feindlichen Decks in „Widerstand“ <bold>um</>, dann ziehe 1 Karte.
+card_event_sortie_old_title	Ausfall
+card_unit_1er_regiment_etranger_old_title	1. Fremdenregiment
+card_unit_1er_regiment_etranger_old_text	<bold>Einsatz</>: Erhalte einmal +1/+1 für jede Karte auf der Hand des Gegners.
+card_unit_b_26_bretagne_old_title	B-26 Gruppe Bretagne
+card_unit_b_26_bretagne_old_text	Wenn diese Einheit angreift, entferne vom Deck des Gegners oben so viele Karten, wie „Widerstand“-Karten auf seiner Hand sind.
+card_unit_bloch_mb_150_old_title	Bloch MB.152
+card_unit_bloch_mb_150_old_text	Wenn freundliche Einheiten Schaden nehmen, können sie keine <bold>Mobilisieren</> verlieren.
+card_unit_char_b1_bis_old_title	Char B1 bis
+card_unit_char_b1_bis_old_text	Wenn diese Einheit <bold>Mobilisieren</> verliert, ziehe 1 Karte.
+card_event_anti_fascist_forces_title	Antifaschistische Streitkräfte
+card_event_anti_fascist_forces_text	Lass 1 Einheit gegen alle feindlichen Einheiten <bold>kämpfen</>.
+card_event_desperate_gamble_title	Verzweifeltes Wagnis
+card_event_desperate_gamble_text	Gib deinem HQ: „Zu Beginn deines Zuges verliert dein HQ 2 Verteidigung. Füge die oberste Einheit deines Decks der Nachschublinie hinzu und gib ihr <bold>Blitz</>.“
+card_event_position_assault_title	Positionssturm
+card_event_position_assault_text	<bold>Rückzug</> von 1 Einheit. Zu Beginn deines nächsten Zuges wiederhole diesen Effekt einmal.
+card_event_rapid_engagement_old_title	Schnelles Gefecht
+card_event_rapid_engagement_old_text	Gib 1 freundlicher Landeinheit: „Kann nicht <bold>festgesetzt</> werden und kann nicht von feindlichen Befehlen als Ziel gewählt werden.“
+card_event_reuse_title	Wiederverwendung
+card_event_reuse_text	<bold>Entwickle</> 1 Karte aus den Karten, die du bereits gespielt hast.
+card_event_second_front_old_title	Zweite Front
+card_event_second_front_old_text	Entferne 1 Einheit. Am Ende des nächsten Zuges des Gegners bringe sie zurück und erstelle eine Kopie.
+card_unit_5_panzergrenadier_old_title	5. Panzergrenadierregiment
+card_unit_heinkel_he_219_old_title	He 219 Uhu
+card_unit_heinkel_he_219_old_text	Wenn dein HQ Schaden durch andere Quellen als „He 219 Uhu“ erleidet, füge dem feindlichen HQ 1 Schaden zu.
+card_unit_henschel_he_129_old_title	Hs 129
+card_unit_henschel_he_129_old_text	Gegen Landeinheiten und HQs hat diese Einheit doppelten Angriff. <bold>Einsatz</>: <bold>Kämpfe</> mit 1 feindlichen Einheit.
+card_unit_jet_protoype_a_old_title	Düsenprototyp A
+card_unit_jet_protoype_a_old_text	<bold>Einsatz</>: Entferne die obersten 6 Karten deines Decks. Diese Einheit erhält +1 Angriff für jede gerade Kostenkarte, die entfernt wurde.
+card_unit_sd_kfz_9_title	Sd.Kfz. 9
+card_unit_sd_kfz_9_text	Wenn diese Einheit agiert, lass nach Möglichkeit freundliche Einheiten dieselbe Aktion auslösen.
+card_event_all_rise_in_arms_title	Alle erheben die Waffen
+card_event_all_rise_in_arms_text	Wähle 1 Einheit als Ziel. Löse die gezielten <bold>Einsatz</>-Effekte aller freundlichen Einheiten auf ihr aus.
+card_event_eagle_of_the_ancient_empire_title	Adler des alten Reiches
+card_event_eagle_of_the_ancient_empire_text	Ziehe 1 Karte. Füge 1 Kopie oben auf dein Deck hinzu.
+card_event_the_meaning_of_weapons_title	Die Bedeutung der Waffen
+card_event_the_meaning_of_weapons_text	Beide Spieler ziehen 1 Karte. Erhöhe die Anzahl gezogener Karten um 1 für jede Karte mit gleichem Namen, die zuvor gespielt wurde.
+card_unit_obice_da_75_13_old_title	75/13 Gebirgshaubitze
+card_event_air_dominance_over_the_sea_title	Luftherrschaft über dem Meer
+card_event_dare_to_die_title	Todesmut
+card_event_dare_to_die_text	Zerstöre 1 freundliche Einheit, dann zerstöre 1 zufällige feindliche Einheit.
+card_event_desperate_lone_advance_title	Verzweifelter Alleingang
+card_event_desperate_lone_advance_text	Wähle 1 freundliche Einheit als Ziel. Zerstöre alle anderen freundlichen Einheiten und gib dem Ziel den Angriff und die Verteidigung der zerstörten Einheiten.
+card_event_desperate_resistance_title	Verzweifelter Widerstand
+card_event_desperate_resistance_text	Zerstöre und <bold>berge</> alle Einheiten mit dem höchsten Angriff.
+card_event_ichioku_gyokusai_title	Ichioku Gyokusai
+card_event_ichioku_gyokusai_text	Füge beiden HQs 1 Schaden zu. Mische 1 Kopie in dein Deck.
+card_event_island_fighting_old_title	Inselkämpfe
+card_event_island_fighting_old_text	Gib deinem HQ +5 Verteidigung. Wenn seine Verteidigung 10 oder weniger beträgt, setze sie stattdessen auf 10. Ziehe 1 Karte.
+card_event_maintenance_title	Wartung
+card_event_massed_broadside_title	Massierte Breitseite
+card_event_massed_broadside_text	Am Ende des Zuges füge allen Einheiten 5 Schaden zu. Wiederhole dies zweimal, wobei der Schaden jedes Mal um 1 sinkt.
+card_event_mastery_of_advance_and_retreat_title	Meisterschaft von Vorstoß und Rückzug
+card_event_mastery_of_advance_and_retreat_text	<bold>Wähle eins</>: Verliere 1 Kredit-Slot und ziehe 2 Karten <bold>oder</> erhalte 2 zusätzliche Kredit-Slots und wähle und lege 1 Karte ab.
+card_event_raging_tide_behemoth_title	Tobender Gezeitenbehemoth
+card_event_raging_tide_behemoth_text	Ziehe 1 Karte. Ziehe für jede zuvor gespielte Marinekarte 1 zusätzliche Karte, bis zum Handkartenlimit.
+card_event_reconnaissance_old_title	Weitreichende Aufklärung
+card_event_reconnaissance_old_text	Gib deinem HQ Verteidigung in Höhe der Summe aus feindlichen Einheiten und feindlichen Karten auf der Hand.
+card_event_sacrificial_stone_title	Opferstein
+card_event_sacrificial_stone_text	Wähle und lege 1 Karte ab, dann alle feindlichen Einheiten <bold>festsetzen</>.
+card_event_scouting_party_old_title	Aufklärungstrupp
+card_event_scouting_party_old_text	Ziehe 5 Karten, dann lege alle ab, die keine japanischen Einheiten sind.
+card_event_shifting_doctrine_old_title	Wechselnde Doktrin
+card_event_shifting_doctrine_old_text	Mische 1 zufällige Karte auf deiner Hand in dein Deck und ziehe dann 2 Karten.
+card_event_wolfish_ambition_title	Wölfischer Ehrgeiz
+card_event_wolfish_ambition_text	Alle feindlichen Einheiten <bold>festsetzen</>. Zerstöre jene, die bereits <bold>festgesetzt</> sind.
+card_event_yamato_old_title	IJN Yamato
+card_unit_107th_infantry_regiment_title	107. Infanterieregiment
+card_unit_107th_infantry_regiment_text	Wenn andere freundliche Einheiten Schaden nehmen, erleidet stattdessen diese Einheit den Schaden.
+card_unit_1st_independent_transport_regiment_title	1. Selbständiges Transportregiment
+card_unit_1st_independent_transport_regiment_text	<bold>Einsatz</>: Ziehe 1 Karte mit Kosten 1 aus deinem Deck. Ist es eine Einheit, mische 1 Kopie dieser Einheit in dein Deck.
+card_unit_2nd_independent_mixed_brigade_title	2. Selbständige Gemischte Brigade
+card_unit_2nd_independent_mixed_brigade_text	Solange sie auf der Hand ist, hat diese Einheit +1 Kosten für jede Karte auf der Hand.
+card_unit_32nd_infantry_regiment_als_title	32. Infanterieregiment
+card_unit_32nd_infantry_regiment_als_text	Wähle zu Beginn deines ersten Zuges 1 Karte und wirf sie ab, füge deiner Hand 1 „Produktion“-Karte hinzu und mische 2 „Produktion“-Karten in dein Deck.
+card_unit_34th_infantry_regiment_old_title	34. Infanterieregiment
+card_unit_34th_infantry_regiment_old_text	Am Ende deines Zuges entferne die oberste Karte deines Decks.
+card_unit_55th_infantry_regiment_title	55. Infanterieregiment
+card_unit_55th_infantry_regiment_text	Wenn eine Einheit <bold>Vernebelung</> verliert, gib 1 zufälliger Karte auf deiner Hand -2 Kosten.
+card_unit_80th_infantry_regiment_japan_title	80. Infanterieregiment
+card_unit_b7a_ryusei_title	B7A Ryusei
+card_unit_e16a_zuiun_title	E16A Zuiun
+card_unit_e16a_zuiun_text	Einmal pro Zug, wenn eine freundliche <bold>Spionage</>-Karte gespielt wird, <bold>Vorhersage</>. <bold>Einsatz</>: Ist die oberste Karte deines Decks eine Marinekarte, erhalte +1/+2 und ziehe 1 Karte.
+card_unit_j5n_tenrai_title	J5N Tenrai
+card_unit_j5n_tenrai_text	Solange sie auf der Hand ist, erhält diese Einheit am Ende deines Zuges -1 Kosten.
+card_event_broken_wings_title	Gebrochene Flügel
+card_event_broken_wings_text	In diesem Zug kann die Verteidigung freundlicher Einheiten nicht unter 1 sinken. Am Ende des Zuges ziehe 1 Karte für jede beschädigte freundliche Einheit.
+card_event_hammer_home_old_title	Sieg kehrt heim
+card_event_national_restoration_title	Nationale Wiederherstellung!
+card_event_national_restoration_text	Zerstöre 1 Einheit, deren Kosten nicht größer sind als die Anzahl aufgedeckter feindlicher Karten.
+card_unit_pzl_p11c_title	PZL P.11c
+card_event_alter_course_title	Kurswechsel!
+card_event_alter_course_text	Ordne alle Einheiten zufällig neu an.
+card_event_artillery_factory_title	Artilleriefabrik
+card_event_artillery_factory_text	Füge deiner Hand 2 „OB-25 1943 76-mm-Regimentsgeschütz“ hinzu.
+card_event_august_storm_title	Auguststurm
+card_event_august_storm_text	Füge 1 feindlicher Einheit 6 Schaden zu. Wird sie zerstört, füge der Nachschublinie eine Kopie der obersten sowjetischen Einheit deines Decks hinzu.
+card_event_communism_spreads_across_the_world_title	Der Kommunismus breitet sich über die Welt aus
+card_event_communism_spreads_across_the_world_text	Für jede Karte auf deiner Hand rechts von dieser Karte ziehe 1 Karte und erhalte 1 Kredit.
+card_event_fearless_sacrifice_title	Furchtloses Opfer
+card_event_fearless_sacrifice_text	Zerstöre 1 Einheit. Füge deinem HQ Schaden in Höhe ihrer Kosten zu, höchstens 5.
+card_event_fierce_battle_title	Erbitterte Schlacht
+card_event_fierce_battle_text	Füge 1 freundlicher Einheit 2 Schaden zu und gib ihr +2 Angriff. Zu Beginn deines nächsten Zuges repariere sie vollständig.
+card_event_fight_attack_title	Angriffskampf
+card_event_fight_attack_text	Füge deiner Nachschublinie 1 „Il-2M“ hinzu. Füge 1 feindlicher Einheit Schaden in Höhe ihres Angriffs zu.
+card_event_god_of_war_title	Kriegsgott
+card_event_god_of_war_text	<bold>Entwickle</> 1 verbündete Artillerie, und gib ihr -1 Kosten und -1 Aktionskosten. Gib deinem HQ: „Wenn eine freundliche Artillerieeinheit eingesetzt wird, gib ihr +1/+1.“
+card_event_hero_sevastopool_title	Heldenhaftes Sewastopol
+card_event_hero_sevastopool_text	Füge deiner Nachschublinie 1 „Sewastopol“ hinzu.
+card_event_iron_industry_title	Stahlindustrie
+card_event_iron_industry_text	Füge deiner Hand 1 Panzer, Artillerie oder Jäger mit Kosten 6 und Aktionskosten 1 hinzu. Wird durch 3 Entscheidungen bestimmt.
+card_event_kuban_bookshelf_title	Kuban-Bücherregal
+card_event_kuban_bookshelf_text	Gib allen freundlichen Luftstreitkräften +1/+2, dann lass sie zufällig gegen alle feindlichen Einheiten <bold>kämpfen</>. Repariere sie wenn möglich vollständig.
+card_event_mfdf_title	Die beste Zukunft
+card_event_mfdf_text	<bold>Diskretisiere</> die Kosten der Karten auf deiner Hand.
+card_event_monastyr_old_title	Operation Monastyr
+card_event_monastyr_old_text	Zerstöre jede feindliche Einheit, die eine gleichnationale Einheit mit 1 Kosten weniger besitzt, und füge dann zufällig eine dieser Einheiten derselben Front hinzu.
+card_event_offense_defense_reversal_title	Umkehr von Angriff und Verteidigung
+card_event_offense_defense_reversal_text	Wenn sich 3 oder mehr beschädigte Einheiten auf dem Schlachtfeld befinden, <bold>Ziehe</>: Füge 1 Einheit 5 Schaden zu. Wird sie zerstört, füge zusätzlich dem feindlichen HQ 4 Schaden zu.
+card_event_soul_returns_hometown_title	Die Seele kehrt heim
+card_event_soul_returns_hometown_text	Mische Kopien aller in dieser Schlacht zerstörten Einheiten in die Decks ihrer Besitzer und setze ihre Kosten auf 4.
+card_event_industry_choose1_artillery_title	Artillerie
+card_event_industry_choose1_artillery_text	Grundwerte 5/6. Typ: Artillerie.
+card_event_industry_choose1_fighter_title	Flugzeug
+card_event_industry_choose1_fighter_text	Grundwerte 7/7. Typ: Jäger.
+card_event_industry_choose1_tank_title	Panzer
+card_event_industry_choose1_tank_text	Grundwerte 8/8. Typ: Panzer.
+card_event_industry_choose2_heavy_title	Schwer
+card_event_industry_choose2_heavy_text	Um den Preis von +2 Kosten und +1 Aktionskosten erhält die finale Einheit +2/+3.
+card_event_industry_choose2_light_title	Leicht
+card_event_industry_choose2_light_text	Um den Preis, dass die finale Einheit -1/-1 erhält, erhält sie -2 Kosten und -1 Aktionskosten.
+card_event_industry_choose2_middle_title	Mittel
+card_event_industry_choose2_middle_text	Werte unverändert.
+card_event_industry_choose3_ambush_heavytank_title	Spezialisierung Selbstschutz
+card_event_industry_choose3_ambush_heavytank_text	Gib der finalen Einheit <bold>Hinterhalt</> und +1 <bold>Schwere Panzerung</>.
+card_event_industry_choose3_biltz_guard_title	Spezialisierung Frontverteidigung
+card_event_industry_choose3_biltz_guard_text	Gib der finalen Einheit <bold>Blitz</> und <bold>Wache</>.
+card_event_industry_choose3_smokescreen_fury_title	Spezialisierung Vorstoßangriff
+card_location_sevastopol_title	Sewastopol
+card_unit_76_mm_regimental_gun_m1943_title	OB-25 1943 76-mm-Regimentsgeschütz
+card_unit_76_mm_regimental_gun_m1943_text	<bold>Einsatz</>: Füge 1 feindlicher Einheit 2 Schaden zu.
+card_unit_industry_artillery_title	Speziell umgebaute Artillerie
+card_unit_industry_fighter_title	Speziell umgebautes Flugzeug
+card_unit_industry_tank_title	Speziell umgebauter Panzer
+card_unit_mfdf_teach_title	Diskretisierung
+card_unit_mfdf_teach_text	<bold>Diskretisierung</> bedeutet, alle Zahlen durch ihren Rang unter allen Zahlen zu ersetzen (Duplikate entfernt).
+card_unit_4th_guards_rifles_old_title	4. Garde-Schützenregiment
+card_unit_4th_guards_rifles_old_text	Solange sie auf der Hand ist, erhält diese Einheit -1 Kosten, jedes Mal wenn der Gegner eine Karte zieht.
+card_unit_676th_infantry_regiment_title	676. Infanterieregiment
+card_unit_bm_8_title	BM-8
+card_unit_bm_8_text	Wenn andere freundliche Einheiten angreifen und eine Einheit zerstören, können sie erneut agieren.
+card_unit_t34_100_title	T-34-100
+card_unit_t34_100_text	Nach dem Angriff zurück auf die Hand. <bold>Einsatz</>: Dauerhaft -2 Kosten.
+card_event_Industrial_construction_title	Industrieller Aufbau
+card_event_Industrial_construction_text	Wenn du zuerst am Zug bist, ziehe 2 Karten. Wenn du als Zweiter am Zug bist, erhalte stattdessen 2 zusätzliche Kredit-Slots.
+card_event_ambition_title	Ehrgeiz
+card_event_ambition_text	Gib allen feindlichen Einheiten -1/-1. Wiederhole dies einmal für jede feindliche Einheit.
+card_event_beachhead_landing_title	Brückenkopflandung
+card_event_beachhead_landing_text	<bold>Auftrag</>: Deine Seite hält die Front mit mindestens 3 Einheiten für mindestens 3 Züge. Gib allen Einheiten in deinem Deck: „<bold>Einsatz</>: Bewege dich zur Front und kannst erneut agieren.“
+card_event_febn_title	Fernost-Rundfunknetz
+card_event_febn_text	Beide Spieler ziehen 1 Karte. Gib 1 Einheit 0 Angriff bis zum Beginn deines nächsten Zuges.
+card_event_supply_chain_old_title	Versorgungskette
+card_event_supply_chain_old_text	Ziehe 1 Karte. Wenn sie abgelegt wird, füge deiner Hand 2 Kopien mit -1 Kosten hinzu.
+card_event_united_nations_title	Vereinte Nationen
+card_event_usa_freedom_song_text	<bold>Rückzug</> aller feindlichen Einheiten an der Front, dann zerstöre alle Einheiten in der feindlichen Nachschublinie.
+card_unit_100th_infantry_battalion_title	100. Infanteriebataillon
+card_unit_14th_armored_infantry_regiment_title	14. Gepanzertes Infanterieregiment
+card_unit_14th_armored_infantry_regiment_text	Einmal pro Zug, wenn du einen zusätzlichen Kredit-Slot erhältst, zerstöre 1 zufällige feindliche Einheit.
+card_unit_47th_infantry_regiment_old_title	47. Infanterieregiment
+card_unit_47th_infantry_regiment_old_text	Wenn du 1 zusätzlichen Kredit-Slot erhältst, erhält diese Einheit +4/+4.
+card_unit_b_26_marauder_old_title	B-26 Marauder
+card_unit_b_26_marauder_old_text	Wenn diese Einheit das feindliche HQ angreift, gib feindlichen Einheiten +2 Aktionskosten.
+card_unit_c47_skytrain_old_title	C-47 Skytrain
+card_unit_c47_skytrain_old_text	Kann nicht angreifen. Deine verbleibenden Kredits gehen am Ende deines Zuges nicht verloren.
+card_event_taffy_3_text	<bold>Wähle eins</> — Verliere 4 Kredits und füge Taffy 3 deiner Hand hinzu, <bold>oder</> ziehe eine Karte von Taffy 3, <bold>oder</> mische Taffy 3 in dein Deck.
+card_unit_16th_text	<bold>Einsatz</>: Erhalte 1 Kredit-Platz. Nachdem diese Einheit angegriffen hat, erhöhe ihre Aktionskosten um 2.
+card_unit_sally_old_text	<bold>Einsatz</>: Falls der Gegner keine Luftwaffen-Einheiten kontrolliert, erhalte <bold>Schnellfeuer</>.
+card_event_critical_damage_old_text	Alle feindlichen Einheiten erhalten: „Diese Einheit wird bei Schaden <bold>festgesetzt</>.“
+card_event_expanded_reich_research_old_text	<bold>Wähle eins</> – füge deiner Hand SYNTHETISCHES ÖL hinzu ODER füge deiner Hand FORTGESCHRITTENE REICHSFORSCHUNG hinzu.
+card_event_advanced_reich_research_old_text	<bold>Wähle eins</> – füge deiner Hand U-BOOT TYP XXI hinzu ODER füge deiner Hand URANPROJEKT hinzu.
+card_event_reich_research_old_text	<bold>Wähle eins</> – füge deiner Hand V-1 FLUGBOMBE hinzu ODER füge deiner Hand ERWEITERTE REICHSFORSCHUNG hinzu.
+card_event_endless_war_text	Ziehe 5 Karten. Mische 2 Kopien von „In die Stille“ in dein Deck. Zu Beginn deines nächsten Zuges erhältst du 18 Kredits.
+card_event_ural_factories_old_text	Gib allen Einheiten auf deiner Hand +1/+1. Zu Beginn deines nächsten Zuges kannst du keine Kredit-Plätze erhalten.
+card_event_taffy_3_dev1_text	Verliere 4 Kredits und füge Taffy 3 deiner Hand hinzu. (Ohne Wirkung, wenn du 3 oder weniger Kredits hast.)
+card_unit_alpine_elite_text	Einmal pro Zug, wenn eine freundliche <bold>Alpin</>-Einheit <bold>hinzugefügt</> oder <bold>eingesetzt</> wird, erhalten alle freundlichen Einheiten +2/+2.
+card_event_uranium_club_old_text	<bold>Unterdrücke</> alle feindlichen Einheiten. Für 2 Züge kann der Gegner keine Befehle ausspielen oder Einheiten einsetzen.
+card_event_rush_production_old_text	In diesem Zug: Wann immer du eine freundliche Einheit <bold>einsetzt</>, füge ihr 1 Schaden zu und erhalte 1 Kredit.
+card_unit_115th_vet_text	Wenn diese Einheit zu einem <bold>Veteranen</> wird, füge dem feindlichen HQ 3 Schaden zu, <bold>verwandle</> diese Einheit dann in eine Grundkopie ihrer selbst und gib ihr +3 Angriff.
+card_event_critical_damage_old_buff_text	Wenn diese Einheit Schaden nimmt, <bold>setze sie fest</>.
+card_event_sortie_old_text	Gib 1 <bold>Mobilisieren</> Einheit diesen Zug <bold>Schnellfeuer</>. Am Ende des Zuges repariere sie vollständig.
+card_unit_5_panzergrenadier_old_text	<bold>Zangenangriff</>: <bold>Schnellfeuer</>.
+card_unit_obice_da_75_13_old_text	<bold>Einsatz</>: Gib freundlichen <bold>alpin</>-Einheiten bis zum Ende des Zuges <bold>Schnellfeuer</>.
+card_event_yamato_old_text	Gib allen freundlichen japanischen Einheiten: „<bold>Zerstörung</>: Füge dem feindlichen HQ 2 Schaden zu.“
+card_event_hammer_home_old_text	Füge derselben Front eine Kopie von 1 freundlichen <bold>Verbannten</> Einheit hinzu. Beide erhalten +2/+2 und -1 Aktionskosten.
+card_event_industry_choose3_smokescreen_fury_text	Gib der finalen Einheit <bold>Vernebelung</> und <bold>Schnellfeuer</>.
+card_unit_676th_infantry_regiment_text	<bold>Zerstörung</>: Ziehe die teuerste Karte aus deinem Deck.
+card_unit_32nd_highland_regiment_title	32. Highland-Regiment
+card_unit_32nd_highland_regiment_text	Nachdem eine andere freundliche Einheit angreift und eine feindliche Einheit zerstört, repariere sie vollständig.
+card_unit_valentine_mk_iv_chooseOneCards0	Gib 1 Einheit -1/-1.
+card_unit_valentine_mk_iv_chooseOneCards1	Gib 1 Einheit +1/+1.
+card_event_intelligence_falsification_text	Wenn der Gegner einen Befehl ausspielt, <bold>wandle</> ihn zuerst in 1 Befehl ähnlicher Kosten <bold>um</>. Ist es ein Befehl mit Ziel, betrifft er nur gültige Ziele.
+card_event_rely_on_you_text	Löse <bold>Einsatz</> bei 1 Einheitenkarte auf deiner Hand aus. Handelt es sich um einen Einsatz mit Ziel, betrifft er nur gültige Ziele.
+card_event_maintenance_chooseOneCards1	Ziehe 2 Karten und gib ihnen +1 Kosten.
+card_event_mastery_of_advance_and_retreat_chooseOneCards0	Verliere 1 Kredit-Slot und ziehe 2 Karten.
+card_event_mastery_of_advance_and_retreat_chooseOneCards1	Wähle 1 Karte und lege sie ab, und erhalte 2 zusätzliche Kredit-Slots.
+card_unit_1st_independent_transport_regiment_selectHandCardNotifyText	Es gibt keine Karte mit Kosten 1 in deinem Deck.
+card_unit_100th_infantry_battalion_text	Am Ende deines Zuges erhält diese Einheit +1/+1 und zerstört alle Einheiten mit weniger Angriff als sie.
+card_event_air_dominance_over_the_sea_text	<bold>Entwickle</> 1 japanische Marinekarte. Füge Schaden in Höhe ihrer Kosten zu, zufällig verteilt auf alle feindlichen Einheiten. Mische dein Deck.
+card_event_maintenance_text	<bold>Wähle eins</>: Wirf 2 zufällige Karten aus deiner Hand ab <bold>oder</> ziehe 2 Karten und gib ihnen +1 Kosten.
+card_unit_80th_infantry_regiment_japan_text	Wenn eine verbündete Einheit <bold>Vernebelung</> verliert, erhält diese Einheit +1+1.
+card_location_sevastopol_text	Zu Beginn deines Zuges erleidest du 2 Schaden und fügst deiner Nachschublinie 1 zufällige sowjetische <bold>Wache</>-Infanterie hinzu.
+card_event_united_nations_text	Gib deinem HQ: „Zu Beginn deines Zuges <bold>entwickle</> 1 verbündete Anordnung.“
+card_event_maintenance_chooseOneCards0	Wirf 2 zufällige Karten aus deiner Hand ab.
+card_event_august_storm_selectHandCardNotifyText	Es gibt keine sowjetischen Einheiten in deinem Deck.
+tutorial_mission_title	Auftrag
+tutorial_mission_text	Erfülle den Auftrag und spiele die Auftragskarte aus, um ihre Wirkung zu erhalten. Wird der Auftrag erfüllt und befindet sich die Karte in deinem Deck, wird sie aus dem Deck gezogen.
+comet_replay_ui_title	Spielwiederholung
+comet_replay_ui_matchid	Spiel-ID
+comet_replay_ui_tip	Bitte sieh dir die Anleitung zum Comet-Server an
+comet_replay_ui_battle	STARTEN
+comet_replay_ui_viewpoint	Perspektive
+comet_replay_ui_playerid	SPIELER-ID EINGEBEN
+comet_replay_ui_spectate	ZUSCHAUEN
+comet_communication_cut	Gegner hat die Kommunikation unterbrochen
+comet_communication_restored	Gegner hat die Kommunikation wiederhergestellt
+card_unit_wards_ohka11_title	OHKA MODELL 11
+card_unit_wards_ohka11_text	Zerstöre diese Einheit, nachdem sie angegriffen hat.
+card_event_wards_flying_meteor_title	FEURIGER METEOR
+card_event_wards_flying_meteor_text	Füge deiner Hand 2 OHKA MODELL 11 hinzu.
+card_unit_wards_g4m2e_title	G4M2E BETTY MODELL 24J
+card_unit_wards_g4m2e_text	Füge zu Beginn deines Zuges deiner Hand 2 OHKA MODELL 11 hinzu.
+card_event_wards_silverplate_title	SILVERPLATE
+card_event_wards_silverplate_text	Erhalte 2 Kreditplätze. Füge deiner Hand 1 SPEZIALMISSION NR. 13 hinzu.
+card_event_wards_special_mission_13_title	SPEZIALMISSION NR. 13
+card_event_wards_manhattan_project_title	LITTLE BOY
+card_event_wards_manhattan_project_text	Füge allen feindlichen Zielen 5 Schaden zu.
+card_event_wards_campaign_guadalcanal4_marine_patrols_title	FAT MAN
+card_event_wards_campaign_guadalcanal4_marine_patrols_text	Füge allen feindlichen Zielen 7 Schaden zu.
+card_event_wards_unity_is_strength_cam1_title	MANHATTAN-PROJEKT
+card_event_wards_unity_is_strength_cam1_text	Dein HQ erhält +3 Verteidigung. Füge deiner Hand eine DRUCKKABINE hinzu.
+card_event_wards_campaign_tunis1_blade_force_arrives_title	DRUCKKABINE
+card_event_wards_campaign_tunis1_blade_force_arrives_text	Zerstöre eine zufällige Einheit und füge deiner Hand SILVERPLATE hinzu.
+card_event_wards_yudizeqiang_title	AM FEIND WACHSEN
+card_event_wards_yudizeqiang_text	Wähle eine Karte auf deiner Hand und eine auf der gegnerischen Hand. <bold>Verwandle</> deine Karte in eine Kopie der gegnerischen Karte.
+card_unit_wards_722th_convert_title	722. INFANTERIEREGIMENT
+card_unit_wards_722th_convert_text	Wenn eine Seite eine Karte <bold>verwandelt</>, füge deiner Hand eine Kopie der entstandenen Karte hinzu.
+card_event_wards_usa_promo2_title	NAHKAMPF
+card_event_wards_usa_promo2_text	Setze alle Einheiten auf 1/1 und entferne ihre <bold>Nebelwand</>-, <bold>Hinterhalt</>-, <bold>Zerstörung</>- und <bold>Wache</>-Effekte.
+card_unit_wards_naval_bombardment_cam1_title	KAMPFGRUPPE FRIULI
+card_unit_wards_naval_bombardment_cam1_text	Wenn der Gegner zu Beginn des Zuges mindestens so viele Einheiten hat wie du, übernimmt er diese Einheit.
+card_unit_wards_1005th_rifles_cam1_title	BOB SEMPLE
+card_unit_wards_1005th_rifles_cam1_text	Zu Beginn deines Zuges greift diese Einheit dein HQ an. <bold>Zerstörung</>: Füge deinem HQ 1 Schaden zu.
+card_event_wards_reserves_cam1_title	ARTILLERIEANGRIFF
+card_event_wards_reserves_cam1_text	Fülle deine Unterstützungslinie mit KATJUSCHAS.
+card_event_wards_mimijianting_title	GEHEIMES ABHÖREN
+card_event_wards_mimijianting_text	<bold>Entwickle</> eine Gegenmaßnahme.
+card_event_wards_desert_push_cam1_title	FLIEG HÖHER!
+card_event_wards_desert_push_cam1_text	Dein HQ erhält: „Du erhältst jede Runde einen zusätzlichen Kreditplatz.“ Ziehe diese Karte zu Beginn deines vierten Zuges, falls sie sich in deinem Deck befindet.
+card_event_wards_campaign_frostbite_title	MOSKAU VERTEIDIGEN
+card_event_wards_campaign_frostbite_text	<bold>Verwandle</> dein HQ in Moskau.
+card_event_wards_soviet_promo3_title	GEWALTMARSCH
+card_event_wards_soviet_promo3_text	Wähle: Füge deiner Unterstützungslinie 1 oder 3 zufällige sowjetische Einheiten hinzu. Füge deinem HQ Schaden in Höhe ihrer gesamten Verteidigung zu.
+card_event_wards_soviet_promo3_choice_1	Füge deiner Unterstützungslinie 1 zufällige sowjetische Einheiten hinzu. Füge deinem HQ Schaden in Höhe ihrer gesamten Verteidigung zu.
+card_event_wards_soviet_promo3_choice_3	Füge deiner Unterstützungslinie 3 zufällige sowjetische Einheiten hinzu. Füge deinem HQ Schaden in Höhe ihrer gesamten Verteidigung zu.
+card_event_wards_campaign_guadalcanal2_base_defense_title	GEMEINSAMER ANGRIFF
+card_event_wards_campaign_guadalcanal2_base_defense_text	<bold>Entwickle</> einen britischen oder amerikanischen Spezialbomber. Diese Karte kann bis zu 3-mal gespielt werden. Sie erhält nach jedem Einsatz −2 Kosten. Lege sie nach dem ersten und zweiten Einsatz oben auf dein Deck.
+card_event_wards_campaign_tunis3_counterattack_title	SCHLACHT BEI KURSK
+card_event_wards_campaign_tunis3_counterattack_text	Füge deiner Unterstützungslinie einen T-34-76D hinzu. Er kämpft gegen eine zufällige feindliche Einheit. Wiederhole dies, bis die Linie voll ist. Schadensreduktion greift nicht.
+card_event_wards_special_mission_13_text	Füge deiner Unterstützungslinie eine B-29 Silverplate und eine B-29 Bockscar hinzu.
+card_unit_wards_b29_silverplate_title	B-29 Silverplate
+card_unit_wards_b29_silverplate_text	Wenn diese Einheit zum ersten Mal angreift, spiele Little Boy kostenlos und füge allen Feinden 5 Schaden zu.
+card_unit_wards_b29_bockscar_title	B-29 Bockscar
+card_unit_wards_b29_bockscar_text	Wenn diese Einheit zum ersten Mal angreift, spiele Fat Man kostenlos und füge allen Feinden 7 Schaden zu.
+card_event_wards_desert_push_cam1_buff_text	Du erhältst jede Runde 1 zusätzlichen Kreditplatz.
+card_event_beachhead_landing_buff_text	Wenn du die Frontlinie 3 Runden lang kontrolliert hast, erhalten die Einheiten in deinem Deck: Beim Einsatz in die Frontlinie vorrücken und erneut handeln können.
+card_event_united_nations_buff_text	Entwickle zu Beginn deines Zuges 1 alliierten Befehl.
+card_event_hms_prince_of_wales_buff_text	Wenn diese Einheit eine Einheit zerstört, füge deiner Unterstützungslinie eine Kopie der zerstörten Einheit hinzu.
+card_event_kangaroo_transport_old_buff_text	Diese Einheit zählt auch als Panzer.
+card_event_scorched_earth_infiltration_buff_text	Ziehe am Ende deines Zuges 1 Karte.
+card_event_star_of_bethlehem_buff_text	Zerstöre Einheiten, die von dieser Einheit Kampfschaden erleiden.
+card_event_desperate_gamble_buff_text	Zu Beginn deines Zuges verliert dein HQ 2 Verteidigung. Füge die oberste Einheit deines Decks deiner Unterstützungslinie hinzu und gib ihr Blitz.
+card_event_rapid_engagement_old_buff_text	Diese Einheit kann weder festgesetzt noch von feindlichen Befehlen als Ziel gewählt werden.
+card_event_yamato_old_buff_text	Zerstörung: Füge dem feindlichen HQ 2 Schaden zu.
+card_event_broken_wings_buff_text	In diesem Zug kann Schaden die Verteidigung dieser Einheit nicht unter 1 senken.
+card_event_god_of_war_buff_text	Wenn du eine verbündete Artillerieeinheit einsetzt, gib ihr +1+1.

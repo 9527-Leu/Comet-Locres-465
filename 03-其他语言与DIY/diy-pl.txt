@@ -1,0 +1,531 @@
+card_unit_115th_title	115. Zmotoryzowany Pułk Piechoty
+card_unit_15_cm_autokanone_old_title	15 cm AUTOKANONE
+card_unit_16th_title	16. PUŁK PIECHOTY
+card_unit_2nd_california_old_title	2. KALIFORNIA
+card_unit_80th_infantry_regiment_title	80. PUŁK PIECHOTY
+card_unit_80th_title	80. Zmotoryzowany Pułk Piechoty
+card_event_air_combat_text	<bold>Wybierz</> — Zniszcz wszystkie jednostki o koszcie będącym liczbą półpierwszą, <bold>albo</> zniszcz wszystkie jednostki o koszcie będącym liczbą niezłożoną.
+card_event_king_rook_text	<bold>Wybierz</> — Zadaj 2 obrażenia wszystkim wrogim celom, <bold>albo</> 5 obrażeń wrogiemu sztabowi.
+card_unit_french_expedition_old_text	<bold>Rozmieszczenie</>: Dodaj 1 kartę „Opór” do ręki przeciwnika.
+card_unit_type_98_reconnaissance_seaplane_e11a_text	<bold>Rozmieszczenie</>: Wybierz i odrzuć 1 kartę, następnie dodaj do ręki 2 karty „Tora! Tora! Tora!” o koszcie 0.
+card_unit_g4m2_text	<bold>Rozmieszczenie</>: Przetasuj wszystkie karty z ręki do talii. Dodaj do ręki tyle kart „Kamikaze”, ile przetasowano.
+card_event_dead_silence_text	<bold>Dobierz</>: Zniszcz swój sztab.
+card_unit_80th_text	<bold>Kleszcze</>: <bold>Zasadzka</>, <bold>Impet</>.
+card_event_uss_johnston_text	<bold>Wycofaj</> 1 wrogą jednostkę. <bold>Wycisz</> sąsiadujące z nią jednostki.
+card_event_dunkirk_evacuation_text	<bold>Wycofaj</> wszystkie jednostki sojusznicze. Za każdą jednostkę zwróconą do ręki losowo zniszcz 1 wrogą jednostkę.
+card_unit_15_cm_autokanone_old_history_photo_decription	Niemiecka pozycja działa polowego 15 cm w pobliżu Cherbourga, Francja, 1944.
+card_unit_french_expedition_old_history_photo_decription	Marokański goumier ostrzy swój bagnet, Włochy, 1944.
+card_event_critical_damage_old_history_photo_description	Spitfire atakuje niemiecki bombowiec Heinkel He 111 podczas bitwy o Anglię, 1940.
+card_event_rush_production_old_history_photo_decription	Start rakiety V-2, 1943.
+card_event_united_we_stand_old_history_photo_decription	Amerykański plakat propagandowy z czasów II wojny światowej.
+card_event_advanced_reich_research_old_title	ZAAWANSOWANE BADANIA RZESZY
+card_event_air_combat_title	WALKA POWIETRZNA
+card_unit_alpine_elite_title	ALPEJSKA ELITA
+card_event_ancient_empire_old_title	STAROŻYTNE IMPERIUM
+card_event_arming_resistance_old_title	UZBROJENIE OPORU
+card_event_night_witches_old_text	Dodaj 1 „Po-2-II” do ręki. Przetasuj 1 „Nocną Wiedźmę” do talii.
+card_event_test_resistance2_old_text	Dodaj 1 kartę „Opór” do ręki przeciwnika. Dobierz 1 kartę.
+card_event_arming_resistance_old_text	Dodaj 1 kartę „Opór” do ręki przeciwnika. Podwój koszt i liczbę wszystkich kart „Opór” w ręce przeciwnika.
+card_event_five_nations_elite_text	Dodaj do ręki 1 kopię. Dobierz 1 kartę z Elity Pięciu Narodów (wliczając rezerwy).
+card_event_liberation_old_text	Dodaj 3 karty „Opór” do ręki przeciwnika. Daj swojemu sztabowi obronę równą liczbie kart w ręce przeciwnika.
+card_event_expanded_reich_research_old_chooseOneCards1	Dodaj do ręki ROZSZERZONE BADANIA RZESZY.
+card_event_reich_research_old_chooseOneCards1	Dodaj do ręki ROZSZERZONE BADANIA RZESZY.
+card_event_expanded_reich_research_old_chooseOneCards0	Dodaj do ręki SYNTETYCZNĄ ROPĘ.
+card_event_advanced_reich_research_old_chooseOneCards0	Dodaj do ręki OKRĘT PODWODNY TYPU XXI.
+card_event_advanced_reich_research_old_chooseOneCards1	Dodaj do ręki PROJEKT URANOWY.
+card_event_reich_research_old_chooseOneCards0	Dodaj do ręki BOMBĘ LOTNICZĄ V-1.
+card_event_enemy_infiltration_flavor	Po klęsce Francji w 1940 roku rząd Pétaina skapitulował i ustanowił proniemiecki reżim Vichy, zmieniając hasło narodowe na „Travail, Famille, Patrie” (Praca, Rodzina, Ojczyzna). Ruch „Wolnej Francji” kierowany przez Charles’a de Gaulle’a powstał w Londynie i wzywał mieszkańców Francji metropolitalnej do prowadzenia podziemnego oporu. Hasło „Vive la résistance!”, widniejące na plakatach, było najgłośniejszym okrzykiem bojowym tego okresu — oznaczało „Niech żyje opór!” — i szeroko wykorzystywano je do podnoszenia morale oraz mobilizowania ludności do sabotażu, zbierania informacji i działań partyzanckich. De Gaulle wygłaszał przemówienia w radiu BBC.
+card_event_scorched_tactic_flavor	Po lądowaniu aliantów w Normandii w 1944 roku wojska niemieckie stopniowo cofały się na froncie zachodnim. Hitler wydał rozkaz wprowadzenia polityki spalonej ziemi w Paryżu, żądając całkowitego zniszczenia miasta — jednak rozkaz został ostatecznie zignorowany przez lokalnego komendanta garnizonu i Paryż został oszczędzony. Na froncie wschodnim natomiast wojska niemieckie na szeroką skalę stosowały podobne taktyki podczas odwrotu z terytorium Związku Radzieckiego, pozostawiając rozległe obszary w ruinach i niezliczonych cywilów bez domów. Stało się to jednym z najbardziej kontrowersyjnych działań strategicznych w historii wojen.
+card_event_embargo_old_text	Wszystkie wrogie jednostki mają +2 koszt akcji podczas następnej tury przeciwnika.
+card_event_suppression_fire_old_text	Wszystkie wrogie jednostki w linii wsparcia mają -3 ataku do początku Twojej następnej tury.
+card_event_dunkirk_evacuation_history_photo_decription	Wycofujące się wojska alianckie (brytyjskie i francuskie), 1940.
+card_event_wolfpack_old_history_photo_description	Alianckie statki handlowe ostrzeliwane przez niemiecki okręt podwodny, data nieznana.
+card_event_reich_research_old_history_photo_description	Myśliwiec Me 262 budowany w podziemnym tunelu drogowym, ok. 1944–45.
+card_event_rush_production_old_flavor	Gdy sytuacja Niemiec pogarszała się podczas II wojny światowej, nowe konstrukcje broni często wprowadzano do produkcji w pośpiechu, co zwykle prowadziło do słabych i rozczarowujących wyników na polu walki. Istniało kilka udanych przykładów nowych broni, które pospiesznie wprowadzono do produkcji, np. rakieta V-2, karabin szturmowy StG 44 i samoloty odrzutowe, ale pojawiły się zbyt późno, by wywrzeć decydujący wpływ. Przykładem nieudanej „superbroni”, pospiesznie wprowadzonej do produkcji, był czołg Panzer VIII Maus — stalowy potwór o masie 188 ton i maksymalnej prędkości 3 km/h. Uważano go za bezużyteczną górę stali, która pochłaniała materiały i zasoby mogące posłużyć do produkcji wielu sprawnych czołgów.
+card_unit_free_french_legion_text	Na końcu Twojej tury zadaj wrogiemu sztabowi obrażenia równe liczbie kart „Opór” w ręce przeciwnika.
+card_event_reich_research_old_flavor	Na początku II wojny światowej Niemcy miały przewagę w przemysłowej i technologicznej wojnie. Na początku wojny prowadziły też badania nad energią jądrową na potrzeby wojenne, ale w 1941 roku postanowiły porzucić program jądrowy i skupić się na rozwoju innych nowych technologii o bardziej bezpośrednim wpływie. Należały do nich karabin szturmowy Sturmgewehr 44, pierwszy masowo produkowany karabin szturmowy, bomba latająca V-1, odrzutowe Me 262 i Arado 234 — ale we wszystkich przypadkach było to „za mało, za późno” i nie wpłynęło to w istotny sposób na wynik wojny. Ponadto, gdy wojna się przedłużała, a Niemcy coraz bardziej odcinano od surowców, badania chemiczne stały się kluczowe. Chemicy opracowywali metody produkcji syntetycznych zamienników kauczuku i benzyny, a do zorganizowania i prowadzenia fabryk tych produktów potrzebna była wiedza chemiczna.
+card_event_u_16_old2_text	Na początku następnej tury przeciwnika musi wybrać i odrzucić kartę.
+card_order_usa_freedom_song_buff_text	Na początku Twojej tury wybierz 1 kartę z ręki i skopiuj ją. Dodaj skopiowaną kartę do ręki.
+card_event_mobilization_old_history_photo_decription	Fabryka B-24 Liberator, Fort Worth, Teksas, ok. 1943.
+card_event_imperial_strength_old_flavor	Przed II wojną światową i w jej trakcie Japonia okupowała lub kontrolowała regiony zamieszkane przez około 464 mln ludzi. Kontrolę nad wszystkimi terytoriami z wyjątkiem japońskiego terytorium macierzystego i pobliskich wysp Japonia zrzekła się w bezwarunkowej kapitulacji po II wojnie światowej.
+card_event_stronger_text	Obaj gracze wymieniają się rękami. Zakończ swoją turę. Nie można użyć, jeśli masz mniej niż 4 karty w ręce.
+card_event_embargo_old_history_photo_decription	Płonące statki po japońskim nalocie na Pearl Harbor, 1941.
+card_event_critical_damage_old_flavor	Do 31 października 1940 roku, daty, którą powszechnie uznaje się za koniec bitwy o Anglię, alianci stracili 1547 samolotów i ponieśli 966 strat w ludziach. Straty państw Osi, głównie Niemców, obejmowały 1887 samolotów i 4303 członków załóg. Większość zestrzelonych samolotów Luftwaffe stanowiły bombowce.
+card_event_critical_damage_old_title	KRYTYCZNE OBRAŻENIA
+card_event_mare_nostrum_old_buff_text	obrażenia zadane przez tę jednostkę zwiększają obronę Twojego sztabu o tę samą wartość.
+card_event_dead_silence_title	ŚMIERTELNA CISZA
+card_event_dunkirk_evacuation_title	EWAKUACJA Z DUNKIERKI
+card_event_uss_samuel_b_roberts_text	Zadaj 2 obrażenia 1 wrogiej jednostce. Jeśli nie zostanie zniszczona, zadaj 1 obrażenie wszystkim wrogim jednostkom.
+card_event_king_rook_chooseOneCards0	Zadaj 2 obrażenia wszystkim wrogim celom
+card_event_king_rook_chooseOneCard1	Zadaj 2 obrażenia wrogiemu sztabowi
+card_event_patriotic_war_old_text	Zadaj obrażenia obu sztabom równe połowie ich obrony. Zaokrąglij w górę.
+card_event_enemy_infiltration_text	Zniszcz wrogą jednostkę o koszcie 3 lub mniej. Przetasuj do talii wroga liczbę kart „Opór” równą jej atakowi.
+card_event_type_xxi_boat_old_text	Zniszcz wybraną jednostkę o koszcie 8 lub mniej. Przeciwnik odrzuca 3 karty.
+card_event_wolfpack_old_text	Odrzuć 1 losową kartę z ręki przeciwnika. Przeciwnik nie może dobierać kart na początku swojej następnej tury.
+card_event_pact_of_steel_old_text	Dobierz 1 kartę za każdą sojuszniczą jednostkę, którą kontrolujesz.
+card_event_one_roof_old_text	Dobierz 2 karty. Zdobądź 2 kredyty za każdy sojuszniczy slot kredytów stracony w tej bitwie.
+card_event_mobilization_old_text	Dobierz 3 karty.
+card_event_taffy_3_dev2_text	Dobierz kartę z Taffy 3.
+card_event_one_roof_old_flavor	Podczas II wojny światowej japońska koncepcja „Hakkō ichiu” została przekształcona w narzędzie propagandy, usprawiedliwiające imperialną ekspansję i agresję. Wyrażenie oznaczające „cały świat pod jednym dachem” interpretowano jako boski mandat dla Japonii do zjednoczenia i rządzenia Azją Wschodnią i Pacyfikiem. Ta ideologia napędzała agresywne kampanie wojskowe Japonii, przedstawiane jako misja uwolnienia Azji spod zachodniego kolonializmu i ustanowienia nowego porządku pod japońskim przywództwem. Koncepcja ta służyła również mobilizowaniu wsparcia wewnętrznego dla wysiłku wojennego, przedstawiając wojnę jako słuszną sprawę spełnienia przeznaczenia Japonii. Jednak brutalna rzeczywistość japońskiej okupacji i okrucieństwa popełnione w jej imieniu zaprzeczały wyidealizowanej wizji „Hakkō ichiu”, prowadząc do powszechnego cierpienia i ostatecznie przyczyniając się do klęski Japonii w wojnie.
+card_event_united_we_stand_old_flavor	Podczas II wojny światowej dewiza „United we stand, divided we fall” albo po prostu „United we stand” była hasłem wzywającym nie tylko do amerykańskiego patriotyzmu, ale także do jedności narodów alianckich. W USA można je było zobaczyć na plakatach, pin-upach, pocztówkach, odznakach, szpilkach, zapałkach i innych pamiątkach z czasów wojny, wyrażających wojenny patriotyzm.
+card_event_embargo_old_title	EMBARGO
+card_event_endless_war_title	NIESKOŃCZONA WOJNA
+card_event_enemy_infiltration_title	WROGA INFILTRACJA
+card_event_expanded_reich_research_old_title	ROZSZERZONE BADANIA RZESZY
+card_unit_french_expedition_old_title	KORPUS EKSPEDYCYJNY
+card_event_imperial_strength_old_history_photo_decription	Cesarz Hirohito inspekcjonuje wojska, 8 stycznia 1938.
+card_event_ancient_empire_old_history_photo_decription	Obchody 2600-lecia Cesarstwa Japonii, Tajwan, 1940.
+card_unit_free_french_legion_title	WOLNA LEGIA FRANCUSKA
+card_event_workers_unite_old_history_photo_decription	Robotnice w fabryce w Leningradzie, 1942.
+card_event_five_nations_elite_title	Elita Pięciu Narodów
+card_event_honor_and_loyalty_old_history_photo_decription	Francuskie wojska lądują w Bjerkvik podczas kampanii narwickiej, Norwegia, 1940.
+card_unit_g4m2_title	G4M2
+card_event_patriotic_war_old_title	WIELKA WOJNA OJCOWSKA
+card_event_workers_unite_old_text	Zdobądź 1 dodatkowy slot kredytów. Dobierz 2 karty.
+card_event_liberation_old_history_decription	Generał de Gaulle prowadzi paradę wyzwolenia na Pól Elizejskich, Paryż, Francja, 1944.
+card_event_suppression_fire_old_history_photo_decription	Niemiecka załoga artylerii ostrzeliwuje pozycję, 1943.
+card_event_uss_hoel_text	Daj 1 sojuszniczej jednostce: „Twój sztab ma zasłonę dymną.”
+card_event_mare_nostrum_old_text	Daj sojuszniczej jednostce +1/+1 oraz: „obrażenia zadane przez tę jednostkę zwiększają obronę Twojego sztabu o tę samą wartość.”
+card_event_ancient_empire_old_text	Daj swojemu sztabowi +6 obrony. Daj wszystkim sojuszniczym jednostkom +1/+1.
+card_event_imperial_strength_old_text	Daj swojemu sztabowi +6 obrony. Daj swoim jednostkom +2 obrony.
+card_order_usa_freedom_song_text	Daj swojemu sztabowi: „Na początku Twojej tury wybierz 1 kartę z ręki i skopiuj ją. Dodaj skopiowaną kartę do ręki.”
+card_event_honor_and_loyalty_old_title	HONOR I WIERNOŚĆ
+card_unit_80th_infantry_regiment_text	Ma +2 ataku, dopóki ma <bold>Impet</>. Gdy ta jednostka niszczy jednostkę, zdobywa <bold>Impet</> i zostaje naprawiona.
+card_event_imperial_strength_old_title	SIŁA IMPERIUM
+card_event_great_expanse_old_history_photo_decription	Japońscy piechurzy morscy podczas bitwy o Szanghaj, 1937.
+card_event_one_roof_old_history_photo_description	Japońscy piloci zebrani pod sztandarem „Hakkō ichiu” podczas wojny na Pacyfiku.
+card_event_enemy_infiltration_history_photo_decription	18 czerwca 1940 — audycja radiowa de Gaulle’a w BBC.
+card_event_king_rook_title	KRÓLEWSKA WIEŻA
+card_unit_sally_old_title	Ki-21 SALLY
+card_unit_sally_old_history_photo_decription	Bombowce Ki-21-II w locie nad pasmem górskim, ok. lat 40. XX wieku.
+card_event_liberation_old_title	WYZWOLENIE
+card_event_mare_nostrum_old_title	MARE NOSTRUM
+card_event_mobilization_old_title	MOBILIZACJA
+card_event_arming_resistance_old_history_photo_decription	Członkowie maquis w skarbcu, Francja, 1944.
+card_event_mare_nostrum_old_flavor	Mare Nostrum, co po łacinie znaczy „Nasze morze”, było rzymską nazwą Morza Śródziemnego. Termin ten był szeroko używany przez Mussoliniego i faszystowską machinę propagandową, odzwierciedlając marzenie o włoskim imperium, podobnym do Cesarstwa Rzymskiego, które zdominuje Morze Śródziemne. W 1940 roku, po upadku Francji, Mussolini zaczął atakować brytyjskie posiadłości na Morzu Śródziemnym. Nastąpiła bitwa o Morze Śródziemne, jedna z największych kampanii morskich II wojny światowej, zakończona zwycięstwem aliantów.
+card_event_patriotic_war_old_history_photo_decription	Marszałek Koniew zostaje serdecznie powitany, gdy wojska radzieckie wkraczają do Pragi, 9 maja 1945.
+card_event_night_witches_old_title	NOCNE WIEDŹMY
+card_event_reichsbank_old_text	W następnej turze zdobywasz 5 dodatkowych kredytów.
+card_event_night_witches_old_flavor	„Nocne Wiedźmy”, czyli „die Nachthexen”, to niemiecka nazwa dla pilotek 588. Nocnego Pułku Bombowego Sił Powietrznych ZSRR. Pułk wykonywał nękające naloty i precyzyjne misje bombowe, odbywając ponad 23 000 lotów i zrzucając ponad 3000 ton bomb oraz 26 000 pocisków zapalających na cele państw Osi. Latały na wolnych, lecz zwrotnych dwupłatowcach Polikarpow U-2; ponieważ mogły zabrać tylko dwie bomby naraz, każda pilotka musiała często wykonać osiem lub więcej lotów każdej nocy. W 1943 roku pułk otrzymał status gwardyjski i stał się znany jako 46. Gwardyjski Nocny Pułk Lotnictwa Bombowego „Tamański”.
+card_event_air_combat_decsiption_text	Liczby niezłożone = {1, 2, 3, 5, 7, 11, 13, ...} (1 i wszystkie liczby pierwsze). Liczby półpierwsze = {4, 6, 9, 10, 14, 15, 21, 22, 25, ...} (iloczyn dwóch liczb pierwszych).
+card_event_one_roof_old_title	JEDEN DACH
+card_event_liberation_old_flavor	25 sierpnia 1944 roku Paryż został wyzwolony spod okupacji niemieckiej przez siły alianckie, w tym Wolne Siły Francuskie prowadzone przez Charles’a de Gaulle’a. Tego dnia de Gaulle poprowadził marsz wyzwolenia Pól Elizejskich, a po południu generał Dietrich von Choltitz, ostatni dowódca nazistowskiego Paryża, formalnie poddał się Wolnym Siłom Francuskim.
+card_event_dunkirk_evacuation_flavor	25 maja 1940 roku, po tym jak wojska brytyjsko-francuskie załamały się pod naporem szybkiej ofensywy zmechanizowanych sił nazistowskich Niemiec, armia brytyjska przeprowadziła największą ewakuację wojskową w historii w Dunkierce — małym portowym miasteczku na północnym zachodzie Francji, w pobliżu granicy z Belgią. Choć ta wielkoskalowa ewakuacja, o kryptonimie „Operacja Dynamo”, pozwoliła Wielkiej Brytanii i Francji wycofać ogromną liczbę żołnierzy na różnych jednostkach pływających, zachowując cenne siły na przyszłe kontrataki, cały ciężki sprzęt Brytyjskiego Korpusu Ekspedycyjnego pozostał na kontynencie europejskim, co stworzyło poważne problemy dla obrony ojczyzny Wielkiej Brytanii.
+card_event_pact_of_steel_old_title	PAKT STALI
+card_event_reich_research_old_title	BADANIA RZESZY
+card_event_reichsbank_old_title	REICHSBANK
+card_event_rush_production_old_title	POŚPIESZNA PRODUKCJA
+card_event_reichsbank_old_history_photo_decription	Pozostałe bogactwa Reichsbanku zakopane w kopalni soli, 1945.
+card_event_scorched_tactic_text	Usuń 1 jednostkę. Twój przeciwnik losowo odrzuca 1 kartę.
+card_event_test_resistance2_old_history_photo_decription	Bojownik ruchu oporu z Vercors, Francja. Data nieznana.
+card_event_arming_resistance_old_flavor	Opór we Francji rozpoczął się zaraz po tym, jak Niemcy najechały i okupowały kraj w 1940 roku. Początkowo ludzie działali pojedynczo, ale stopniowo tworzono zorganizowane grupy. Grupy oporu otrzymywały broń i szkolenie od Brytyjczyków, ale używano też broni z okresu przedwojennego, a także broni skradzionej lub zdobytej w niemieckich lub vichyjskich arsenałach. Po lądowaniu w Normandii Opór szybko się rozrósł i lepiej zorganizował; od czerwca do października jego siła wzrosła ze 100 000 do 400 000 mężczyzn i kobiet.
+card_event_scorched_tactic_title	SPALONA ZIEMIA
+card_event_stronger_title	SILNIEJSZY
+card_event_suppression_fire_old_title	OGIEŃ TŁUMIĄCY
+card_event_great_expanse_old_text	Ustaw swoje sloty kredytów tak, aby były równe slotom wroga. Twoje jednostki otrzymują +1/+1 za każdy zdobyty slot.
+card_event_honor_and_loyalty_old_text	Przetasuj 1 jednostkę do talii jej właściciela. Ten gracz dobiera 2 karty.
+card_event_taffy_3_dev3_text	Przetasuj Taffy 3 do swojej talii.
+card_event_pact_of_steel_old_history_photo_decription	Podpisanie Paktu Stali w Kancelarii Rzeszy w Berlinie, 1939.
+card_unit_2nd_california_old_history_photo_decription	Żołnierze 184. Pułku Piechoty maszerują podczas bitwy o Leyte, 1944.
+card_order_usa_freedom_song_title	Pieśń wolności
+card_event_usa_freedom_song_title	Pieśń wolności
+card_event_suppression_fire_old_flavor	Ogień tłumiący, częściej nazywany ogniem osłonowym, to taktyka wojskowa polegająca na ostrzeliwaniu pozycji wroga w celu stłumienia lub uniemożliwienia wykonania zadania przez siły wroga, czy to przy obronie, czy przy ataku na pozycję.
+card_event_great_expanse_old_title	WIELKI OBSZAR
+card_event_type_xxi_boat_old_title	OKRĘT PODWODNY TYPU XXI
+card_event_taffy_3_title	Taffy 3
+card_unit_15_cm_autokanone_old_flavor	15 cm Autokanone M. 15/16 był ciężkim działem polowym zaprojektowanym i wyprodukowanym przez firmę Škoda dla Cesarstwa Austro-Węgierskiego w czasie I wojny światowej. Po aneksji Austrii i okupacji Czechosłowacji weszły na uzbrojenie Wehrmachtu, ale ze względu na swoją specjalną amunicję były używane niewiele, głównie w obronie wybrzeża.
+card_unit_2nd_california_old_flavor	184. Pułk Piechoty, zwany także Second California, to pułk armii amerykańskiej, aktywny od 1924 roku do dziś. Gdy USA przystąpiły do II wojny światowej, pułk zajął pozycje obronne przed spodziewaną inwazją japońską na terytorium Ameryki. Dopiero w 1944 roku wziął udział w walce podczas bitwy o Leyte, a w 1945 roku uczestniczył w bitwie o Okinawę. Po kapitulacji Japonii 184. pułk wysłano do Korei, aby rozbroić garnizon, i służył tam jako siła okupacyjna do 1946 roku.
+card_event_night_witches_old_history_decription	588. Nocny Pułk Bombowy, 1942.
+card_event_desperate_gamble_history_photo_decription	Bitwa w Ardenach, 1945.
+card_event_desperate_gamble_flavor	Bitwa w Ardenach, znana także jako ofensywa ardeńska. Alianci nazwali ją „Battle of the Bulge” (Bitwa o wybrzuszenie) ze względu na przebieg frontu, natomiast niemiecka Grupa Armii B nadała jej kryptonim „Operacja Wacht am Rhein”. Była jedną z głównych bitew II wojny światowej, trwała od 16 grudnia 1944 do 25 stycznia 1945 roku. Odnosi się do ofensywy rozpoczętej przez nazistowskie Niemcy w regionie Ardenów, w belgijskiej Walonii, na froncie zachodnim w europejskim teatrze działań, w ostatnich fazach wojny.
+card_event_ancient_empire_old_flavor	Cesarstwo Japonii uważano za imperium kolonialne i istniało jako takie od 1868 roku do uchwalenia konstytucji współczesnej Japonii w 1947 roku.
+card_unit_french_expedition_old_flavor	Francuski Korpus Ekspedycyjny, zwany także Francuskim Korpusem Ekspedycyjnym we Włoszech, liczył 112 000 żołnierzy Wolnej Francji, z czego 60% stanowili Maghrebińczycy (głównie Marokańczycy), a 40% — Pieds-Noirs (osoby pochodzenia francuskiego i innego europejskiego, urodzone w Algierii pod francuskim panowaniem). Korpus walczył u boku V Armii USA w kampanii włoskiej podczas II wojny światowej pod dowództwem generała Alphonse’a Juina. KEF brał udział w pierwszej bitwie o Monte Cassino w styczniu 1944 roku. W maju 1944 roku walczył w bitwie o linię Gustawa, którą przełamał w niecałe dwa dni walk, dokonując jednego z najbardziej błyskotliwych i śmiałych natarć wojny we Włoszech. Po kampanii włoskiej żołnierzy wycofano do Afryki, gdzie dołączyli do 1. Armii Francuskiej, która wylądowała w południowej Francji po operacji „Dragoon”.
+card_event_honor_and_loyalty_old_flavor	Legia Cudzoziemska, której dewiza brzmi „Honneur et Fidélité” (francuski dla „Honor i wierność”), brała udział w kilku kampaniach II wojny światowej, m.in. w kampanii norweskiej, kampanii północnoafrykańskiej i kampanii syryjsko-libańskiej. 13. Półbrygada Legii Cudzoziemskiej walczyła w kampanii norweskiej w maju 1940 roku, gdzie poniosła ciężkie straty w bitwie pod Narwikiem. 4 czerwca wylądowała w Bretanii, ale podczas rozpadu musiała się wycofać i 21 czerwca, dzień przed francuskim rozejmem, zdołała wsiąść na statek płynący do Szkocji. Następnie 13. Półbrygada została rozmieszczona w Afryce Północnej, a w 1942 roku wzięła udział w bitwie pod Bir Hakeim w ramach brytyjskiej 8. Armii. Gdy Niemcy włączyły niemieckich legionistów do 90. Lekkiej Dywizji Piechoty Wehrmachtu w Afryce Północnej, wielu legionistów odpowiedziało na wezwanie generała Charles’a de Gaulle’a i dołączyło do Wolnych Sił Francuskich. Jednak niektórzy legioniści pozostali wierni rządowi Vichy, a w bitwie o Damaszek podczas kampanii syryjsko-libańskiej starcie pod Kadem 20 czerwca stawiło przeciwko sobie legionistów, co skutkowało jednym zabitym i jednym rannym. Mimo to później w wojnie tysiące legionistów z Vichy dołączyło do Wolnych Sił Francuskich i walczyło w licznych operacjach i kampaniach, zarówno w Afryce Północnej, jak i w Europie.
+card_event_patriotic_war_old_flavor	Wielka Wojna Ojczyźniana to termin używany w Rosji i innych dawnych republikach Związku Radzieckiego (z wyjątkiem państw bałtyckich i Ukrainy) na określenie konfliktu na froncie wschodnim między Związkiem Radzieckim a Niemcami i ich sojusznikami, od 22 czerwca 1941 roku do 9 maja 1945 roku. Wielka Wojna Ojczyźniana jest upamiętniana 9 maja każdego roku.
+card_event_great_expanse_old_flavor	„Wielki obszar” japońskiej armii podczas II wojny światowej był przejawem ambicji i bezwzględności. W ciągu kilku miesięcy jej siły przetoczyły się przez Pacyfik i podbiły rozległe terytorium, sięgające od Mandżurii po granice Indii. Ta szybka ekspansja Japonii była napędzana pragnieniem zasobów i przekonaniem o boskim prawie do rządzenia Azją. Od Wysp Aleuckich na północy po Wyspy Salomona na południu japońskie imperium rozrosło się w dominującą potęgę na Pacyfiku. Jednak to przeciągnięcie sił i zaciekły opór mocarstw alianckich okazały się nie do utrzymania i doprowadziły do jego ostatecznego upadku.
+card_unit_sally_old_flavor	Mitsubishi Ki-21, czyli ciężki bombowiec typu 97, był japońskim ciężkim bombowcem używanym podczas II wojny światowej. Po raz pierwszy został użyty bojowo w drugiej wojnie chińsko-japońskiej, a następnie w pierwszych etapach wojny na Pacyfiku. W czasie wojny zbudowano kilka wariantów, ale produkcję wstrzymano w 1944 roku. Alianckie oznaczenie kodowe Mitsubishi Ki-21 brzmiało „Sally”.
+card_event_reichsbank_old_flavor	Reichsbank był bankiem centralnym Niemiec w latach 1876–1945.
+card_event_u_16_old_flavor	U-16 był okrętem podwodnym typu IIB, zwodowanym w 1936 roku i używanym przez niemiecką Kriegsmarine podczas II wojny światowej w ramach 3. Flotylli U-bootów. W 1939 roku okręt wziął udział w stawianiu min w kanale La Manche i wokół niego oraz zatopił kilka statków handlowych. W październiku 1939 roku U-16 został zaatakowany przez Royal Navy w Cieśninie Dover, a podczas próby ucieczki przed bombami głębinowymi obu okrętów osiadł na mieliźnie na Morzu Północnym i zaginął wraz z całą załogą.
+card_event_mobilization_old_flavor	Mobilizacja USA na II wojnę światową była niezwykle szybka i odegrała ogromną rolę w wyniku wojny i zwycięstwie sił alianckich. W czasie wojny ponad 16 milionów obywateli USA służyło w wojsku, a po wojnie USA wyłoniły się jako niekwestionowane supermocarstwo.
+card_event_workers_unite_old_flavor	Istotą tego hasła jest to, że członkowie klas robotniczych na całym świecie powinni współpracować, aby osiągnąć zwycięstwo w II wojnie światowej i pokonać konflikt klasowy.
+card_event_test_resistance2_old_flavor	Zbrojne ramię francuskiego ruchu oporu nazywało się Maquis. Były to wiejskie grupy partyzanckie, które walczyły z nazistowską okupacją Francji i rządem Vichy. Początkowo grupy były rozproszone, ale w 1943 roku Jean Moulin zdołał połączyć je w jeden ruch o nazwie Narodowa Rada Oporu (CNR). Po tym, jak Jean Moulin został schwytany przez Gestapo i zamęczony na śmierć, kontrolę nad CNR przejęli Henri Giraud i Charles de Gaulle. CNR i inne grupy oporu ściśle współpracowały z aliantami, prowadząc sabotaż, dostarczając wywiad i prowadząc zbrojne operacje oporu zarówno przed, jak i po alianckiej inwazji w Normandii.
+card_event_pact_of_steel_old_flavor	Pakt Stali był formalnie znany jako Pakt Przyjaźni i Sojuszu między Niemcami a Włochami. Był to sojusz wojskowy i polityczny między Włochami a Niemcami, podpisany w 1939 roku w Berlinie.
+card_event_yank_the_army_weekly_old_buff_text	Ta bitwa: w każdej turze rozwijasz, a także rozwijasz ODWETOWĄ KARĘ.
+card_event_u2336_text	W tej turze obrona Twojego sztabu nie może spaść poniżej 1.
+card_unit_115th_text	Ta jednostka staje się <bold>weteranem</> po działaniu. Po 3 działaniach w sumie zniszcz tę jednostkę.
+card_event_mare_nostrum_old_history_photo_description	Bombowiec torpedowy SM.79 „Sparviero” nad Morzem Śródziemnym, 1942.
+card_event_yank_the_army_weekly_old_history_photo_decription	Dwóch amerykańskich żołnierzy czyta „Yank” na wyspie Manus, Papua-Nowa Gwinea, 1944.
+card_unit_type_98_reconnaissance_seaplane_e11a_title	Hydroplan zwiadowczy Typ 98 E11A
+card_event_u_16_old_history_photo_description	Okręt podwodny typu IIB niemieckiej Kriegsmarine, data nieznana.
+card_event_u_16_old_title	U-16
+card_event_u2336_title	U-2336
+card_event_united_we_stand_old_title	RAZEM JESTEŚMY SILNI
+card_event_ural_factories_old_title	FABRYKI NA URALU
+card_event_uranium_club_old_title	PROJEKT URANOWY
+card_event_uss_hoel_title	USS Hoel
+card_event_uss_johnston_title	USS Johnston
+card_event_uss_samuel_b_roberts_title	USS Samuel B. Roberts
+card_event_ural_factories_old_history_photo_decription	Ural — zakład ciężkiego przemysłu maszynowego, obwód swierdłowski, Rosja, lata 40. XX wieku.
+card_event_test_resistance2_old_title	NIECH ŻYJE OPÓR!
+card_event_wolfpack_old_title	WILCZA SMUGA
+card_event_workers_unite_old_title	PROLETARIUSZE WSZYSTKICH KRAJÓW, ŁĄCZCIE SIĘ!
+card_event_embargo_old_flavor	Gdy Japonia najechała Indochiny Francuskie w 1940 roku, Stany Zjednoczone postanowiły nałożyć embargo na wszystkie eksporty ropy do Japonii. Później, z powodu wzrostu japońskich działań wojennych na Pacyfiku, wojny z Chinami oraz sojuszu Japonii z Niemcami i Włochami, USA zamroziły też japońskie aktywa w Ameryce. Wprowadziły także embargo na dostawy złomu do Japonii i zamknęły Kanał Panamski dla japońskiej żeglugi. Te działania mocno uderzyły w japońską gospodarkę, ponieważ 80% jej importu ropy i 74% importu złomu pochodziło ze Stanów Zjednoczonych. W odpowiedzi Japończycy postanowili zaatakować Pearl Harbor. Ówcześni przywódcy Japonii byli przekonani, że atak na Pearl Harbor zmusi Stany Zjednoczone do negocjacji i zniesienia surowych sankcji, zamiast prowadzenia długiej i krwawej wojny, która nastąpiła później.
+card_event_ural_factories_old_flavor	Gdy Niemcy najechały Związek Radziecki w 1941 roku, prawie 16 milionów radzieckich cywilów i 1500 dużych fabryk przeniesiono na wschodnią lub środkową część kraju. Pozwoliło to Związkowi Radzieckiemu kontynuować produkcję wojskową na Uralu i w radzieckiej Azji Środkowej, mimo utraty zachodnich stref przemysłowych, co ostatecznie pomogło mu przewyższyć Niemców w produkcji uzbrojenia.
+card_event_u_16_old_text	Gdy przeciwnik wydaje rozkaz, odrzuca losową kartę.
+card_unit_2nd_california_old_text	Gdy ta jednostka otrzymuje obrażenia, zapobiegnij im, a ta jednostka traci 1 obronę.
+card_unit_15_cm_autokanone_old_text	Gdy <bold>wystawiasz</> jednostkę, zadaj 2 obrażenia wrogiemu sztabowi.
+card_event_wolfpack_old_flavor	Wilcza smuga, czyli „Rudeltaktik”, jak nazywali ją Niemcy, była taktyką niemieckich okrętów podwodnych Kriegsmarine przeciwko konwojom podczas bitwy o Atlantyk. Idea polegała na utworzeniu stada okrętów podwodnych i opóźnianiu ataku, aż wszystkie łodzie znajdą się na pozycjach do przeprowadzenia masowego, zorganizowanego ataku. Taktyka ta miała druzgocący wpływ na żeglugę alianckich.
+card_event_yank_the_army_weekly_old_title	YANK
+card_event_yank_the_army_weekly_old_flavor	Yank, the Army Weekly był tygodnikiem wydawanym przez wojsko Stanów Zjednoczonych podczas II wojny światowej. Yank ukazał się po raz pierwszy w 1942 roku i był dostępny dla wszystkich żołnierzy amerykańskiej armii; jego nakład przekroczył 2,5 miliona egzemplarzy w 41 krajach, w 21 wydaniach. Ostatni numer ukazał się 28 grudnia 1945 roku. Każde wydanie było redagowane w Nowym Jorku, a następnie wysyłane do różnych miejsc na świecie w celu druku, gdzie lokalni redaktorzy dodawali lokalne historie. Popularnym „podnoszącym morale” dla żołnierzy był dodatek pin-up w każdym numerze, często w stroju kąpielowym lub innym kuszącym ubiorze. Te pin-upy przedstawiały znane aktorki i artystki sceniczne.
+must_have_at_least_x_cards_in_hand_text_notifications	Musisz mieć co najmniej {0} kart w ręce
+card_event_yank_the_army_weekly_old_text	Twój sztab otrzymuje: „Ta bitwa: w każdej turze <bold>rozwijasz</>, a także rozwijasz ODWETOWĄ KARĘ.”
+card_event_uss_hoel_buff_text_text	Twój sztab ma zasłonę dymną.
+card_event_united_we_stand_old_text	Obrona Twojego sztabu nie może zostać zmniejszona poniżej 1 przez obrażenia z walki do początku Twojej następnej tury.
+card_event_hmas_sydney_title	HMAS Sydney
+card_event_hmas_sydney_text	Dodaj do ręki 3 neutralne karty o łącznym koszcie 8.
+card_event_airborne_title	Desant powietrzny
+card_event_airborne_text	Daj 1 jednostce możliwość ponownego działania w tej turze. Jeśli to piechota, daj jej <bold>Wstrząs</>.
+card_event_auld_lang_syne_title	Auld Lang Syne
+card_event_auld_lang_syne_text	Do początku Twojej następnej tury oba sztaby mają <bold>Odporność</>, a jednostki nie mogą atakować.
+card_event_blockade_old_title	Blokada
+card_event_blockade_old_text	Zadaj 1 obrażenie. Wrogie jednostki w ręce zyskują +1 koszt.
+card_event_bouncing_bomb_title	Odbijająca się bomba
+card_event_bouncing_bomb_text	Zadaj 2 obrażenia 1 celowi w wrogiej linii wsparcia. Wrogie karty w ręce zyskują +1 koszt.
+card_event_close_air_support_old_title	Bliskie wsparcie lotnicze
+card_event_close_air_support_old_text	Daj 1 sojuszniczej jednostce atak i obronę równe liczbie sojuszniczych jednostek brytyjskich Sił Powietrznych.
+card_event_command_paralysis_title	Paraliż dowodzenia
+card_event_command_paralysis_text	Gdy przeciwnik zagra rozkaz, traci wszystkie pozostałe kredyty.
+card_event_first_responders_old_title	Pierwsza pomoc
+card_event_first_responders_old_text	Na końcu tury przeciwnika dodaj 1 „5. Brygadę Piechoty” do swojej linii wsparcia. Daj jej +1/+1 za każdą wrogą jednostkę.
+card_event_heartguard_through_fire_title	Straż Serca przez ogień
+card_event_heartguard_through_fire_text	W pełni napraw 1 sojuszniczą jednostkę. Daj sąsiednim jednostkom +1 ataku.
+card_event_hms_prince_of_wales_title	HMS Prince of Wales
+card_event_hms_prince_of_wales_text	Daj 1 jednostce: „Gdy ta jednostka niszczy jednostkę, dodaj kopię zniszczonej jednostki do linii wsparcia.”
+card_event_homeland_front_title	Front ojczyźniany
+card_event_homeland_front_text	Dodaj 1 „Garnizon” do swojej linii wsparcia. Daj wszystkim sojuszniczym jednostkom z <bold>Strażą</> +1/+2.
+card_event_intelligence_falsification_title	Fałszowanie wywiadu
+card_event_kangaroo_transport_old_title	Transport Kangur
+card_event_kangaroo_transport_old_text	Daj 1 brytyjskiej piechocie <bold>Impet</> i +1 <bold>Ciężki pancerz</>. Liczy się także jako czołg.
+card_event_observer_corps_old_title	Korpus obserwatorów
+card_event_observer_corps_old_text	Wybierz 1 kartę w ręce o koszcie 4 lub więcej. Daj jej -2 koszt.
+card_event_rely_on_you_title	Liczymy na ciebie
+card_event_scorched_earth_infiltration_title	Infiltracja spalonej ziemi
+card_event_scorched_earth_infiltration_text	Daj 1 sojuszniczej jednostce: „Na końcu Twojej tury dobierz 1 kartę.”
+card_event_staggering_blow_title	Ogłuszający cios
+card_event_staggering_blow_text	Zniszcz 1 jednostkę, której atak jest nie mniejszy niż jej obrona.
+card_unit_18th_royal_hussars_title	18. Królewscy Huzarzy
+card_unit_18th_royal_hussars_text	Sojusznicze karty „Wysadzanie” i „Plan” mają: „Po zagraniu zadaj 1 obrażenie losowemu wrogiemu celowi.”
+card_unit_41_commando_title	41. Commando
+card_unit_41_commando_text	<bold>Rozmieszczenie</>: Dodaj 1 kartę „Plan” do ręki obu graczy.
+card_unit_4th_london_brigade_title	4. Brygada Londyńska
+card_unit_4th_london_brigade_text	<bold>Kleszcze</>: <bold>Odzyskanie</>.
+card_unit_51st_highland_division_title	51. Dywizja Highlanders
+card_unit_51st_highland_division_text	Wrogie karty w ręce i wrogie jednostki na planszy mają +2 do wszystkich wartości.
+card_unit_7th_armored_division_title	7. Dywizja Pancerna
+card_unit_7th_armored_division_text	Wrogie jednostki zwrócone do ręki przez <bold>Wycofanie</> są odrzucane.
+card_unit_dorsetshire_regiment_title	Pułk Dorsetshire
+card_unit_dorsetshire_regiment_text	Raz na turę, po zagraniu sojuszniczej neutralnej karty, <bold>rozwiń</> 1 kartę z „Wysadzanie”, „Produkcja” lub „Plan”.
+card_unit_oxford_old_title	Oxford
+card_unit_oxford_old_text	Gdy jednostka lądowa zostaje wystawiona, ustaw jej atak równy jej obronie.
+card_unit_sas_title	SAS
+card_unit_sas_text	Sojusznicze karty „Wysadzanie” mogą wybierać sztab jako cel.
+card_unit_seaforth_highlanders_title	Seaforth Highlanders
+card_unit_seaforth_highlanders_text	Gdy ta jednostka zyska atak, w pełni ją napraw, następnie losowo <bold>walcz</> z 1 wrogą jednostką.
+card_unit_valentine_mk_iv_title	Valentine Mk.IV
+card_unit_valentine_mk_iv_text	<bold>Rozmieszczenie</>: <bold>Wybierz</> — Daj 1 jednostce -1/-1 <bold>albo</> +1/+1.
+card_event_star_of_bethlehem_title	Gwiazda Betlejemska
+card_event_star_of_bethlehem_text	Daj 1 jednostce: „Niszczy jednostki, które otrzymują od tej jednostki obrażenia z walki.”
+card_event_supply_title	Zaopatrzenie
+card_event_supply_text	<bold>Rozwiń</> 1 kartę z talii. Na końcu Twojej następnej tury odrzuć ją.
+card_unit_1st_hunter_regiment_title	1. Pułk Myśliwski
+card_unit_1st_hunter_regiment_text	<bold>Rozmieszczenie</>: Dobierz 1 kartę z talii przeciwnika. Na końcu tury połóż ją na wierzchu talii jej właściciela.
+card_unit_39th_infantry_regiment_diy_title	39. Pułk Piechoty
+card_unit_39th_infantry_regiment_diy_text	<bold>Rozmieszczenie</>: <bold>Walcz</> z 1 wrogą jednostką.
+card_unit_finnish_guard_title	Fińska Straż
+card_unit_finnish_guard_text	Podczas Twojej tury Twoje <bold>odzyskane</> jednostki mają <bold>Odporność</>.
+card_event_de_gaulle_title	De Gaulle
+card_event_de_gaulle_text	<bold>Przekształć</> wierzchnią kartę talii wroga w „Opór”, następnie dobierz 1 kartę.
+card_event_sortie_old_title	Wypad
+card_unit_1er_regiment_etranger_old_title	1. Pułk Piechoty Cudzoziemskiej
+card_unit_1er_regiment_etranger_old_text	<bold>Rozmieszczenie</>: Zdobądź +1/+1 raz za każdą kartę w ręce przeciwnika.
+card_unit_b_26_bretagne_old_title	Grupa B-26 Bretagne
+card_unit_b_26_bretagne_old_text	Gdy ta jednostka atakuje, usuń z wierzchu talii przeciwnika tyle kart, ile kart „Opór” jest w jego ręce.
+card_unit_bloch_mb_150_old_title	Bloch MB.152
+card_unit_bloch_mb_150_old_text	Gdy sojusznicze jednostki otrzymują obrażenia, nie mogą stracić <bold>Mobilizacji</>.
+card_unit_char_b1_bis_old_title	Char B1 bis
+card_unit_char_b1_bis_old_text	Gdy ta jednostka traci <bold>Mobilizację</>, dobierz 1 kartę.
+card_event_anti_fascist_forces_title	Siły antyfaszystowskie
+card_event_anti_fascist_forces_text	Spraw, by 1 jednostka <bold>walczyła</> ze wszystkimi wrogimi jednostkami.
+card_event_desperate_gamble_title	Desperacka gra
+card_event_desperate_gamble_text	Daj swojemu sztabowi: „Na początku Twojej tury Twój sztab traci 2 obrony. Dodaj jednostkę z wierzchu talii na linię wsparcia i daj jej <bold>Blitz</>.”
+card_event_position_assault_title	Szturm na pozycję
+card_event_position_assault_text	<bold>Wycofaj</> 1 jednostkę. Na początku Twojej następnej tury powtórz ten efekt raz.
+card_event_rapid_engagement_old_title	Szybkie starcie
+card_event_rapid_engagement_old_text	Daj 1 sojuszniczej jednostce lądowej: „Nie może zostać <bold>przyszpilona</>, i nie może być celem wrogich rozkazów.”
+card_event_reuse_title	Ponowne użycie
+card_event_reuse_text	<bold>Rozwiń</> 1 kartę spośród tych, które już zagrałeś.
+card_event_second_front_old_title	Drugi front
+card_event_second_front_old_text	Usuń 1 jednostkę. Na końcu następnej tury przeciwnika przywróć ją i stwórz jej kopię.
+card_unit_5_panzergrenadier_old_title	5. Pułk Grenadierów Pancernych
+card_unit_heinkel_he_219_old_title	He 219 Uhu
+card_unit_heinkel_he_219_old_text	Gdy Twój sztab otrzymuje obrażenia z innych źródeł niż „He 219 Uhu”, zadaj 1 obrażenie wrogiemu sztabowi.
+card_unit_henschel_he_129_old_title	Hs 129
+card_unit_henschel_he_129_old_text	Przeciwko jednostkom lądowym i sztabom ta jednostka ma podwójny atak. <bold>Rozmieszczenie</>: <bold>Walcz</> z 1 wrogą jednostką.
+card_unit_jet_protoype_a_old_title	Prototyp odrzutowca A
+card_unit_jet_protoype_a_old_text	<bold>Rozmieszczenie</>: Usuń 6 wierzchnich kart swojej talii. Ta jednostka zyskuje +1 ataku za każdą usuniętą kartę o parzystym koszcie.
+card_unit_sd_kfz_9_title	Sd.Kfz. 9
+card_unit_sd_kfz_9_text	Gdy ta jednostka działa, jeśli to możliwe, spraw, by sojusznicze jednostki wywołały tę samą akcję.
+card_event_all_rise_in_arms_title	Wszyscy chwytają za broń
+card_event_all_rise_in_arms_text	Wybierz 1 jednostkę jako cel. Wywołaj ukierunkowane efekty <bold>Rozmieszczenie</> wszystkich sojuszniczych jednostek na niej.
+card_event_eagle_of_the_ancient_empire_title	Orzeł starożytnego imperium
+card_event_eagle_of_the_ancient_empire_text	Dobierz 1 kartę. Dodaj 1 kopię na wierzch swojej talii.
+card_event_the_meaning_of_weapons_title	Sens broni
+card_event_the_meaning_of_weapons_text	Obaj gracze dobierają po 1 karcie. Zwiększ liczbę dobieranych kart o 1 za każdą kartę o tej samej nazwie zagraną wcześniej.
+card_unit_obice_da_75_13_old_title	Haubica górska 75/13
+card_event_air_dominance_over_the_sea_title	Dominacja powietrzna nad morzem
+card_event_dare_to_die_title	Gotowi na śmierć
+card_event_dare_to_die_text	Zniszcz 1 sojuszniczą jednostkę, następnie zniszcz losową wrogą jednostkę.
+card_event_desperate_lone_advance_title	Desperacki samotny marsz
+card_event_desperate_lone_advance_text	Wybierz 1 sojuszniczą jednostkę jako cel. Zniszcz wszystkie inne sojusznicze jednostki i daj celowi atak oraz obronę zniszczonych jednostek.
+card_event_desperate_resistance_title	Desperacki opór
+card_event_desperate_resistance_text	Zniszcz i <bold>odzyskaj</> wszystkie jednostki o najwyższym ataku.
+card_event_ichioku_gyokusai_title	Ichioku Gyokusai
+card_event_ichioku_gyokusai_text	Zadaj 1 obrażenie obu sztabom. Przetasuj 1 kopię do swojej talii.
+card_event_island_fighting_old_title	Walki na wyspie
+card_event_island_fighting_old_text	Daj swojemu sztabowi +5 obrony. Jeśli jego obrona wynosi 10 lub mniej, ustaw ją na 10 zamiast tego. Dobierz 1 kartę.
+card_event_maintenance_title	Konserwacja
+card_event_massed_broadside_title	Masowa salwa burtowa
+card_event_massed_broadside_text	Na końcu tury zadaj 5 obrażeń wszystkim jednostkom. Powtórz dwukrotnie, za każdym razem zmniejszając obrażenia o 1.
+card_event_mastery_of_advance_and_retreat_title	Mistrzostwo natarcia i odwrotu
+card_event_mastery_of_advance_and_retreat_text	<bold>Wybierz</>: Stracić 1 slot kredytów i dobierz 2 karty <bold>albo</> zdobądź 2 dodatkowe sloty kredytów, następnie wybierz i odrzuć 1 kartę.
+card_event_raging_tide_behemoth_title	Szalejący behemot
+card_event_raging_tide_behemoth_text	Dobierz 1 kartę. Dobierz 1 dodatkową kartę za każdą wcześniej zagraną kartę morską, do limitu ręki.
+card_event_reconnaissance_old_title	Rozpoznanie dalekiego zasięgu
+card_event_reconnaissance_old_text	Daj swojemu sztabowi obronę równą sumie wrogich jednostek i wrogich kart w ręce.
+card_event_sacrificial_stone_title	Ofiarny kamień
+card_event_sacrificial_stone_text	Wybierz i odrzuć 1 kartę, następnie <bold>Przyszpil</> wszystkie wrogie jednostki.
+card_event_scouting_party_old_title	Oddział zwiadowczy
+card_event_scouting_party_old_text	Dobierz 5 kart, następnie odrzuć te, które nie są japońskimi jednostkami.
+card_event_shifting_doctrine_old_title	Zmienna doktryna
+card_event_shifting_doctrine_old_text	Przetasuj 1 losową kartę z ręki do talii, następnie dobierz 2 karty.
+card_event_wolfish_ambition_title	Wilcza ambicja
+card_event_wolfish_ambition_text	<bold>Przyszpil</> wszystkie wrogie jednostki. Zniszcz te, które są już <bold>przyszpilone</>.
+card_event_yamato_old_title	IJN Yamato
+card_unit_107th_infantry_regiment_title	107. Pułk Piechoty
+card_unit_107th_infantry_regiment_text	Gdy inne sojusznicze jednostki otrzymują obrażenia, zamiast nich otrzymuje je ta jednostka.
+card_unit_1st_independent_transport_regiment_title	1. Samodzielny Pułk Transportowy
+card_unit_1st_independent_transport_regiment_text	<bold>Rozmieszczenie</>: Dobierz z talii 1 kartę o koszcie 1. Jeśli to jednostka, przetasuj 1 kopię tej jednostki do talii.
+card_unit_2nd_independent_mixed_brigade_title	2. Samodzielna Brygada Mieszana
+card_unit_2nd_independent_mixed_brigade_text	Dopóki jest w ręce, ta jednostka ma +1 koszt za każdą kartę w ręce.
+card_unit_32nd_infantry_regiment_als_title	32. Pułk Piechoty
+card_unit_32nd_infantry_regiment_als_text	Na początku Twojej pierwszej tury wybierz i odrzuć 1 kartę, dodaj 1 kartę „Produkcja” do ręki i przetasuj 2 karty „Produkcja” do talii.
+card_unit_34th_infantry_regiment_old_title	34. Pułk Piechoty
+card_unit_34th_infantry_regiment_old_text	Na końcu Twojej tury usuń wierzchnią kartę swojej talii.
+card_unit_55th_infantry_regiment_title	55. Pułk Piechoty
+card_unit_55th_infantry_regiment_text	Gdy jednostka traci <bold>Zasłonę dymną</>, daj 1 losowej karcie w ręce -2 koszt.
+card_unit_80th_infantry_regiment_japan_title	80. Pułk Piechoty
+card_unit_b7a_ryusei_title	B7A Ryusei
+card_unit_e16a_zuiun_title	E16A Zuiun
+card_unit_e16a_zuiun_text	Raz na turę, gdy zagrywana jest sojusznicza karta <bold>Wywiadu</>, <bold>Przewiduj</>. <bold>Rozmieszczenie</>: Jeśli wierzchnia karta Twojej talii to karta morska, zdobądź +1/+2 i dobierz 1 kartę.
+card_unit_j5n_tenrai_title	J5N Tenrai
+card_unit_j5n_tenrai_text	Dopóki jest w ręce, ta jednostka zyskuje -1 koszt na końcu Twojej tury.
+card_event_broken_wings_title	Złamane skrzydła
+card_event_broken_wings_text	W tej turze obrona sojuszniczych jednostek nie może spaść poniżej 1. Na końcu tury dobierz 1 kartę za każdą uszkodzoną sojuszniczą jednostkę.
+card_event_hammer_home_old_title	Zwycięstwo wraca do domu
+card_event_national_restoration_title	Odbudowa narodowa!
+card_event_national_restoration_text	Zniszcz 1 jednostkę, której koszt nie jest większy niż liczba odkrytych wrogich kart.
+card_unit_pzl_p11c_title	PZL P.11c
+card_event_alter_course_title	Zmiana kursu!
+card_event_alter_course_text	Losowo przestaw wszystkie jednostki.
+card_event_artillery_factory_title	Fabryka artylerii
+card_event_artillery_factory_text	Dodaj do ręki 2 „Działo pułkowe OB-25 1943 76 mm”.
+card_event_august_storm_title	Sierpniowa burza
+card_event_august_storm_text	Zadaj 6 obrażeń 1 wrogiej jednostce. Jeśli zostanie zniszczona, dodaj do linii wsparcia kopię wierzchniej radzieckiej jednostki swojej talii.
+card_event_communism_spreads_across_the_world_title	Komunizm rozprzestrzenia się po świecie
+card_event_communism_spreads_across_the_world_text	Za każdą kartę w ręce po prawej stronie tej karty dobierz 1 kartę i zdobądź 1 kredyt.
+card_event_fearless_sacrifice_title	Nieustraszone poświęcenie
+card_event_fearless_sacrifice_text	Zniszcz 1 jednostkę. Zadaj swojemu sztabowi obrażenia równe jej kosztowi, maksymalnie 5.
+card_event_fierce_battle_title	Zacięta bitwa
+card_event_fierce_battle_text	Zadaj 2 obrażenia 1 sojuszniczej jednostce i daj jej +2 ataku. Na początku Twojej następnej tury w pełni ją napraw.
+card_event_fight_attack_title	Szarża
+card_event_fight_attack_text	Dodaj 1 „Il-2M” do swojej linii wsparcia. Zadaj 1 wrogiej jednostce obrażenia równe jej atakowi.
+card_event_god_of_war_title	Bóg wojny
+card_event_god_of_war_text	<bold>Rozwiń</> 1 sojuszniczą artylerię, dając jej -1 koszt i -1 koszt akcji. Daj swojemu sztabowi: „Gdy sojusznicza jednostka artylerii zostaje wystawiona, daj jej +1/+1.”
+card_event_hero_sevastopool_title	Bohaterski Sewastopol
+card_event_hero_sevastopool_text	Dodaj 1 „Sewastopol” do swojej linii wsparcia.
+card_event_iron_industry_title	Przemysł stali
+card_event_iron_industry_text	Dodaj do ręki 1 czołg, artylerię lub myśliwiec o koszcie 6 i koszcie akcji 1. Określane przez 3 wybory.
+card_event_kuban_bookshelf_title	Kubańska półka z książkami
+card_event_kuban_bookshelf_text	Daj wszystkim sojuszniczym jednostkom lotnictwa +1/+2, następnie losowo spraw, by <bold>walczyły</> ze wszystkimi wrogimi jednostkami. Jeśli to możliwe, w pełni je napraw.
+card_event_mfdf_title	Najlepsza przyszłość
+card_event_mfdf_text	<bold>Zdyskretyzuj</> koszty kart w ręce.
+card_event_monastyr_old_title	Operacja Monastyr
+card_event_monastyr_old_text	Zniszcz każdą wrogą jednostkę, która ma jednostkę tej samej narodowości o koszcie niższym o 1, następnie dodaj losową taką jednostkę na ten sam front.
+card_event_offense_defense_reversal_title	Odwrócenie ataku i obrony
+card_event_offense_defense_reversal_text	Jeśli na polu bitwy znajduje się 3 lub więcej uszkodzonych jednostek, <bold>Dobierz</>: Zadaj 5 obrażeń 1 jednostce. Jeśli zostanie zniszczona, zadaj także 4 obrażenia wrogiemu sztabowi.
+card_event_soul_returns_hometown_title	Dusza wraca do domu
+card_event_soul_returns_hometown_text	Przetasuj kopie wszystkich jednostek zniszczonych w tej bitwie do talii ich właścicieli i ustaw ich koszt na 4.
+card_event_industry_choose1_artillery_title	Artyleria
+card_event_industry_choose1_artillery_text	Podstawowe statystyki 5/6. Typ: artyleria.
+card_event_industry_choose1_fighter_title	Samolot
+card_event_industry_choose1_fighter_text	Podstawowe statystyki 7/7. Typ: myśliwiec.
+card_event_industry_choose1_tank_title	Czołg
+card_event_industry_choose1_tank_text	Podstawowe statystyki 8/8. Typ: czołg.
+card_event_industry_choose2_heavy_title	Ciężki
+card_event_industry_choose2_heavy_text	Kosztem +2 kosztu i +1 kosztu akcji końcowa jednostka zyskuje +2/+3.
+card_event_industry_choose2_light_title	Lekki
+card_event_industry_choose2_light_text	Kosztem tego, że końcowa jednostka zyska -1/-1, zyskuje -2 koszt i -1 koszt akcji.
+card_event_industry_choose2_middle_title	Średni
+card_event_industry_choose2_middle_text	Statystyki bez zmian.
+card_event_industry_choose3_ambush_heavytank_title	Specjalizacja samoobrony
+card_event_industry_choose3_ambush_heavytank_text	Daj końcowej jednostce <bold>Zasadzkę</> i +1 <bold>Ciężki pancerz</>.
+card_event_industry_choose3_biltz_guard_title	Specjalizacja obrony frontu
+card_event_industry_choose3_biltz_guard_text	Daj końcowej jednostce <bold>Impet</> i <bold>Straż</>.
+card_event_industry_choose3_smokescreen_fury_title	Specjalizacja ataku szarżą
+card_location_sevastopol_title	Sewastopol
+card_unit_76_mm_regimental_gun_m1943_title	Działo pułkowe OB-25 1943 76 mm
+card_unit_76_mm_regimental_gun_m1943_text	<bold>Rozmieszczenie</>: Zadaj 2 obrażenia 1 wrogiej jednostce.
+card_unit_industry_artillery_title	Specjalnie przerobiona artyleria
+card_unit_industry_fighter_title	Specjalnie przerobiony samolot
+card_unit_industry_tank_title	Specjalnie przerobiony czołg
+card_unit_mfdf_teach_title	Dyskretyzacja
+card_unit_mfdf_teach_text	<bold>Dyskretyzacja</> oznacza zastąpienie wszystkich liczb ich pozycją w rankingu wszystkich liczb (duplikaty usunięte).
+card_unit_4th_guards_rifles_old_title	4. Gwardyjski Pułk Strzelców
+card_unit_4th_guards_rifles_old_text	Dopóki jest w ręce, za każdym razem gdy przeciwnik dobiera kartę, ta jednostka zyskuje -1 koszt.
+card_unit_676th_infantry_regiment_title	676. Pułk Piechoty
+card_unit_bm_8_title	BM-8
+card_unit_bm_8_text	Gdy inne sojusznicze jednostki atakują i niszczą jednostkę, mogą działać ponownie.
+card_unit_t34_100_title	T-34-100
+card_unit_t34_100_text	Po ataku wróć do ręki. <bold>Rozmieszczenie</>: Na stałe -2 koszt.
+card_event_Industrial_construction_title	Budowa przemysłowa
+card_event_Industrial_construction_text	Jeśli zaczynasz, dobierz 2 karty. Jeśli zaczynasz jako drugi, zamiast tego zdobądź 2 dodatkowe sloty kredytów.
+card_event_ambition_title	Ambicja
+card_event_ambition_text	Daj wszystkim wrogim jednostkom -1/-1. Powtórz raz za każdą wrogą jednostkę.
+card_event_beachhead_landing_title	Lądowanie na przyczółku
+card_event_beachhead_landing_text	<bold>Misja</>: Twoja strona utrzymuje linię frontu co najmniej 3 jednostkami przez co najmniej 3 tury. Daj wszystkim jednostkom w swojej talii: „<bold>Rozmieszczenie</>: Przesuń się na linię frontu i możesz działać ponownie.”
+card_event_febn_title	Dalekowschodnia sieć nadawcza
+card_event_febn_text	Obaj gracze dobierają 1 kartę. Daj 1 jednostce 0 ataku do początku Twojej następnej tury.
+card_event_supply_chain_old_title	Łańcuch dostaw
+card_event_supply_chain_old_text	Dobierz 1 kartę. Gdy zostanie odrzucona, dodaj do ręki 2 kopie z -1 kosztem.
+card_event_united_nations_title	Organizacja Narodów Zjednoczonych
+card_event_usa_freedom_song_text	<bold>Wycofaj</> wszystkie wrogie jednostki na linii frontu, następnie zniszcz wszystkie jednostki w wrogiej linii wsparcia.
+card_unit_100th_infantry_battalion_title	100. Batalion Piechoty
+card_unit_14th_armored_infantry_regiment_title	14. Pułk Piechoty Pancernej
+card_unit_14th_armored_infantry_regiment_text	Raz na turę, gdy zdobywasz dodatkowy slot kredytów, zniszcz 1 losową wrogą jednostkę.
+card_unit_47th_infantry_regiment_old_title	47. Pułk Piechoty
+card_unit_47th_infantry_regiment_old_text	Gdy zdobywasz 1 dodatkowy slot kredytów, ta jednostka zyskuje +4/+4.
+card_unit_b_26_marauder_old_title	B-26 Marauder
+card_unit_b_26_marauder_old_text	Gdy ta jednostka atakuje wrogi sztab, daj wrogim jednostkom +2 koszt akcji.
+card_unit_c47_skytrain_old_title	C-47 Skytrain
+card_unit_c47_skytrain_old_text	Nie może atakować. Twoje pozostałe kredyty nie są tracone na końcu Twojej tury.
+card_event_taffy_3_text	<bold>Wybierz</> — Strać 4 kredyty i dodaj Taffy 3 do ręki, <bold>albo</> dobierz kartę z Taffy 3, <bold>albo</> przetasuj Taffy 3 do talii.
+card_unit_16th_text	<bold>Rozmieszczenie</>: Zdobądź 1 slot kredytów. Po ataku tej jednostki zwiększ jej koszt akcji o 2.
+card_unit_sally_old_text	<bold>Rozmieszczenie</>: Jeśli przeciwnik nie kontroluje jednostek Sił Powietrznych, zdobądź <bold>Furia</>.
+card_event_critical_damage_old_text	Wszystkie wrogie jednostki zyskują: „Ta jednostka zostaje <bold>przyszpilona</>, gdy otrzyma obrażenia.”
+card_event_expanded_reich_research_old_text	<bold>Wybierz jedno</> — dodaj do ręki SYNTETYCZNĄ ROPĘ LUB dodaj do ręki ZAAWANSOWANE BADANIA RZESZY.
+card_event_advanced_reich_research_old_text	<bold>Wybierz jedno</> — dodaj do ręki OKRĘT PODWODNY TYPU XXI LUB dodaj do ręki PROJEKT URANOWY.
+card_event_reich_research_old_text	<bold>Wybierz jedno</> — dodaj do ręki BOMBĘ LOTNICZĄ V-1 LUB dodaj do ręki ROZSZERZONE BADANIA RZESZY.
+card_event_endless_war_text	Dobierz 5 kart. Przetasuj 2 kopie „W ciszę” do talii. Na początku Twojej następnej tury zdobądź 18 kredytów.
+card_event_ural_factories_old_text	Daj wszystkim jednostkom w ręce +1/+1. Na początku Twojej następnej tury nie możesz zdobywać slotów kredytów.
+card_event_taffy_3_dev1_text	Strać 4 kredyty i dodaj Taffy 3 do ręki. (Bez efektu, jeśli masz 3 lub mniej kredytów.)
+card_unit_alpine_elite_text	Raz na turę, gdy sojusznicza jednostka <bold>alpejska</> zostanie <bold>dodana</> lub <bold>wystawiona</>, daj wszystkim sojuszniczym jednostkom +2/+2.
+card_event_uranium_club_old_text	<bold>Przyszpil</> wszystkie wrogie jednostki. Przez 2 tury przeciwnik nie może zagrywać rozkazów ani wystawiać jednostek.
+card_event_rush_production_old_text	W tej turze, za każdym razem gdy wystawisz sojuszniczą jednostkę, zadaj jej 1 obrażenie i zdobądź 1 kredyt.
+card_unit_115th_vet_text	Gdy ta jednostka staje się <bold>weteranem</>, zadaj 3 obrażenia wrogiemu sztabowi, następnie <bold>przekształć</> tę jednostkę w podstawową kopię samej siebie i daj jej +3 ataku.
+card_event_critical_damage_old_buff_text	Gdy ta jednostka otrzymuje obrażenia, <bold>przyszpil</> ją.
+card_event_sortie_old_text	Daj 1 <bold>zmobilizowanej</> jednostce w tej turze <bold>Furia</>. Na końcu tury w pełni ją napraw.
+card_unit_5_panzergrenadier_old_text	<bold>Kleszcze</>: <bold>Furia</>.
+card_unit_obice_da_75_13_old_text	<bold>Rozmieszczenie</>: Daj sojuszniczym jednostkom <bold>alpejska</> <bold>Furia</> do końca tury.
+card_event_yamato_old_text	Daj wszystkim sojuszniczym japońskim jednostkom: „<bold>Zniszczenie</>: Zadaj 2 obrażenia wrogiemu sztabowi.”
+card_event_hammer_home_old_text	Dodaj kopię 1 sojuszniczej <bold>wygnanej</> jednostki na ten sam front. Obie zyskują +2/+2 i -1 koszt akcji.
+card_event_industry_choose3_smokescreen_fury_text	Daj końcowej jednostce <bold>Zasłonę dymną</> i <bold>Furia</>.
+card_unit_676th_infantry_regiment_text	<bold>Zniszczenie</>: Dobierz najdroższą kartę ze swojej talii.
+card_unit_32nd_highland_regiment_title	32. Pułk Highlanders
+card_unit_32nd_highland_regiment_text	Po tym, jak inna sojusznicza jednostka zaatakuje i zniszczy wrogą jednostkę, w pełni ją napraw.
+card_unit_valentine_mk_iv_chooseOneCards0	Daj 1 jednostce -1/-1.
+card_unit_valentine_mk_iv_chooseOneCards1	Daj 1 jednostce +1/+1.
+card_event_intelligence_falsification_text	Gdy przeciwnik zagra rozkaz, najpierw <bold>przekształć</> go w 1 rozkaz o podobnym koszcie. Jeśli to rozkaz wymagający celu, działa tylko na prawidłowe cele.
+card_event_rely_on_you_text	Wywołaj <bold>Rozmieszczenie</> na 1 karcie jednostki w ręce. Jeśli to rozmieszczenie wymagające celu, działa tylko na prawidłowe cele.
+card_event_maintenance_chooseOneCards1	Dobierz 2 karty i daj im +1 koszt.
+card_event_mastery_of_advance_and_retreat_chooseOneCards0	Stracisz 1 slot kredytów i dobierz 2 karty.
+card_event_mastery_of_advance_and_retreat_chooseOneCards1	Wybierz i odrzuć 1 kartę oraz zdobądź 2 dodatkowe sloty kredytów.
+card_unit_1st_independent_transport_regiment_selectHandCardNotifyText	W twojej talii nie ma kart o koszcie 1.
+card_unit_100th_infantry_battalion_text	Na koniec Twojej tury ta jednostka zyskuje +1/+1 i niszczy wszystkie jednostki o mniejszym ataku niż ona.
+card_event_air_dominance_over_the_sea_text	<bold>Rozwiń</> 1 japońską kartę morską. Zadaj obrażenia równe jej kosztowi, losowo rozdzielone między wszystkie wrogie jednostki. Przetasuj swoją talię.
+card_event_maintenance_text	<bold>Wybierz</>: Odrzuć 2 losowe karty z ręki <bold>albo</> dobierz 2 karty i daj im +1 koszt.
+card_unit_80th_infantry_regiment_japan_text	Gdy sojusznicza jednostka straci <bold>Zasłonę Dymną</>, otrzymuje +1+1.
+card_location_sevastopol_text	Na początku Twojej tury otrzymaj 2 obrażenia i dodaj do swojej linii wsparcia 1 losową radziecką piechotę <bold>Straży</>.
+card_event_united_nations_text	Daj swojemu sztabowi: „Na początku Twojej tury <bold>rozwiń</> 1 sojuszniczy rozkaz.”
+card_event_maintenance_chooseOneCards0	Odrzuć 2 losowe karty z ręki.
+card_event_august_storm_selectHandCardNotifyText	W twojej talii nie ma radzieckich jednostek.
+tutorial_mission_title	Misja
+tutorial_mission_text	Wypełnij misję i zagraj kartę misji, aby uzyskać jej efekt. Po wypełnieniu misji, jeśli karta znajduje się w twojej talii, zostaje dobrana z talii.
+comet_replay_ui_title	Powtórka meczu
+comet_replay_ui_matchid	ID meczu
+comet_replay_ui_tip	Zapoznaj się z poradnikiem serwera Comet
+comet_replay_ui_battle	ROZPOCZNIJ
+comet_replay_ui_viewpoint	Punkt widzenia
+comet_replay_ui_playerid	WPISZ ID GRACZA
+comet_replay_ui_spectate	OBSERWUJ
+comet_communication_cut	Przeciwnik przerwał komunikację
+comet_communication_restored	Przeciwnik przywrócił komunikację
+card_unit_wards_ohka11_title	OHKA MODEL 11
+card_unit_wards_ohka11_text	Po ataku tej jednostki zniszcz ją.
+card_event_wards_flying_meteor_title	OGNISTY METEOR
+card_event_wards_flying_meteor_text	Dodaj 2 karty OHKA MODEL 11 do swojej ręki.
+card_unit_wards_g4m2e_title	G4M2E BETTY MODEL 24J
+card_unit_wards_g4m2e_text	Na początku swojej tury dodaj 2 karty OHKA MODEL 11 do swojej ręki.
+card_event_wards_silverplate_title	SILVERPLATE
+card_event_wards_silverplate_text	Zyskaj 2 miejsca na kredyty. Dodaj do ręki MISJĘ SPECJALNĄ NR 13.
+card_event_wards_special_mission_13_title	MISJA SPECJALNA NR 13
+card_event_wards_manhattan_project_title	LITTLE BOY
+card_event_wards_manhattan_project_text	Zadaj 5 obrażeń wszystkim wrogim celom.
+card_event_wards_campaign_guadalcanal4_marine_patrols_title	FAT MAN
+card_event_wards_campaign_guadalcanal4_marine_patrols_text	Zadaj 7 obrażeń wszystkim wrogim celom.
+card_event_wards_unity_is_strength_cam1_title	PROJEKT MANHATTAN
+card_event_wards_unity_is_strength_cam1_text	Twoja kwatera główna otrzymuje +3 obrony. Dodaj KABINĘ CIŚNIENIOWĄ do ręki.
+card_event_wards_campaign_tunis1_blade_force_arrives_title	KABINA CIŚNIENIOWA
+card_event_wards_campaign_tunis1_blade_force_arrives_text	Zniszcz losową jednostkę i dodaj SILVERPLATE do ręki.
+card_event_wards_yudizeqiang_title	SILNIEJSI W STARCIU
+card_event_wards_yudizeqiang_text	Wybierz kartę ze swojej ręki i kartę z ręki przeciwnika. <bold>Przekształć</> swoją kartę w kopię karty przeciwnika.
+card_unit_wards_722th_convert_title	722. PUŁK PIECHOTY
+card_unit_wards_722th_convert_text	Gdy dowolna strona <bold>przekształci</> kartę, dodaj do ręki kopię karty powstałej w wyniku tej zmiany.
+card_event_wards_usa_promo2_title	WALKA WRĘCZ
+card_event_wards_usa_promo2_text	Wszystkie jednostki stają się 1/1 i tracą <bold>Zasłonę dymną</>, <bold>Zasadzkę</>, <bold>Zniszczenie</> oraz <bold>Straż</>.
+card_unit_wards_naval_bombardment_cam1_title	GRUPA BOJOWA FRIULI
+card_unit_wards_naval_bombardment_cam1_text	Na początku tury, jeśli wróg ma co najmniej tyle jednostek co ty, przejmuje kontrolę nad tą jednostką.
+card_unit_wards_1005th_rifles_cam1_title	BOB SEMPLE
+card_unit_wards_1005th_rifles_cam1_text	Na początku swojej tury ta jednostka atakuje twoją kwaterę główną. <bold>Zniszczenie</>: zadaj 1 obrażenie swojej kwaterze głównej.
+card_event_wards_reserves_cam1_title	NATARCIE ARTYLERII
+card_event_wards_reserves_cam1_text	Zapełnij swoją linię wsparcia KATIUSZAMI.
+card_event_wards_mimijianting_title	TAJNY NASŁUCH
+card_event_wards_mimijianting_text	<bold>Opracuj</> jeden środek zaradczy.
+card_event_wards_desert_push_cam1_title	LEĆ WYŻEJ!
+card_event_wards_desert_push_cam1_text	Twoja kwatera główna zyskuje: „W każdej turze otrzymujesz dodatkowe miejsce na kredyt”. Na początku swojej czwartej tury dobierz tę kartę, jeśli znajduje się w twojej talii.
+card_event_wards_campaign_frostbite_title	OBRONA MOSKWY
+card_event_wards_campaign_frostbite_text	<bold>Przekształć</> swoją kwaterę główną w Moskwę.
+card_event_wards_soviet_promo3_title	FORSOWNY MARSZ
+card_event_wards_soviet_promo3_text	Wybierz: Dodaj 1 lub 3 losowe jednostki radzieckie do swojej linii wsparcia. Zadaj swojej kwaterze głównej obrażenia równe ich łącznej obronie.
+card_event_wards_soviet_promo3_choice_1	Dodaj 1 losowe jednostki radzieckie do swojej linii wsparcia. Zadaj swojej kwaterze głównej obrażenia równe ich łącznej obronie.
+card_event_wards_soviet_promo3_choice_3	Dodaj 3 losowe jednostki radzieckie do swojej linii wsparcia. Zadaj swojej kwaterze głównej obrażenia równe ich łącznej obronie.
+card_event_wards_campaign_guadalcanal2_base_defense_title	WSPÓLNE NATARCIE
+card_event_wards_campaign_guadalcanal2_base_defense_text	<bold>Opracuj</> brytyjski lub amerykański bombowiec specjalny. Tę kartę można zagrać do 3 razy. Jej koszt spada o 2 po każdym zagraniu. Po pierwszym i drugim zagraniu odłóż ją na wierzch talii.
+card_event_wards_campaign_tunis3_counterattack_title	BITWA POD KURSKIEM
+card_event_wards_campaign_tunis3_counterattack_text	Dodaj T-34-76D do swojej linii wsparcia. Walczy on z losową jednostką wroga. Powtarzaj do zapełnienia linii. Redukcja obrażeń nie działa.
+card_event_wards_special_mission_13_text	Dodaj po jednym bombowcu B-29 Silverplate i B-29 Bockscar do swojej linii wsparcia.
+card_unit_wards_b29_silverplate_title	B-29 Silverplate
+card_unit_wards_b29_silverplate_text	Gdy ta jednostka atakuje po raz pierwszy, zagraj Little Boy za darmo i zadaj 5 pkt. obrażeń wszystkim wrogom.
+card_unit_wards_b29_bockscar_title	B-29 Bockscar
+card_unit_wards_b29_bockscar_text	Gdy ta jednostka atakuje po raz pierwszy, zagraj Fat Man za darmo i zadaj 7 pkt. obrażeń wszystkim wrogom.
+card_event_wards_desert_push_cam1_buff_text	W każdej turze zyskujesz 1 dodatkowe miejsce na kredyt.
+card_event_beachhead_landing_buff_text	Gdy utrzymasz linię frontu przez 3 tury, jednostki w twojej talii zyskują: Po rozmieszczeniu przejdź na linię frontu i możesz działać ponownie.
+card_event_united_nations_buff_text	Na początku swojej tury rozwiń 1 rozkaz Aliantów.
+card_event_hms_prince_of_wales_buff_text	Gdy ta jednostka zniszczy jednostkę, dodaj kopię zniszczonej jednostki do swojej linii wsparcia.
+card_event_kangaroo_transport_old_buff_text	Ta jednostka liczy się również jako czołg.
+card_event_scorched_earth_infiltration_buff_text	Na koniec swojej tury dobierz 1 kartę.
+card_event_star_of_bethlehem_buff_text	Zniszcz jednostki, które otrzymają obrażenia bojowe od tej jednostki.
+card_event_desperate_gamble_buff_text	Na początku swojej tury twój sztab traci 2 punkty obrony. Dodaj jednostkę z wierzchu talii do linii wsparcia i daj jej Blitz.
+card_event_rapid_engagement_old_buff_text	Tej jednostki nie można przygwoździć ani obrać za cel wrogich rozkazów.
+card_event_yamato_old_buff_text	Zniszczenie: Zadaj 2 obrażenia wrogiemu sztabowi.
+card_event_broken_wings_buff_text	W tej turze obrażenia nie mogą obniżyć obrony tej jednostki poniżej 1.
+card_event_god_of_war_buff_text	Gdy rozmieścisz sojuszniczą jednostkę artylerii, daj jej +1+1.
